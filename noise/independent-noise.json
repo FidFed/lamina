@@ -1,0 +1,19 @@
+{
+  "node": "v26.5.0",
+  "hash": "38df25ec34627aeebdc8a2e92ec3865613f85628685ba8d3c4f632979c253581",
+  "generator": "xorshift32 upper byte",
+  "first_seed": 1,
+  "last_seed": 64,
+  "count": 64,
+  "warning": 64,
+  "passed_score": 15,
+  "warning_and_passed_score": 15,
+  "passed_score_and_axis": 14,
+  "max_gap": 0.0036205135961340294,
+  "example": {
+    "seed": 11,
+    "sha256": "d3583c13b8d04012b3126597c0c728e50008c3df65cb450e8f753a976944db4e",
+    "gap": 0.0011575589556330529,
+    "score": -0.004340490793386308
+  }
+}

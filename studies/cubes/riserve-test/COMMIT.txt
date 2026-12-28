@@ -1,0 +1,4 @@
+Anonymous predictions sealed locally before scoring.
+SHA-256 of frozen.json 5c91939a26538fcb84ed206656decd660c022978806bd3f26146a8dc0576dcf4
+SHA-256 of predictions.json 3ec755a885afb8e975e133ef3153da6816ff116142f6850944dc6f607e126f2f
+Reference key SHA-256 supplied separately by preparer 40ff000a304957a9ee37892860ccb9ccf034cc9aa5ebc65a20320c98d57c8035

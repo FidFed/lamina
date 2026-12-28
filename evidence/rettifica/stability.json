@@ -1,0 +1,1968 @@
+{
+  "summary": {
+    "original": {
+      "min_same": 0.9999999418566807,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "quarter_1": {
+      "min_same": 0.9999859006892067,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "quarter_2": {
+      "min_same": 0.9999725387418041,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "quarter_3": {
+      "min_same": 0.9999918338977748,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "flip_z": {
+      "min_same": 0.9999952030288539,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "flip_x": {
+      "min_same": 0.9999859006892067,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "gamma_0.9": {
+      "min_same": 0.9999982200406767,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "gamma_1.1": {
+      "min_same": 0.9999980076456882,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    },
+    "noise": {
+      "min_same": 0.9999999450616892,
+      "base_wrong": 4,
+      "proposed_wrong": 0,
+      "abstain": 5
+    }
+  },
+  "rows": [
+    {
+      "name": "PHerc0800_raw08",
+      "hash": "4b1af474499d871f81c67a4c87215d75578040b8dd0e9b7c505232557191f225",
+      "results": [
+        {
+          "kind": "original",
+          "same": 0.9999999418566807,
+          "cos": -0.9956546976440406,
+          "normal_zyx": [
+            -0.15068407356739044,
+            0.4480093717575073,
+            -0.8812388181686401
+          ],
+          "score": 0.0036387878247367044,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.005226132749699023,
+          "margin": 0.0010257214498871929,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999993464676791,
+          "cos": -0.9955519758389256,
+          "normal_zyx": [
+            -0.15039347112178802,
+            0.8807933926582336,
+            0.4489819407463074
+          ],
+          "score": -0.003371558900408739,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.0052213870076306184,
+          "margin": 0.0007608653965934299,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999971775441281,
+          "cos": -0.9954397123181431,
+          "normal_zyx": [
+            -0.15034864842891693,
+            -0.45011770725250244,
+            0.8802211880683899
+          ],
+          "score": -0.0034054550207712904,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.005231945654534052,
+          "margin": 0.0007894821935042645,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999991566863153,
+          "cos": -0.9955424969905357,
+          "normal_zyx": [
+            -0.15062624216079712,
+            -0.8806653022766113,
+            -0.44915518164634705
+          ],
+          "score": 0.0035876122839149428,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.005237983764938252,
+          "margin": 0.0009686204014458166,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999999691179371,
+          "cos": -0.9956542604832923,
+          "normal_zyx": [
+            0.150531604886055,
+            0.4479643404483795,
+            -0.8812878131866455
+          ],
+          "score": 0.004578218735866927,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.00521609023690574,
+          "margin": 0.0019701736174140565,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999993464676791,
+          "cos": -0.9955519758389256,
+          "normal_zyx": [
+            -0.15039347112178802,
+            0.4489819407463074,
+            0.8807933926582336
+          ],
+          "score": -0.003600892565807161,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00522138795256395,
+          "margin": 0.0009901985895251863,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999998072396776,
+          "cos": -0.995669653197867,
+          "normal_zyx": [
+            -0.1512126326560974,
+            0.4480245113372803,
+            -0.8811405897140503
+          ],
+          "score": 0.0035525515506369186,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.005184203430421005,
+          "margin": 0.0009604498354264159,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999997916108216,
+          "cos": -0.9956277683179952,
+          "normal_zyx": [
+            -0.15012511610984802,
+            0.44810640811920166,
+            -0.8812848925590515
+          ],
+          "score": 0.003682989846176139,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.005259261607323534,
+          "margin": 0.001053359042514372,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "noise",
+          "same": 0.9999999450616892,
+          "cos": -0.9956492079687698,
+          "normal_zyx": [
+            -0.15074187517166138,
+            0.4480857253074646,
+            -0.8811901211738586
+          ],
+          "score": 0.003743340324433608,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.005229849340485371,
+          "margin": 0.0011284156541909226,
+          "reason": "scale_conflict"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0800_raw11",
+      "hash": "7da4e049c20d1bd85745980f85c375cbac89a8f6980846dcb9dd0caa3280b7f8",
+      "results": [
+        {
+          "kind": "original",
+          "same": 1.000000076967674,
+          "cos": -0.9872378161253331,
+          "normal_zyx": [
+            -0.09726616740226746,
+            0.6833024621009827,
+            -0.7236277461051941
+          ],
+          "score": 0.001531413016851732,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": -0.00913805715279607,
+          "margin": -0.0030376155595463034,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999972537737278,
+          "cos": -0.9875597819229238,
+          "normal_zyx": [
+            -0.09690940380096436,
+            0.7252535223960876,
+            0.6816273927688599
+          ],
+          "score": -0.002896648208062961,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": 0.009131590388793753,
+          "margin": -0.0016691469863339154,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999946230103398,
+          "cos": -0.9876414003201757,
+          "normal_zyx": [
+            -0.09631364047527313,
+            -0.6810802817344666,
+            0.7258465886116028
+          ],
+          "score": -0.002963369713880819,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": 0.009131392904594048,
+          "margin": -0.0016023267384162048,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999994414371565,
+          "cos": -0.98733296592303,
+          "normal_zyx": [
+            -0.09661202132701874,
+            -0.724295973777771,
+            -0.682686984539032
+          ],
+          "score": 0.0015469666072695152,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": -0.009144185827621696,
+          "margin": -0.0030251263065413326,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.999998967808178,
+          "cos": -0.9870203017921527,
+          "normal_zyx": [
+            0.09626854211091995,
+            0.6841431260108948,
+            -0.7229664921760559
+          ],
+          "score": 0.0010823554490835415,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": -0.00914892565983425,
+          "margin": -0.003492107380833584,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999972537737278,
+          "cos": -0.9875597819229238,
+          "normal_zyx": [
+            -0.09690940380096436,
+            0.6816273927688599,
+            0.7252535223960876
+          ],
+          "score": -0.0015548641363632093,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": 0.009131590151213015,
+          "margin": -0.003010930939243298,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999982200406767,
+          "cos": -0.9875367828517592,
+          "normal_zyx": [
+            -0.09813202172517776,
+            0.6820164322853088,
+            -0.7247231602668762
+          ],
+          "score": 0.001460594598519401,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": -0.00923141572679234,
+          "margin": -0.0031551132648767687,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999980076456882,
+          "cos": -0.9869196779732297,
+          "normal_zyx": [
+            -0.09629911184310913,
+            0.6846385598182678,
+            -0.7224932312965393
+          ],
+          "score": 0.0016726286262891616,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": -0.008990561229131368,
+          "margin": -0.002822651988276522,
+          "reason": "weak_signal"
+        },
+        {
+          "kind": "noise",
+          "same": 1.0000000463984424,
+          "cos": -0.9872405060232314,
+          "normal_zyx": [
+            -0.0972641110420227,
+            0.6832886338233948,
+            -0.723641037940979
+          ],
+          "score": 0.0015604001189950655,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": true,
+          "broad": -0.009127651318269186,
+          "margin": -0.0030034255401395274,
+          "reason": "weak_signal"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0800_raw13",
+      "hash": "3bca39d7dbe11205ca8ff6ca82bca896f5dfa86937b3e8e9284be041ed47e418",
+      "results": [
+        {
+          "kind": "original",
+          "same": 0.9999999661785874,
+          "cos": 0.9986657384195798,
+          "normal_zyx": [
+            0.05500039830803871,
+            -0.23278453946113586,
+            0.9709718227386475
+          ],
+          "score": -0.004913214353790361,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.007325656682154133,
+          "margin": 0.004913214353790361,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999953382584057,
+          "cos": 0.9985678563543847,
+          "normal_zyx": [
+            0.05756683647632599,
+            -0.9704448580741882,
+            -0.23435631394386292
+          ],
+          "score": 0.006006877207700419,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.007357074978345492,
+          "margin": 0.006006877207700419,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999953587216255,
+          "cos": 0.9985638422903169,
+          "normal_zyx": [
+            0.05750628933310509,
+            0.23443683981895447,
+            -0.970429003238678
+          ],
+          "score": 0.005999838836419142,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.007355366111021635,
+          "margin": 0.005999838836419142,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999999977802327,
+          "cos": 0.9986623385916373,
+          "normal_zyx": [
+            0.05495041608810425,
+            0.9709582924842834,
+            0.23285292088985443
+          ],
+          "score": -0.004908173777983829,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.007324167579205652,
+          "margin": 0.004908173777983829,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999992482591856,
+          "cos": 0.9986857137867835,
+          "normal_zyx": [
+            -0.056120067834854126,
+            -0.23231254518032074,
+            0.9710208177566528
+          ],
+          "score": -0.005254384485364082,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.007347020577450859,
+          "margin": 0.005254384485364082,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999953382584057,
+          "cos": 0.9985678563543847,
+          "normal_zyx": [
+            0.05756683647632599,
+            -0.23435631394386292,
+            -0.9704448580741882
+          ],
+          "score": 0.0050637970690664775,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.007357074004933805,
+          "margin": 0.0050637970690664775,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999998025258781,
+          "cos": 0.9986379017086155,
+          "normal_zyx": [
+            0.05489901080727577,
+            -0.23331397771835327,
+            0.9708504676818848
+          ],
+          "score": -0.00495057780614915,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.00740165903399706,
+          "margin": 0.00495057780614915,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999998585378819,
+          "cos": 0.998692448927959,
+          "normal_zyx": [
+            0.055072396993637085,
+            -0.23227331042289734,
+            0.9710901975631714
+          ],
+          "score": -0.004842353165148445,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.007229773235255593,
+          "margin": 0.004842353165148445,
+          "reason": "ok"
+        },
+        {
+          "kind": "noise",
+          "same": 0.9999999964932197,
+          "cos": 0.9986671204405033,
+          "normal_zyx": [
+            0.05497314780950546,
+            -0.23276102542877197,
+            0.9709790349006653
+          ],
+          "score": -0.005006915732653686,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.00726631896646265,
+          "margin": 0.005006915732653686,
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0800_raw19",
+      "hash": "ca53880680ff225f9f245eb494f43fc195a48a5a6a035befd6efd9f12965f5d0",
+      "results": [
+        {
+          "kind": "original",
+          "same": 0.9999999831480775,
+          "cos": 0.9999786978306374,
+          "normal_zyx": [
+            0.4258129298686981,
+            -0.41524937748908997,
+            0.8038975596427917
+          ],
+          "score": -0.005131213728364704,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.003972783017360752,
+          "margin": 0.005131213728364704,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999998518275879,
+          "cos": 0.9999770116084086,
+          "normal_zyx": [
+            0.42567089200019836,
+            -0.8041647672653198,
+            -0.41487741470336914
+          ],
+          "score": 0.004932521867385595,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.003989903358885563,
+          "margin": 0.004932521867385595,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999997531195826,
+          "cos": 0.9999825849119404,
+          "normal_zyx": [
+            0.42559096217155457,
+            0.41585099697113037,
+            -0.8037040829658508
+          ],
+          "score": 0.004987181015908897,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00396275589872955,
+          "margin": 0.004987181015908897,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999994816123889,
+          "cos": 0.9999833824073155,
+          "normal_zyx": [
+            0.425768107175827,
+            0.8034515380859375,
+            0.416157603263855
+          ],
+          "score": -0.005066809613229415,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.003946061891429383,
+          "margin": 0.005066809613229415,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999990054702064,
+          "cos": 0.9999822782526437,
+          "normal_zyx": [
+            -0.4245627820491791,
+            -0.4152717888355255,
+            0.8045469522476196
+          ],
+          "score": -0.005508560671362629,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.004020678447116874,
+          "margin": 0.005508560671362629,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999998518275879,
+          "cos": 0.9999770116084086,
+          "normal_zyx": [
+            0.42567089200019836,
+            -0.41487741470336914,
+            -0.8041647672653198
+          ],
+          "score": 0.005164396116910095,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.003989903908307079,
+          "margin": 0.005164396116910095,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999998620054216,
+          "cos": 0.999980942304191,
+          "normal_zyx": [
+            0.4253558814525604,
+            -0.4153839349746704,
+            0.804069995880127
+          ],
+          "score": -0.005191074505011943,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.004033600033619485,
+          "margin": 0.005191074505011943,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999998423072265,
+          "cos": 0.9999760644775046,
+          "normal_zyx": [
+            0.4262964725494385,
+            -0.4151088297367096,
+            0.803713858127594
+          ],
+          "score": -0.005058455606137066,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.0039319820798791065,
+          "margin": 0.005058455606137066,
+          "reason": "ok"
+        },
+        {
+          "kind": "noise",
+          "same": 1.0000000104889857,
+          "cos": 0.9999787917466272,
+          "normal_zyx": [
+            0.4257984757423401,
+            -0.415252149105072,
+            0.8039038181304932
+          ],
+          "score": -0.005209631838002577,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.004023332706442986,
+          "margin": 0.005209631838002577,
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new01",
+      "hash": "b2ec737db38422d5fcb2f9abe6b954fdaabaae854da0a9437e6753d3597544a9",
+      "results": [
+        {
+          "kind": "original",
+          "same": 1.000000030743016,
+          "cos": -0.9994161866505634,
+          "normal_zyx": [
+            -0.08003280311822891,
+            0.9828115105628967,
+            0.166362002491951
+          ],
+          "score": -0.004327994009355001,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.005165759325848223,
+          "margin": 0.0017451143464308895,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.999999030638816,
+          "cos": -0.9993673834021677,
+          "normal_zyx": [
+            -0.07978788763284683,
+            -0.16500510275363922,
+            0.9830601215362549
+          ],
+          "score": -0.004369962374463439,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00519627206873859,
+          "margin": 0.001771826340094144,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999981320161199,
+          "cos": -0.9993480679685254,
+          "normal_zyx": [
+            -0.07942034304141998,
+            -0.9831663966178894,
+            -0.16454868018627167
+          ],
+          "score": 0.0032232637529424754,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.005198168129732801,
+          "margin": 0.0006241796880760747,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999998732524342,
+          "cos": -0.999399063097285,
+          "normal_zyx": [
+            -0.07968030124902725,
+            0.16594505310058594,
+            -0.9829106330871582
+          ],
+          "score": 0.003222214970596394,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.005163391786674912,
+          "margin": 0.0006405190772589384,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999996517777978,
+          "cos": -0.9994421587744903,
+          "normal_zyx": [
+            0.07990788668394089,
+            0.9826840162277222,
+            0.16717301309108734
+          ],
+          "score": -0.0031465544164536023,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.005142739876838526,
+          "margin": 0.0005751844780343394,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.999999030638816,
+          "cos": -0.9993673834021677,
+          "normal_zyx": [
+            -0.07978788763284683,
+            0.9830601215362549,
+            -0.16500510275363922
+          ],
+          "score": -0.003212520496047772,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.005196270646799087,
+          "margin": 0.0006143851726482285,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999998230977181,
+          "cos": -0.9994348701371669,
+          "normal_zyx": [
+            -0.08036162704229355,
+            0.9827033281326294,
+            0.16684167087078094
+          ],
+          "score": -0.004134823231147863,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004848912143416161,
+          "margin": 0.0017103671594397825,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999998111391162,
+          "cos": -0.9993956662827099,
+          "normal_zyx": [
+            -0.07967815548181534,
+            0.9829273819923401,
+            0.16584676504135132
+          ],
+          "score": -0.004539992974816532,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.005477979202137357,
+          "margin": 0.0018010033737478532,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "noise",
+          "same": 0.9999999961550314,
+          "cos": -0.9994181299909077,
+          "normal_zyx": [
+            -0.08001357316970825,
+            0.9828023314476013,
+            0.16642527282238007
+          ],
+          "score": -0.004340194070306907,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.005210472115119592,
+          "margin": 0.0017349580127471115,
+          "reason": "scale_conflict"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new02",
+      "hash": "49c00031bf5939fb725e7fa7886afebf119ebaceb21b6d15349f7e1a585df24b",
+      "results": [
+        {
+          "kind": "original",
+          "same": 1.0000000198332897,
+          "cos": -0.9639868324949303,
+          "normal_zyx": [
+            -0.009760374203324318,
+            0.9165834188461304,
+            -0.39972439408302307
+          ],
+          "score": -0.0062686839560688965,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.009639351689226423,
+          "margin": 0.0014490081114556849,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999947272457534,
+          "cos": -0.9648326625572957,
+          "normal_zyx": [
+            -0.010126903653144836,
+            0.39676326513290405,
+            0.9178650975227356
+          ],
+          "score": -0.006334116585939688,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00974077784891908,
+          "margin": 0.0014637276614801482,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999725387418041,
+          "cos": -0.9659146533072982,
+          "normal_zyx": [
+            -0.01091407798230648,
+            -0.9194736480712891,
+            0.393000066280365
+          ],
+          "score": 0.004283071256536031,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.009760567669047718,
+          "margin": -0.0005972125779878275,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999918338977748,
+          "cos": -0.9650484017332812,
+          "normal_zyx": [
+            -0.01051317248493433,
+            -0.39607948064804077,
+            -0.9181560277938843
+          ],
+          "score": 0.00430330483732808,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.009760980333319017,
+          "margin": -0.0005771853293314285,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.999999054277485,
+          "cos": -0.9637460406320579,
+          "normal_zyx": [
+            0.008498515002429485,
+            0.9163658618927002,
+            -0.4002516567707062
+          ],
+          "score": -0.005829501928553603,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.009598710864683738,
+          "margin": 0.001030146496211734,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999947272457534,
+          "cos": -0.9648326625572957,
+          "normal_zyx": [
+            -0.010126903653144836,
+            0.9178650975227356,
+            0.39676326513290405
+          ],
+          "score": -0.004301120253354739,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.009740777473253491,
+          "margin": -0.0005692684832720061,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 1.000000023960154,
+          "cos": -0.9640149288291102,
+          "normal_zyx": [
+            -0.009739667177200317,
+            0.9166300296783447,
+            -0.3996180295944214
+          ],
+          "score": -0.006296104521060808,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.009744162919814139,
+          "margin": 0.0014240230611537383,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999999903502216,
+          "cos": -0.9639511049265843,
+          "normal_zyx": [
+            -0.009778115898370743,
+            0.9165252447128296,
+            -0.3998572826385498
+          ],
+          "score": -0.006291131459724521,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00949366302206911,
+          "margin": 0.0015442999486899658,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "noise",
+          "same": 1.0000000379157745,
+          "cos": -0.9639894498166096,
+          "normal_zyx": [
+            -0.00977153517305851,
+            0.9165861010551453,
+            -0.3997180163860321
+          ],
+          "score": -0.006543922036962638,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.009603711029199031,
+          "margin": 0.001742066522363122,
+          "reason": "scale_conflict"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new03",
+      "hash": "eac993b3965fa8aaa2386813a4a7ba588165fa671df94f5957c934cdf8a3f50f",
+      "results": [
+        {
+          "kind": "original",
+          "same": 1.0000000182557613,
+          "cos": 0.9963537042676316,
+          "normal_zyx": [
+            0.102293960750103,
+            -0.9588671922683716,
+            -0.2647823095321655
+          ],
+          "score": 0.006351810439866806,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00863875959193399,
+          "margin": 0.006351810439866806,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999977812719165,
+          "cos": 0.9961711516257408,
+          "normal_zyx": [
+            0.10206252336502075,
+            0.2668229639530182,
+            -0.9583260416984558
+          ],
+          "score": 0.00606536527221078,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00866184082727426,
+          "margin": 0.00606536527221078,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999964306059206,
+          "cos": 0.9961224445647436,
+          "normal_zyx": [
+            0.10162990540266037,
+            0.9582410454750061,
+            0.2672927975654602
+          ],
+          "score": -0.008223809123437842,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.008682515753564962,
+          "margin": 0.008223809123437842,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999999676753,
+          "cos": 0.9963575517476185,
+          "normal_zyx": [
+            0.10197027772665024,
+            -0.264679878950119,
+            0.9589299559593201
+          ],
+          "score": -0.008067360127956542,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.008653424790943531,
+          "margin": 0.008067360127956542,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999996740254513,
+          "cos": 0.9962908065669935,
+          "normal_zyx": [
+            -0.10176586359739304,
+            -0.9587495923042297,
+            -0.2654109001159668
+          ],
+          "score": 0.00651543760120941,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.008668634663421371,
+          "margin": 0.00651543760120941,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999977812719165,
+          "cos": 0.9961711516257408,
+          "normal_zyx": [
+            0.10206252336502075,
+            -0.9583260416984558,
+            0.2668229639530182
+          ],
+          "score": 0.008225008985142468,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.008661843139699003,
+          "margin": 0.008225008985142468,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999995454586178,
+          "cos": 0.9964299985595367,
+          "normal_zyx": [
+            0.10282085835933685,
+            -0.959029495716095,
+            -0.2639892101287842
+          ],
+          "score": 0.006693761305231866,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.008644646024273913,
+          "margin": 0.006693761305231866,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999995015721327,
+          "cos": 0.996275384513496,
+          "normal_zyx": [
+            0.10173957049846649,
+            -0.9587048888206482,
+            -0.26558229327201843
+          ],
+          "score": 0.006060782910593217,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.008612355926234883,
+          "margin": 0.006060782910593217,
+          "reason": "ok"
+        },
+        {
+          "kind": "noise",
+          "same": 1.0000000078813818,
+          "cos": 0.9963577691238504,
+          "normal_zyx": [
+            0.10226977616548538,
+            -0.9588839411735535,
+            -0.26473096013069153
+          ],
+          "score": 0.006486971169965066,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.008598550765894912,
+          "margin": 0.006486971169965066,
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new04",
+      "hash": "dcc42579886ea1112d3b3352706061fcd2fe27febfd53a47d1679563178d3fcf",
+      "results": [
+        {
+          "kind": "original",
+          "same": 0.999999973459793,
+          "cos": -0.9906500705181936,
+          "normal_zyx": [
+            0.010424504987895489,
+            0.8522999286651611,
+            -0.5229494571685791
+          ],
+          "score": -0.003862671968202082,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004136621540210827,
+          "margin": 0.0017943611980966688,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999999156247283,
+          "cos": -0.9906590070211604,
+          "normal_zyx": [
+            0.010710508562624454,
+            0.5226955413818359,
+            0.8524521589279175
+          ],
+          "score": -0.0038311970037309697,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00413213666434853,
+          "margin": 0.0017651286715567047,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999996234435415,
+          "cos": -0.9906241813052403,
+          "normal_zyx": [
+            0.009874062612652779,
+            -0.8519671559333801,
+            0.5235021114349365
+          ],
+          "score": 0.004380428266968354,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.004146598039055101,
+          "margin": 0.0023071292474408037,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999991585732577,
+          "cos": -0.9906129528599639,
+          "normal_zyx": [
+            0.009568065404891968,
+            -0.5237824320793152,
+            -0.8517983555793762
+          ],
+          "score": 0.004346699490898174,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.0041503639465767525,
+          "margin": 0.002271517517609798,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999982003956817,
+          "cos": -0.9908127406169176,
+          "normal_zyx": [
+            -0.0085460739210248,
+            0.8523678183555603,
+            -0.5228728652000427
+          ],
+          "score": -0.0049012306304502375,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004134732201795556,
+          "margin": 0.0028338645295524593,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999999156247283,
+          "cos": -0.9906590070211604,
+          "normal_zyx": [
+            0.010710508562624454,
+            0.8524521589279175,
+            0.5226955413818359
+          ],
+          "score": -0.0044832396151660335,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004132137116262983,
+          "margin": 0.002417171057034542,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999994659873362,
+          "cos": -0.9907830151248258,
+          "normal_zyx": [
+            0.010134260170161724,
+            0.852827250957489,
+            -0.5220948457717896
+          ],
+          "score": -0.003909357665262355,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004150557712465583,
+          "margin": 0.0018340788090295637,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999994058516924,
+          "cos": -0.9905099715795337,
+          "normal_zyx": [
+            0.010720710270106792,
+            0.8517448306083679,
+            -0.5238471627235413
+          ],
+          "score": -0.0038664279271414304,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.00411742745863881,
+          "margin": 0.0018077141978220254,
+          "reason": "scale_conflict"
+        },
+        {
+          "kind": "noise",
+          "same": 0.9999999795839623,
+          "cos": -0.99065244890251,
+          "normal_zyx": [
+            0.010399606078863144,
+            0.8523017764091492,
+            -0.5229469537734985
+          ],
+          "score": -0.0038869176149693967,
+          "ambiguous": true,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004174997080527844,
+          "margin": 0.001799419074705475,
+          "reason": "scale_conflict"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new05",
+      "hash": "9388fd11f830ff09cdd9e74b47670fe3e81479cd48a53ddf3af16a1f1f61442a",
+      "results": [
+        {
+          "kind": "original",
+          "same": 0.9999999758971835,
+          "cos": 0.9849945738347629,
+          "normal_zyx": [
+            -0.005955263040959835,
+            -0.9713680148124695,
+            -0.23750513792037964
+          ],
+          "score": 0.02552200394782535,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014890589335970332,
+          "margin": 0.02552200394782535,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999998414239442,
+          "cos": 0.9850823473433783,
+          "normal_zyx": [
+            -0.005682422313839197,
+            0.23703263700008392,
+            -0.9714850783348083
+          ],
+          "score": 0.02545347594896137,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014880016581057651,
+          "margin": 0.02545347594896137,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999992435084799,
+          "cos": 0.9850530824349423,
+          "normal_zyx": [
+            -0.0063856905326247215,
+            0.9716390371322632,
+            0.23638281226158142
+          ],
+          "score": -0.0307643853349508,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.014850049170363313,
+          "margin": 0.0307643853349508,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999995272353647,
+          "cos": 0.9849538576763676,
+          "normal_zyx": [
+            -0.006694527808576822,
+            -0.23691768944263458,
+            0.971506655216217
+          ],
+          "score": -0.030812202644631814,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.014868569060656166,
+          "margin": 0.030812202644631814,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999969903711154,
+          "cos": 0.9853775968478211,
+          "normal_zyx": [
+            0.0035496752243489027,
+            -0.9715006947517395,
+            -0.23701024055480957
+          ],
+          "score": 0.025560208065124868,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014875558104787516,
+          "margin": 0.025560208065124868,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999998414239442,
+          "cos": 0.9850823473433783,
+          "normal_zyx": [
+            -0.005682422313839197,
+            -0.9714850783348083,
+            0.23703263700008392
+          ],
+          "score": 0.030730662779708606,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014880016915331376,
+          "margin": 0.030730662779708606,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999992408242838,
+          "cos": 0.9850671325983907,
+          "normal_zyx": [
+            -0.006308973301202059,
+            -0.9716473817825317,
+            -0.23635059595108032
+          ],
+          "score": 0.02580411759733664,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.015157969415037968,
+          "margin": 0.02580411759733664,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999991853903586,
+          "cos": 0.984915935443882,
+          "normal_zyx": [
+            -0.005600029602646828,
+            -0.9710761308670044,
+            -0.23870448768138885
+          ],
+          "score": 0.025350219245977464,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014584445023373974,
+          "margin": 0.025350219245977464,
+          "reason": "ok"
+        },
+        {
+          "kind": "noise",
+          "same": 0.9999999708823498,
+          "cos": 0.9849873924609517,
+          "normal_zyx": [
+            -0.006004620809108019,
+            -0.9713669419288635,
+            -0.23750826716423035
+          ],
+          "score": 0.025414770674137072,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014866932066096865,
+          "margin": 0.025414770674137072,
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new06",
+      "hash": "038cf9f5f71139284a65afaf4224d48eedd898821d8c67a21918b7da6f5dc6c8",
+      "results": [
+        {
+          "kind": "original",
+          "same": 1.0000000116591903,
+          "cos": 0.9891100711327433,
+          "normal_zyx": [
+            -0.15635548532009125,
+            -0.8811350464820862,
+            0.4462667405605316
+          ],
+          "score": 0.019965786953287847,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014538061184658077,
+          "margin": 0.019965786953287847,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999859006892067,
+          "cos": 0.9898592410081961,
+          "normal_zyx": [
+            -0.1563863605260849,
+            -0.44152459502220154,
+            -0.8835152983665466
+          ],
+          "score": 0.019683096059905036,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014706042961234171,
+          "margin": 0.019683096059905036,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999903619911936,
+          "cos": 0.9897465619943868,
+          "normal_zyx": [
+            -0.15559329092502594,
+            0.883187472820282,
+            -0.44245973229408264
+          ],
+          "score": -0.020639828956168026,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.014650181966135727,
+          "margin": 0.020639828956168026,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999993451302986,
+          "cos": 0.9890059310991337,
+          "normal_zyx": [
+            -0.15560363233089447,
+            0.447104275226593,
+            0.8808435201644897
+          ],
+          "score": -0.020201579697737376,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.014488344162076273,
+          "margin": 0.020201579697737376,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999985193576493,
+          "cos": 0.9889599934645148,
+          "normal_zyx": [
+            0.15791992843151093,
+            -0.8805973529815674,
+            0.4467769265174866
+          ],
+          "score": 0.01985574509074681,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014579548524083509,
+          "margin": 0.01985574509074681,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999859006892067,
+          "cos": 0.9898592410081961,
+          "normal_zyx": [
+            -0.1563863605260849,
+            -0.8835152983665466,
+            -0.44152459502220154
+          ],
+          "score": 0.02069323104928987,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014706042802596,
+          "margin": 0.02069323104928987,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999993470117545,
+          "cos": 0.9892660903601209,
+          "normal_zyx": [
+            -0.15650545060634613,
+            -0.8816192746162415,
+            0.44525662064552307
+          ],
+          "score": 0.01994885704773307,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014920150954703167,
+          "margin": 0.01994885704773307,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999992848478221,
+          "cos": 0.9889468879944673,
+          "normal_zyx": [
+            -0.1561824381351471,
+            -0.8806324601173401,
+            0.44731807708740234
+          ],
+          "score": 0.019895813026132705,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014151728179635717,
+          "margin": 0.019895813026132705,
+          "reason": "ok"
+        },
+        {
+          "kind": "noise",
+          "same": 1.0000000235566073,
+          "cos": 0.9891071641137557,
+          "normal_zyx": [
+            -0.15637880563735962,
+            -0.8811248540878296,
+            0.44627872109413147
+          ],
+          "score": 0.019843465067478576,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.014523058018645563,
+          "margin": 0.019843465067478576,
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new07",
+      "hash": "3206208f8d30195a1adf97894e13242b529990c637fb7fce3a8a99edd7732cd4",
+      "results": [
+        {
+          "kind": "original",
+          "same": 0.9999999616001154,
+          "cos": 0.994732578314995,
+          "normal_zyx": [
+            -0.05029412358999252,
+            -0.9394802451133728,
+            -0.33889132738113403
+          ],
+          "score": 0.014004093530225319,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.011971195401737588,
+          "margin": 0.014004093530225319,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999984038041975,
+          "cos": 0.9946554131992852,
+          "normal_zyx": [
+            -0.04988566413521767,
+            0.34053048491477966,
+            -0.9389091730117798
+          ],
+          "score": 0.013864108321865179,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.011956295026967522,
+          "margin": 0.013864108321865179,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999996559748223,
+          "cos": 0.994682625716159,
+          "normal_zyx": [
+            -0.0502583384513855,
+            0.9391971230506897,
+            0.33968061208724976
+          ],
+          "score": -0.012625645215261008,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.01195903552085798,
+          "margin": 0.012625645215261008,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999999048302672,
+          "cos": 0.9947192012198605,
+          "normal_zyx": [
+            -0.05063775181770325,
+            -0.33866649866104126,
+            0.9395428895950317
+          ],
+          "score": -0.012637013854341413,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.011960115102380736,
+          "margin": 0.012637013854341413,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999952030288539,
+          "cos": 0.995038315960919,
+          "normal_zyx": [
+            0.04754205793142319,
+            -0.9400770664215088,
+            -0.3376311957836151
+          ],
+          "score": 0.011915020558848986,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.012149756516833164,
+          "margin": 0.011915020558848986,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999984038041975,
+          "cos": 0.9946554131992852,
+          "normal_zyx": [
+            -0.04988566413521767,
+            -0.9389091730117798,
+            0.34053048491477966
+          ],
+          "score": 0.012643941949324698,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.011956294125234388,
+          "margin": 0.012643941949324698,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.9999992773322691,
+          "cos": 0.9948079948624318,
+          "normal_zyx": [
+            -0.050256963819265366,
+            -0.9398770332336426,
+            -0.33779484033584595
+          ],
+          "score": 0.014512381384549742,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.012230974530054166,
+          "margin": 0.014512381384549742,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999992606425651,
+          "cos": 0.9946508399039748,
+          "normal_zyx": [
+            -0.050360824912786484,
+            -0.939067006111145,
+            -0.3400249481201172
+          ],
+          "score": 0.013444745278973956,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.01167675747578524,
+          "margin": 0.013444745278973956,
+          "reason": "ok"
+        },
+        {
+          "kind": "noise",
+          "same": 0.9999999868263771,
+          "cos": 0.994733912994222,
+          "normal_zyx": [
+            -0.05027386546134949,
+            -0.939479410648346,
+            -0.3388967216014862
+          ],
+          "score": 0.014206597568076476,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.01193609810469083,
+          "margin": 0.014206597568076476,
+          "reason": "ok"
+        }
+      ]
+    },
+    {
+      "name": "PHerc0009B_new08",
+      "hash": "f0b5e2738477db2bfc2435aaeca201149ac353266ebab442341049c439cbe6ad",
+      "results": [
+        {
+          "kind": "original",
+          "same": 1.0000000385393015,
+          "cos": 0.9892826686822707,
+          "normal_zyx": [
+            -0.16691964864730835,
+            -0.8062847852706909,
+            0.5674880743026733
+          ],
+          "score": 0.004956120426022884,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004283302322531293,
+          "margin": 0.004956120426022884,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_1",
+          "same": 0.9999994771848657,
+          "cos": 0.989258724059056,
+          "normal_zyx": [
+            -0.16591154038906097,
+            -0.5676507353782654,
+            -0.8063783049583435
+          ],
+          "score": 0.004928521924991994,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004293898788590376,
+          "margin": 0.004928521924991994,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_2",
+          "same": 0.9999985837424408,
+          "cos": 0.9890640331190641,
+          "normal_zyx": [
+            -0.16598328948020935,
+            0.8055979013442993,
+            -0.5687368512153625
+          ],
+          "score": -0.004675369997768945,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.004322974143630145,
+          "margin": 0.004675369997768945,
+          "reason": "ok"
+        },
+        {
+          "kind": "quarter_3",
+          "same": 0.9999988883946926,
+          "cos": 0.989060378852515,
+          "normal_zyx": [
+            -0.16675174236297607,
+            0.5687351822853088,
+            0.805440366268158
+          ],
+          "score": -0.004687928998894371,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": -0.004318190971242576,
+          "margin": 0.004687928998894371,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_z",
+          "same": 0.9999981008396617,
+          "cos": 0.9891212831400983,
+          "normal_zyx": [
+            0.16842865943908691,
+            -0.8053734302520752,
+            0.5683356523513794
+          ],
+          "score": 0.005543621629923865,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004292494921370075,
+          "margin": 0.005543621629923865,
+          "reason": "ok"
+        },
+        {
+          "kind": "flip_x",
+          "same": 0.9999994771848657,
+          "cos": 0.989258724059056,
+          "normal_zyx": [
+            -0.16591154038906097,
+            -0.8063783049583435,
+            -0.5676507353782654
+          ],
+          "score": 0.004698171432599513,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004293898232833146,
+          "margin": 0.004698171432599513,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_0.9",
+          "same": 0.999999218708993,
+          "cos": 0.9894652674752555,
+          "normal_zyx": [
+            -0.1672201156616211,
+            -0.8069537878036499,
+            0.5664477348327637
+          ],
+          "score": 0.00525497192863661,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004337276582513758,
+          "margin": 0.00525497192863661,
+          "reason": "ok"
+        },
+        {
+          "kind": "gamma_1.1",
+          "same": 0.9999991374048625,
+          "cos": 0.9890930854934299,
+          "normal_zyx": [
+            -0.16663123667240143,
+            -0.8055912256240845,
+            0.5685567259788513
+          ],
+          "score": 0.00467976475509306,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004188086473498121,
+          "margin": 0.00467976475509306,
+          "reason": "ok"
+        },
+        {
+          "kind": "noise",
+          "same": 1.000000005845111,
+          "cos": 0.9892798979876036,
+          "normal_zyx": [
+            -0.16689833998680115,
+            -0.806277871131897,
+            0.5675041079521179
+          ],
+          "score": 0.005018108062857964,
+          "ambiguous": false,
+          "near_vertical_axis": false,
+          "base_ambiguous": false,
+          "broad": 0.004310284292781208,
+          "margin": 0.005018108062857964,
+          "reason": "ok"
+        }
+      ]
+    }
+  ]
+}

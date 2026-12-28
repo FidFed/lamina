@@ -1,0 +1,537 @@
+{
+  "archive_basis": "secondary comparison with mean normals supplied in the hx4 archive; null when incoherent",
+  "cases": [
+    {
+      "archive_axis_mean": 0.9961224625,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9995736168,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0358/PHerc0358-hx4-20250821151737/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/umbilicus/20250821151737-umbilicus-20260922235631.json",
+      "ct_origin_zyx": [
+        2968,
+        4487,
+        2176
+      ],
+      "ct_sha256": "6a64bad8baa2c81a9fffe038ee899fdc19ea0169f8c78f053773f06b69664304",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "001",
+      "mesh_row_col": [
+        301,
+        28434
+      ],
+      "mesh_sha256": "4d0d65e65e6e43f4ebfb05b49734ff9ab93b0ee2b24cd67e60f5378f9487cdd1",
+      "min_cell_dot": 0.9943426729,
+      "min_pixel_dot": 0.9926011499,
+      "min_radius": 1108.97318,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0358",
+      "segment": "PHerc0358-hx4-20250821151737",
+      "strip": "PHerc0358-0300",
+      "volume": "20250821151737"
+    },
+    {
+      "archive_axis_mean": -0.9919920917,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.998333079,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0358/PHerc0358-hx4-20250821151737/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/umbilicus/20250821151737-umbilicus-20260922235631.json",
+      "ct_origin_zyx": [
+        3360,
+        3456,
+        3872
+      ],
+      "ct_sha256": "5a64fcaaeb773b62fdc6ed1510eeacd49d97fb2d72c0f87c1ed627d2018bd157",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "002",
+      "mesh_row_col": [
+        350,
+        58389
+      ],
+      "mesh_sha256": "9264f7ddb9bf61b3320228507da2f1fbab596ce198bd7d14883449e4d9688df5",
+      "min_cell_dot": 0.9786756156,
+      "min_pixel_dot": 0.9769415819,
+      "min_radius": 904.2487,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0358",
+      "segment": "PHerc0358-hx4-20250821151737",
+      "strip": "PHerc0358-0350",
+      "volume": "20250821151737"
+    },
+    {
+      "archive_axis_mean": -0.9687573849,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9971005858,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0358/PHerc0358-hx4-20250821151737/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/umbilicus/20250821151737-umbilicus-20260922235631.json",
+      "ct_origin_zyx": [
+        2307,
+        3616,
+        4480
+      ],
+      "ct_sha256": "6ee5c7505265d2b4380f7fe1403f2b34640eb401f7f8b7d5126578b08d36c0e8",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "003",
+      "mesh_row_col": [
+        300,
+        70938
+      ],
+      "mesh_sha256": "8b6b65a162a433638b787a0c71e146fcabb2f4f37a809da436ea7a5a1d22c3e2",
+      "min_cell_dot": 0.9312841263,
+      "min_pixel_dot": 0.918683026,
+      "min_radius": 1155.70589,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0358",
+      "segment": "PHerc0358-hx4-20250821151737",
+      "strip": "PHerc0358-0300",
+      "volume": "20250821151737"
+    },
+    {
+      "archive_axis_mean": -0.9948006609,
+      "archive_expected": "keep",
+      "archive_min_cosine": 0.9953508073,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0125/PHerc0125-hx4-20250821151825/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/umbilicus/20250821151825-umbilicus-20260808111524.json",
+      "ct_origin_zyx": [
+        6028,
+        5152,
+        4256
+      ],
+      "ct_sha256": "03300e60dce7e9d4909f102cf97752b5166288e39301cf66fdcb507591d07b31",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "004",
+      "mesh_row_col": [
+        1041,
+        4282
+      ],
+      "mesh_sha256": "3feeb5ce6f9007ffec26815fd3aa8959a88b630fd296985da134c5ce177eed7a",
+      "min_cell_dot": 0.9818942755,
+      "min_pixel_dot": 0.9745402486,
+      "min_radius": 1037.60938,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0125",
+      "segment": "PHerc0125-hx4-20250821151825",
+      "strip": "PHerc0125-1040",
+      "volume": "20250821151825"
+    },
+    {
+      "archive_axis_mean": -0.979681311,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9977789376,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0826/PHerc0826-hx4-20250821151701/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+      "ct_origin_zyx": [
+        3081,
+        3993,
+        6016
+      ],
+      "ct_sha256": "91d3930d4e956ccf09b1970f4306ced08f91bd585aa3f47c109c938b92f32038",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "006",
+      "mesh_row_col": [
+        360,
+        55789
+      ],
+      "mesh_sha256": "cb80b2f9209072fa10c3acf1634777c7c7eb317dad8b989abd87ff01669db479",
+      "min_cell_dot": 0.968943357,
+      "min_pixel_dot": 0.966065483,
+      "min_radius": 960.63697,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0826",
+      "segment": "PHerc0826-hx4-20250821151701",
+      "strip": "PHerc0826-0360",
+      "volume": "20250821151701"
+    },
+    {
+      "archive_axis_mean": 0.9994408006,
+      "archive_expected": "keep",
+      "archive_min_cosine": 0.9997559499,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0125/PHerc0125-hx4-20250821151825/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/umbilicus/20250821151825-umbilicus-20260808111524.json",
+      "ct_origin_zyx": [
+        6021,
+        4382,
+        7200
+      ],
+      "ct_sha256": "8628324f8d99519f8547ea6e4b66296215e933bfa409beb2f321978e000c0010",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "007",
+      "mesh_row_col": [
+        1041,
+        2970
+      ],
+      "mesh_sha256": "81c8239ae3824348d60f325b242e83919143604a5e89aff2e9501a68ea7cbd30",
+      "min_cell_dot": 0.9980286147,
+      "min_pixel_dot": 0.997835752,
+      "min_radius": 2994.27142,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0125",
+      "segment": "PHerc0125-hx4-20250821151825",
+      "strip": "PHerc0125-1040",
+      "volume": "20250821151825"
+    },
+    {
+      "archive_axis_mean": 0.9959414053,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9973589247,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0358/PHerc0358-hx4-20250821151737/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/umbilicus/20250821151737-umbilicus-20260922235631.json",
+      "ct_origin_zyx": [
+        2432,
+        5124,
+        4096
+      ],
+      "ct_sha256": "7877cc6f6d0f1d56807235de3269b231bee58131fb0b81f6cd4da8a9985886b7",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "008",
+      "mesh_row_col": [
+        300,
+        77676
+      ],
+      "mesh_sha256": "2abff256fca7fa8e7980c8a993a02f559924081f3f500efb7c81630452c0f6e1",
+      "min_cell_dot": 0.9802022196,
+      "min_pixel_dot": 0.9758880719,
+      "min_radius": 1427.14999,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0358",
+      "segment": "PHerc0358-hx4-20250821151737",
+      "strip": "PHerc0358-0300",
+      "volume": "20250821151737"
+    },
+    {
+      "archive_axis_mean": 0.9971952549,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9992734626,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0358/PHerc0358-hx4-20250821151737/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/umbilicus/20250821151737-umbilicus-20260922235631.json",
+      "ct_origin_zyx": [
+        2952,
+        4885,
+        5888
+      ],
+      "ct_sha256": "9ba0ffb0ab579592f88229cf4cc4075b383f2cc98b7c732a22c4598fc4a284ee",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "009",
+      "mesh_row_col": [
+        350,
+        16880
+      ],
+      "mesh_sha256": "36213e9f273bf2597473995fb1dade7a466446b4e1c613d81c2cdfef8473c53e",
+      "min_cell_dot": 0.9925074792,
+      "min_pixel_dot": 0.9917310894,
+      "min_radius": 2778.62075,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0358",
+      "segment": "PHerc0358-hx4-20250821151737",
+      "strip": "PHerc0358-0350",
+      "volume": "20250821151737"
+    },
+    {
+      "archive_axis_mean": -0.9914460912,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9978425839,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0826/PHerc0826-hx4-20250821151701/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+      "ct_origin_zyx": [
+        6154,
+        5270,
+        5120
+      ],
+      "ct_sha256": "b5e90d7efb37624f2243c667432b5fe44c6452b200e215c57836de076d045ba9",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "010",
+      "mesh_row_col": [
+        521,
+        40955
+      ],
+      "mesh_sha256": "5b21e96a7340ae553c12126b5041345d83b86fb8b7ccfd1805f5fbe37e4f150b",
+      "min_cell_dot": 0.9722596639,
+      "min_pixel_dot": 0.9655994116,
+      "min_radius": 1299.49761,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0826",
+      "segment": "PHerc0826-hx4-20250821151701",
+      "strip": "PHerc0826-0520",
+      "volume": "20250821151701"
+    },
+    {
+      "archive_axis_mean": -0.9902859545,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9985262088,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0826/PHerc0826-hx4-20250821151701/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+      "ct_origin_zyx": [
+        4637,
+        5248,
+        3855
+      ],
+      "ct_sha256": "4f832c4b7066e4cf5fdaf65c171a7821839cef685d1bb2ddf811a7bca12cade2",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "011",
+      "mesh_row_col": [
+        520,
+        24730
+      ],
+      "mesh_sha256": "358dbe7e1032475442693486604d59a9894e5da412c12e720bac966db2124165",
+      "min_cell_dot": 0.9775302607,
+      "min_pixel_dot": 0.9753571082,
+      "min_radius": 1788.92688,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0826",
+      "segment": "PHerc0826-hx4-20250821151701",
+      "strip": "PHerc0826-0520",
+      "volume": "20250821151701"
+    },
+    {
+      "archive_axis_mean": 0.990834313,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.995707602,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0826/PHerc0826-hx4-20250821151701/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+      "ct_origin_zyx": [
+        5120,
+        4896,
+        4480
+      ],
+      "ct_sha256": "8c4a974847708e5bf3a496c9282a1feb5b12fe5d44b496166bed2fc0103efae8",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "012",
+      "mesh_row_col": [
+        521,
+        59420
+      ],
+      "mesh_sha256": "2ba27d1f56270a113ee1e1f99f3e6d3d40dbfddbb5d3e38d27ead8c63e756449",
+      "min_cell_dot": 0.9634001734,
+      "min_pixel_dot": 0.9575584363,
+      "min_radius": 863.38203,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0826",
+      "segment": "PHerc0826-hx4-20250821151701",
+      "strip": "PHerc0826-0520",
+      "volume": "20250821151701"
+    },
+    {
+      "archive_axis_mean": -0.9872120152,
+      "archive_expected": "keep",
+      "archive_min_cosine": 0.9963132677,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0125/PHerc0125-hx4-20250821151825/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/umbilicus/20250821151825-umbilicus-20260808111524.json",
+      "ct_origin_zyx": [
+        4768,
+        5001,
+        6176
+      ],
+      "ct_sha256": "de0ac7ad1491353ebbb027c5059d311a2c3e210f895f13110697c8c7f9128c54",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "013",
+      "mesh_row_col": [
+        1119,
+        17192
+      ],
+      "mesh_sha256": "6b58593891016c1db94f1de7107ab5db2c1a1210350101df782e1d1ba1c48b83",
+      "min_cell_dot": 0.9765749678,
+      "min_pixel_dot": 0.9740305437,
+      "min_radius": 2309.55869,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0125",
+      "segment": "PHerc0125-hx4-20250821151825",
+      "strip": "PHerc0125-1118",
+      "volume": "20250821151825"
+    },
+    {
+      "archive_axis_mean": -0.9963601942,
+      "archive_expected": "keep",
+      "archive_min_cosine": 0.9992940137,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0125/PHerc0125-hx4-20250821151825/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/umbilicus/20250821151825-umbilicus-20260808111524.json",
+      "ct_origin_zyx": [
+        5528,
+        3736,
+        2177
+      ],
+      "ct_sha256": "5cc684b1051904cf3fd1168378c83ce3fc022b935f926cca05068986b92a00b4",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "014",
+      "mesh_row_col": [
+        1119,
+        40187
+      ],
+      "mesh_sha256": "acaac2ab28726df6b6f346012ba050927bbdb265e2f3b300998154b38c7ea09f",
+      "min_cell_dot": 0.9872735665,
+      "min_pixel_dot": 0.9854517368,
+      "min_radius": 1991.10225,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0125",
+      "segment": "PHerc0125-hx4-20250821151825",
+      "strip": "PHerc0125-1118",
+      "volume": "20250821151825"
+    },
+    {
+      "archive_axis_mean": -0.9863848328,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9982709788,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0358/PHerc0358-hx4-20250821151737/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/representations/umbilicus/20250821151737-umbilicus-20260922235631.json",
+      "ct_origin_zyx": [
+        2462,
+        5280,
+        4751
+      ],
+      "ct_sha256": "f0f7d50a4517dc9328a237e3f4fa7bfc190b23cf9d15ee33b85e540f53177fed",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "015",
+      "mesh_row_col": [
+        301,
+        25946
+      ],
+      "mesh_sha256": "e14c3994f56a371a66c89940d853fa12970c283e35fe54cab38bba1684200361",
+      "min_cell_dot": 0.979692632,
+      "min_pixel_dot": 0.9791692841,
+      "min_radius": 1996.83235,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0358",
+      "segment": "PHerc0358-hx4-20250821151737",
+      "strip": "PHerc0358-0300",
+      "volume": "20250821151737"
+    },
+    {
+      "archive_axis_mean": 0.9973779549,
+      "archive_expected": "keep",
+      "archive_min_cosine": 0.9993349331,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0125/PHerc0125-hx4-20250821151825/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/umbilicus/20250821151825-umbilicus-20260808111524.json",
+      "ct_origin_zyx": [
+        4864,
+        2688,
+        3744
+      ],
+      "ct_sha256": "a51cf8a280867bed888cea18da67ecb8c0bd0e95cc7d46c839af0862618d7090",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "keep",
+      "id": "016",
+      "mesh_row_col": [
+        1118,
+        43987
+      ],
+      "mesh_sha256": "5847e327432fd3b18fb0f1ecc339e99b07d444bf7e553465fdf6abff733022cf",
+      "min_cell_dot": 0.9932258528,
+      "min_pixel_dot": 0.9922837605,
+      "min_radius": 1222.45841,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0125",
+      "segment": "PHerc0125-hx4-20250821151825",
+      "strip": "PHerc0125-1118",
+      "volume": "20250821151825"
+    },
+    {
+      "archive_axis_mean": 0.9781582001,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9993033911,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0826/PHerc0826-hx4-20250821151701/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+      "ct_origin_zyx": [
+        5248,
+        5408,
+        4102
+      ],
+      "ct_sha256": "a509fd3812dd2557c0f5d39098ea0d6cede3dde5668b8160f2cf1067677318fa",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "017",
+      "mesh_row_col": [
+        521,
+        32793
+      ],
+      "mesh_sha256": "7f4e5217deb1244f0e8cdbf29bf3f65f8dc29f96221bfc6ae4cc8d59d3a433b0",
+      "min_cell_dot": 0.9669361387,
+      "min_pixel_dot": 0.9637467208,
+      "min_radius": 1415.89638,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0826",
+      "segment": "PHerc0826-hx4-20250821151701",
+      "strip": "PHerc0826-0520",
+      "volume": "20250821151701"
+    },
+    {
+      "archive_axis_mean": 0.9964494885,
+      "archive_expected": "reverse",
+      "archive_min_cosine": 0.9987396548,
+      "archive_source": "https://huggingface.co/datasets/broekzak/herculex_sheets/resolve/d9e4df7959bed7b4882ec2e5f2c2c79e214e9738/old/PHerc0826/PHerc0826-hx4-20250821151701/tifxyz/",
+      "axis_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/representations/umbilicus/20250821151701-umbilicus-20260808113303.json",
+      "ct_origin_zyx": [
+        3098,
+        2194,
+        4896
+      ],
+      "ct_sha256": "a934c32dea68029e743adad9f1aee35c5504a83d93885bdbda616a2e3e9ad451",
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/",
+      "expected": "reverse",
+      "id": "018",
+      "mesh_row_col": [
+        360,
+        40666
+      ],
+      "mesh_sha256": "938afdb269224f86b965a9130138a9e01d5b56d80194fe14a26ce0b014a6e05a",
+      "min_cell_dot": 0.9895372488,
+      "min_pixel_dot": 0.9875694516,
+      "min_radius": 1462.92327,
+      "pitch_um": 9.362,
+      "reasons": [],
+      "sample": "PHerc0826",
+      "segment": "PHerc0826-hx4-20250821151701",
+      "strip": "PHerc0826-0360",
+      "volume": "20250821151701"
+    }
+  ],
+  "ct_digest": "ZYX uint8 C order, raw array without file header",
+  "excluded": [
+    {
+      "id": "005",
+      "missing": {
+        "key": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/0/37/35/58",
+        "status": 404
+      },
+      "reasons": [
+        "HTTP 404"
+      ],
+      "sample": "PHerc0125",
+      "segment": "PHerc0125-hx4-20250821151825",
+      "strip": "PHerc0125-1118",
+      "volume": "20250821151825"
+    }
+  ],
+  "expected_basis": "keep if native XYZ column cross row points to the official axis on the same Z section; reverse if away",
+  "lock": "6003469c9b84b504ce8f994849fa19777771b77e135ce63d4bfc8c9bf5fa850a",
+  "mesh_digest": "H,W,3 XYZ interleaved little-endian float32 C order after integer translation",
+  "reference": "LOCAL RADIAL PROXY ONLY. Not an ordered stack or anatomical face.",
+  "schema": 1
+}

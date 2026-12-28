@@ -1,0 +1,19 @@
+{
+  "node": "v26.5.0",
+  "render_sha256": "8463a9fcd695306461d6b22be2bc27936acbca93875979f50fedef5903019db6",
+  "mock_vote": true,
+  "verified_width_height": [
+    [
+      512,
+      512
+    ],
+    [
+      128,
+      112
+    ],
+    [
+      119,
+      102
+    ]
+  ]
+}

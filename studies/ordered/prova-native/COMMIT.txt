@@ -1,0 +1,4 @@
+Local record prior to scoring. Data origin kept separate from estimates.
+SHA-256 frozen.json e08239de33555542880808e5f055bf09f715b70b9bea13ed53d5106061f89e7a
+SHA-256 calcolo/decisions.json 4f1163f4c861827189066847e7fb765cf563f755a9900fb7bb619879d23ab189
+SHA-256 supplied separately for the reference file 2e19c6611bae414867f57795ce4379887e542b5c36694b264f51c164ef28713f

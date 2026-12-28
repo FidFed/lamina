@@ -1,0 +1,176 @@
+{
+  "PHerc0306B": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [],
+    "old_ct_objects": [],
+    "old_tiles": [],
+    "safe_z0": 10470,
+    "scan": "20250510062844",
+    "segs": {
+      "20261028110559": {
+        "bounds_xyz": [
+          [
+            2810.19580078125,
+            2074.922119140625,
+            7303.9296875
+          ],
+          [
+            6259.2001953125,
+            5816.68017578125,
+            11787.234375
+          ]
+        ],
+        "geom": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+        "old_stack_objects": [],
+        "render": [
+          31,
+          4540,
+          7360
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/"
+      }
+    },
+    "shape_0": [
+      15898,
+      8849,
+      8849
+    ],
+    "spacing_um": 8.64,
+    "vid": "20250521133212",
+    "volume": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/"
+  },
+  "PHerc0343": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [],
+    "old_ct_objects": [],
+    "old_tiles": [],
+    "safe_z0": 11870,
+    "scan": "20250509220833",
+    "segs": {
+      "20261007213123": {
+        "bounds_xyz": [
+          [
+            3955.480712890625,
+            3335.112060546875,
+            9512.7744140625
+          ],
+          [
+            5982.86572265625,
+            5253.4501953125,
+            10999.1240234375
+          ]
+        ],
+        "geom": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+        "old_stack_objects": [],
+        "render": [
+          31,
+          2660,
+          6780
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/"
+      }
+    },
+    "shape_0": [
+      17998,
+      8595,
+      8595
+    ],
+    "spacing_um": 8.64,
+    "vid": "20250521140437",
+    "volume": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/"
+  },
+  "PHerc0841": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [],
+    "old_ct_objects": [],
+    "old_tiles": [],
+    "safe_z0": 12805,
+    "scan": "20250719115350",
+    "segs": {
+      "20260220213127": {
+        "bounds_xyz": [
+          [
+            1752.7281494140625,
+            2430.689453125,
+            12624.3486328125
+          ],
+          [
+            4466.59375,
+            4875.7080078125,
+            16245.439453125
+          ]
+        ],
+        "geom": "PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/",
+        "old_stack_objects": [],
+        "render": [
+          28,
+          4220,
+          4760
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/"
+      },
+      "20260220214732": {
+        "bounds_xyz": [
+          [
+            1756.878173828125,
+            2449.063720703125,
+            12626.0283203125
+          ],
+          [
+            4944.48681640625,
+            4870.52880859375,
+            16238.0224609375
+          ]
+        ],
+        "geom": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/mesh/20260220214732-on-20250821151531-9.366um.tifxyz/",
+        "old_stack_objects": [],
+        "render": [
+          28,
+          4640,
+          4720
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/"
+      }
+    },
+    "shape_0": [
+      19400,
+      7703,
+      7703
+    ],
+    "spacing_um": 9.366,
+    "vid": "20250821151531",
+    "volume": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/"
+  }
+}

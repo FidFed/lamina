@@ -1,0 +1,2878 @@
+{
+  "cases": [
+    {
+      "center_zyx": [
+        8255.5,
+        4159.5,
+        5951.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "bcbf365c72d5f71ab8922c4b6b16f7bcb65ec0db981df94283a41db05dc5897b",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/64/32/46",
+      "direction_r": [
+        0.999587442294,
+        0.999547656358,
+        0.998736893057,
+        0.998061963629
+      ],
+      "file": "001.npy",
+      "id": "001",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 18.355,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.30148341885895,
+        -0.92113082906133,
+        0.24622295568427
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.999653653959,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.30148341885895,
+        0.92113082906133,
+        -0.24622295568427
+      ],
+      "origin_zyx": [
+        8192,
+        4096,
+        5888
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        679,
+        6912
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999940571283,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/5/54",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10559.5,
+        3519.5,
+        4671.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "bbae5b4d612d1be3fa95e8f94a1a200ff9944fb7063398349c04837d52a91247",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/27/36",
+      "direction_r": [
+        0.999750583593,
+        0.999724419715,
+        0.998239281526,
+        0.996113604864
+      ],
+      "file": "002.npy",
+      "id": "002",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.024,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.6805235489615,
+        -0.65345989000656,
+        -0.33147831220376
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.996406979518,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.6805235489615,
+        0.65345989000656,
+        0.33147831220376
+      ],
+      "origin_zyx": [
+        10496,
+        3456,
+        4608
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        640,
+        4928
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999963659722,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/5/38",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10303.5,
+        4159.5,
+        3391.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "15c72f9a497a4cee784d7931c92170e1e7d53e83d10ab1af551a39fa259db4a6",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/80/32/26",
+      "direction_r": [
+        0.999029654705,
+        0.9978337596,
+        0.995193227908,
+        0.990069940774
+      ],
+      "file": "003.npy",
+      "id": "003",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 31.86,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.34458641891121,
+        0.59084186297131,
+        -0.72949715068843
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.994993272869,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.34458641891121,
+        -0.59084186297131,
+        0.72949715068843
+      ],
+      "origin_zyx": [
+        10240,
+        4096,
+        3328
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2861,
+        2333
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999967579405,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/22/18",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10047.5,
+        5055.5,
+        4799.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "49b2dee63b4a1bb3d45fcfa89414b9ab0cb648965889e13cd2699af46a0fcc63",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/78/39/37",
+      "direction_r": [
+        0.999337463353,
+        0.999090791953,
+        0.995801325022,
+        0.991871607738
+      ],
+      "file": "004.npy",
+      "id": "004",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.695,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.08139577250222,
+        0.95394698571366,
+        -0.28872110533625
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.997885617142,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.08139577250222,
+        -0.95394698571366,
+        0.28872110533625
+      ],
+      "origin_zyx": [
+        9984,
+        4992,
+        4736
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1798,
+        1728
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999935365851,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/14/13",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10175.5,
+        3903.5,
+        4543.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "60385f1589bf692fabff3e26389233e0b8ba84af471d928b536cb4ccc8a3d65f",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/79/30/35",
+      "direction_r": [
+        0.999681294913,
+        0.999695667994,
+        0.998971960909,
+        0.998561675757
+      ],
+      "file": "005.npy",
+      "id": "005",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 23.117,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.52753248682133,
+        -0.58750451623265,
+        -0.61363500450541
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.998908002752,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.52753248682133,
+        0.58750451623265,
+        0.61363500450541
+      ],
+      "origin_zyx": [
+        10112,
+        3840,
+        4480
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1190,
+        5120
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999873373316,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/9/40",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        7871.5,
+        3519.5,
+        4415.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "b0a68c11f814ec61a8840c96ce7dc89f371a7f2f61a4ab9281622979c174202e",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/61/27/34",
+      "direction_r": [
+        0.99901699451,
+        0.998600798664,
+        0.994204887665,
+        0.98390957401
+      ],
+      "file": "007.npy",
+      "id": "007",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 19.393,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.46798779596099,
+        -0.88324625445734,
+        -0.02938497607022
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.99521248533,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.46798779596099,
+        0.88324625445734,
+        0.02938497607022
+      ],
+      "origin_zyx": [
+        7808,
+        3456,
+        4352
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        309,
+        5377
+      ],
+      "ref_width": 64,
+      "registration_r": 0.99993483153,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/2/42",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10303.5,
+        3647.5,
+        5439.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "525a93ce8a59fa2132f75711ea1912757181f5c7a410b24240057d65b875d4e6",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/80/28/42",
+      "direction_r": [
+        0.99901212285,
+        0.998590002917,
+        0.993742593593,
+        0.985716142519
+      ],
+      "file": "008.npy",
+      "id": "008",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 14.411,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.58114605192146,
+        -0.76004392767447,
+        0.29086507927433
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.982890669502,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.58114605192146,
+        0.76004392767447,
+        -0.29086507927433
+      ],
+      "origin_zyx": [
+        10240,
+        3584,
+        5376
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        951,
+        4143
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999947396317,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/7/32",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        9151.5,
+        4543.5,
+        3135.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "37d1842c2b65d755d0b37213fdfc78e24962c2e04603fc465441f01b2220e2cb",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/71/35/24",
+      "direction_r": [
+        0.999028391293,
+        0.99887184926,
+        0.996896317411,
+        0.995136022153
+      ],
+      "file": "009.npy",
+      "id": "009",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 21.057,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.05617817166369,
+        0.02080558110068,
+        -0.99820395752751
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.996048007199,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.05617817166369,
+        -0.02080558110068,
+        0.99820395752751
+      ],
+      "origin_zyx": [
+        9088,
+        4480,
+        3072
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1579,
+        2238
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999961790539,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/12/17",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10431.5,
+        3903.5,
+        5823.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "8bba6173d2d097f5e6e3d755a4f7a57da870eaac251b82ce3bef56d910a764c0",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/81/30/45",
+      "direction_r": [
+        0.999314854397,
+        0.998999927541,
+        0.994816313999,
+        0.980516278525
+      ],
+      "file": "010.npy",
+      "id": "010",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 12.891,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.28279425625438,
+        -0.43427307681355,
+        0.85523932520928
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.985063948524,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.28279425625438,
+        0.43427307681355,
+        -0.85523932520928
+      ],
+      "origin_zyx": [
+        10368,
+        3840,
+        5760
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        924,
+        3644
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999967744026,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/7/28",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        8383.5,
+        4287.5,
+        3007.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "67d1eb01bd320f7eeb8d426ba4316c5beecd41f116d4afa4212d794014e7a523",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/65/33/23",
+      "direction_r": [
+        0.999743273649,
+        0.999462219198,
+        0.998522010951,
+        0.996713167967
+      ],
+      "file": "011.npy",
+      "id": "011",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 19.823,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.25650766271734,
+        0.22603174413446,
+        -0.93974117160568
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.995909556034,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.25650766271734,
+        -0.22603174413446,
+        0.93974117160568
+      ],
+      "origin_zyx": [
+        8320,
+        4224,
+        2944
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        832,
+        2589
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999959081964,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/6/20",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9791.5,
+        3007.5,
+        3647.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "ed661287ed22ce9fe053ba86b6eba5c428544d99d6d3690b8b9e9db088fa13ed",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/76/23/28",
+      "direction_r": [
+        0.999117725652,
+        0.998798902864,
+        0.99248687726,
+        0.988268614549
+      ],
+      "file": "012.npy",
+      "id": "012",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 22.281,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.1788905680729,
+        -0.81084547066369,
+        -0.55725020175746
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.988407231782,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.1788905680729,
+        0.81084547066369,
+        0.55725020175746
+      ],
+      "origin_zyx": [
+        9728,
+        2944,
+        3584
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2442,
+        3847
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999964977562,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/19/30",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        8511.5,
+        4927.5,
+        4031.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "b8a9210f2d2699f86b2b9a43b2e792616b34571b60c984d1246948694953a5fc",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/66/38/31",
+      "direction_r": [
+        0.999889261778,
+        0.999904262076,
+        0.999798031321,
+        0.999502192758
+      ],
+      "file": "013.npy",
+      "id": "013",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 21.158,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.12887744679383,
+        0.75032522983579,
+        -0.64838464909325
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.999732119838,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.12887744679383,
+        -0.75032522983579,
+        0.64838464909325
+      ],
+      "origin_zyx": [
+        8448,
+        4864,
+        3968
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        935,
+        1158
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999949859697,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/7/9",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10559.5,
+        4287.5,
+        5951.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "18739b224ae9f1e39d45a5e50d254948ccbf52837cd0061497f831ba0b2f14d2",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/33/46",
+      "direction_r": [
+        0.998450918952,
+        0.997318030074,
+        0.990979913096,
+        0.962750852214
+      ],
+      "file": "014.npy",
+      "id": "014",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 26.46,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.31199708683509,
+        0.15705284712113,
+        0.93701239106938
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.983157615683,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.31199708683509,
+        -0.15705284712113,
+        -0.93701239106938
+      ],
+      "origin_zyx": [
+        10496,
+        4224,
+        5888
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        910,
+        3203
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999965106041,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/7/25",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10175.5,
+        4415.5,
+        4031.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "5082799032711383a7a22545b084fe7a5df26bb76252c204a7a5e57ae07a3ef1",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/79/34/31",
+      "direction_r": [
+        0.998481692777,
+        0.998252405271,
+        0.994102501203,
+        0.9852684477
+      ],
+      "file": "015.npy",
+      "id": "015",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.457,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.37437834414563,
+        -0.84835738248625,
+        -0.37434022895737
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.986174501825,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.37437834414563,
+        0.84835738248625,
+        0.37434022895737
+      ],
+      "origin_zyx": [
+        10112,
+        4352,
+        3968
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1334,
+        694
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999963201982,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/5",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        9535.5,
+        4671.5,
+        4159.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "d10ec42957bfe86743230590af2b00ba784349ed19be8af620651a5152a70f22",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/74/36/32",
+      "direction_r": [
+        0.999832140976,
+        0.999797320024,
+        0.999380549445,
+        0.998754187886
+      ],
+      "file": "016.npy",
+      "id": "016",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 18.011,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.35673497676392,
+        0.70978548082764,
+        -0.6074082050479
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.999049944633,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.35673497676392,
+        -0.70978548082764,
+        0.6074082050479
+      ],
+      "origin_zyx": [
+        9472,
+        4608,
+        4096
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2055,
+        1168
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999954638438,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/16/9",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        7871.5,
+        4799.5,
+        3135.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "781ca30a1cfb2c769008aa3bcdbc63ff0e734065e2f2ea7d06d4d493ebe366d6",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/61/37/24",
+      "direction_r": [
+        0.999116131437,
+        0.998758462114,
+        0.996020175435,
+        0.985695344284
+      ],
+      "file": "018.npy",
+      "id": "018",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 18.795,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.2217343852769,
+        0.91859799502712,
+        -0.32712625378901
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.995133248527,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.2217343852769,
+        -0.91859799502712,
+        0.32712625378901
+      ],
+      "origin_zyx": [
+        7808,
+        4736,
+        3072
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        297,
+        2061
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999927985613,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/2/16",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        8639.5,
+        3135.5,
+        3775.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "ee9382b1e622dbeb7ff49a396df9743807feccb915a6f25b85de2ab37c22d78f",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/67/24/29",
+      "direction_r": [
+        0.9532326473,
+        0.940736567017,
+        0.867148886655,
+        0.77425798097
+      ],
+      "file": "019.npy",
+      "id": "019",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.807,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.39273582561087,
+        -0.78388991995115,
+        0.48091076581911
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.914836981584,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.39273582561087,
+        0.78388991995115,
+        -0.48091076581911
+      ],
+      "origin_zyx": [
+        8576,
+        3072,
+        3712
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1190,
+        4255
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999930522529,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/9/33",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9663.5,
+        4287.5,
+        5951.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "742cf9df0da2bc111a42dcfe29044d8413b6d9fdd2af03f7ee0a11fcde20c53f",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/75/33/46",
+      "direction_r": [
+        0.990595733343,
+        0.988803667054,
+        0.971685274155,
+        0.962903895873
+      ],
+      "file": "020.npy",
+      "id": "020",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.605,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.12076180731595,
+        -0.07713230787942,
+        0.98968034888795
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.973814508795,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.12076180731595,
+        0.07713230787942,
+        -0.98968034888795
+      ],
+      "origin_zyx": [
+        9600,
+        4224,
+        5888
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1856,
+        3520
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999953314301,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/14/27",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10175.5,
+        4415.5,
+        5951.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "a7b68c3d362e6ea659190a0a7542fdb276335de20d946c21891e7eebb6db393c",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/79/34/46",
+      "direction_r": [
+        0.999638099781,
+        0.999631950133,
+        0.998049444975,
+        0.992013391514
+      ],
+      "file": "021.npy",
+      "id": "021",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 25.143,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.14180856616641,
+        0.32575472621163,
+        0.93475889346538
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.987182468617,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.14180856616641,
+        -0.32575472621163,
+        -0.93475889346538
+      ],
+      "origin_zyx": [
+        10112,
+        4352,
+        5888
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1334,
+        3200
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999961023936,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/25",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10303.5,
+        4799.5,
+        3903.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "d0e7464078bfd823b27c70c6b1397c0303b619643a3f434020b94c3fd4bde68a",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/80/37/30",
+      "direction_r": [
+        0.995067276182,
+        0.995804973538,
+        0.993719790664,
+        0.990297182696
+      ],
+      "file": "023.npy",
+      "id": "023",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 25.934,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.67151892384011,
+        0.73616619016265,
+        -0.08439001946933
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.988092723258,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.67151892384011,
+        -0.73616619016265,
+        0.08439001946933
+      ],
+      "origin_zyx": [
+        10240,
+        4736,
+        3840
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2871,
+        1451
+      ],
+      "ref_width": 64,
+      "registration_r": 0.998766256484,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/22/11",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9535.5,
+        5311.5,
+        4927.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "659f732e286e0309751fa8e8c42726ea95dd7feaac68aa2e8f233f4361f0d2df",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/74/41/38",
+      "direction_r": [
+        0.953591643299,
+        0.961465131685,
+        0.9300862747,
+        0.941469661723
+      ],
+      "file": "024.npy",
+      "id": "024",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 20.682,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.42630114255714,
+        0.80514920136316,
+        -0.41231310844884
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.998179206685,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.42630114255714,
+        -0.80514920136316,
+        0.41231310844884
+      ],
+      "origin_zyx": [
+        9472,
+        5248,
+        4864
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2222,
+        142
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999929581069,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/17/1",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9919.5,
+        3775.5,
+        5183.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "f6d0e3140540d59557b801e3d21c6e09ffef6e73fd8ee36677a9300cd43c72a5",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/77/29/40",
+      "direction_r": [
+        0.999716296173,
+        0.999764805726,
+        0.999608705648,
+        0.998784852066
+      ],
+      "file": "025.npy",
+      "id": "025",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.337,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.65151885824261,
+        -0.7031333078664,
+        -0.28482754207258
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.999101302432,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.65151885824261,
+        0.7031333078664,
+        0.28482754207258
+      ],
+      "origin_zyx": [
+        9856,
+        3712,
+        5120
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1344,
+        4411
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999888160693,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/34",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10047.5,
+        3007.5,
+        5567.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "fb9a2fab7d87b3af9689cd6c831da333e6bd9130f1567317bb305fc67ca4f741",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/78/23/43",
+      "direction_r": [
+        0.999236038638,
+        0.998515889631,
+        0.993618358214,
+        0.9830305297
+      ],
+      "file": "026.npy",
+      "id": "026",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 27.6,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.2152725232626,
+        -0.81739211429258,
+        0.53434808151658
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.98397940389,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.2152725232626,
+        0.81739211429258,
+        -0.53434808151658
+      ],
+      "origin_zyx": [
+        9984,
+        2944,
+        5504
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2715,
+        6020
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999962074439,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/21/47",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10815.5,
+        3391.5,
+        5183.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "9ecf6f2ca2eebfd8eb9c3a92f8282c90202ba796990253eb6a67a5813d5df955",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/84/26/40",
+      "direction_r": [
+        0.998573454794,
+        0.998058196186,
+        0.993135082604,
+        0.978234352989
+      ],
+      "file": "027.npy",
+      "id": "027",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 21.378,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.35856470695532,
+        -0.91757445234226,
+        0.17172208749852
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.985930356206,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.35856470695532,
+        0.91757445234226,
+        -0.17172208749852
+      ],
+      "origin_zyx": [
+        10752,
+        3328,
+        5120
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        320,
+        4408
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999967900621,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/2/34",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        9407.5,
+        2879.5,
+        4671.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "6502e897805063c65d2abaf16a29e2325990f51910c67cf1ed14259d66c24bde",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/73/22/36",
+      "direction_r": [
+        0.99979634396,
+        0.999706916522,
+        0.998592499253,
+        0.997903591376
+      ],
+      "file": "028.npy",
+      "id": "028",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 14.094,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.7312845252032,
+        -0.65537094057089,
+        0.18897585415485
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.99803362289,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.7312845252032,
+        0.65537094057089,
+        -0.18897585415485
+      ],
+      "origin_zyx": [
+        9344,
+        2816,
+        4608
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2111,
+        5056
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999955831972,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/16/39",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9791.5,
+        4927.5,
+        4287.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "59af116ffb70289d01aacf0229311221f30fd670f27a408651faf6817cfd12ea",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/76/38/33",
+      "direction_r": [
+        0.999638717163,
+        0.999430211247,
+        0.997561715195,
+        0.995424761397
+      ],
+      "file": "030.npy",
+      "id": "030",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 21.007,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.37500347094974,
+        0.52624499294248,
+        -0.76317665332386
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.994902384689,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.37500347094974,
+        -0.52624499294248,
+        0.76317665332386
+      ],
+      "origin_zyx": [
+        9728,
+        4864,
+        4224
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2206,
+        6208
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999969062274,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/17/48",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        12735.5,
+        3263.5,
+        4031.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "c682253dd172f7f2802ed3c383587c528cb9d33aa5dbe9f03bbad52b45ed1ef5",
+      "ct_source": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/25/31",
+      "direction_r": [
+        0.999274875513,
+        0.99827025137,
+        0.993120377414,
+        0.985996376233
+      ],
+      "file": "031.npy",
+      "id": "031",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.341,
+      "mesh_source": "PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.03634649915627,
+        -0.70352122646767,
+        0.70974419047183
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.991218003767,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.03634649915627,
+        0.70352122646767,
+        -0.70974419047183
+      ],
+      "origin_zyx": [
+        12672,
+        3200,
+        3968
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 28,
+      "ref_origin_yx": [
+        64,
+        2341
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999965766794,
+      "safe_z0_exclusive": 12805,
+      "sample": "PHerc0841",
+      "segment": "20260220213127",
+      "sign": 1,
+      "spacing_um": 9.366,
+      "stack_source": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/0/0/0/18",
+      "volume": "20250821151531"
+    },
+    {
+      "center_zyx": [
+        10559.5,
+        4799.5,
+        4543.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "975abe67f52fbdfab32281a550be3c907b5694e812fc4294f038afa80642d86a",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/37/35",
+      "direction_r": [
+        0.999704838859,
+        0.999690177899,
+        0.998196937021,
+        0.997222491062
+      ],
+      "file": "032.npy",
+      "id": "032",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 30.83,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.46001671201198,
+        0.86748116290747,
+        -0.18937015781371
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.996702894375,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.46001671201198,
+        -0.86748116290747,
+        0.18937015781371
+      ],
+      "origin_zyx": [
+        10496,
+        4736,
+        4480
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1338,
+        6549
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999965058872,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/51",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        9023.5,
+        3903.5,
+        6079.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "70e2137e83cfb6b8c805100e4ced744740b6c3c8a6778d98cc4936b8c04c80bb",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/70/30/47",
+      "direction_r": [
+        0.999702798805,
+        0.999597462726,
+        0.998508321188,
+        0.995456934715
+      ],
+      "file": "033.npy",
+      "id": "033",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 27.039,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.4731831498266,
+        -0.73171131629753,
+        0.49060804755151
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.99524694722,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.4731831498266,
+        0.73171131629753,
+        -0.49060804755151
+      ],
+      "origin_zyx": [
+        8960,
+        3840,
+        6016
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1469,
+        6800
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999960402585,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/11/53",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        8767.5,
+        3519.5,
+        5183.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "132dba95860763d097c56bb7a6bccd410607d636446fdb7d0bc0a09a1080307b",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/68/27/40",
+      "direction_r": [
+        0.997486213527,
+        0.99569410469,
+        0.989027268618,
+        0.978586291782
+      ],
+      "file": "034.npy",
+      "id": "034",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 21.44,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.39920599272353,
+        -0.91514672044821,
+        0.05604511956019
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.983772634297,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.39920599272353,
+        0.91514672044821,
+        -0.05604511956019
+      ],
+      "origin_zyx": [
+        8704,
+        3456,
+        5120
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1297,
+        5776
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999919608371,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/10/45",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9919.5,
+        4031.5,
+        6079.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "69359c45e9ea08cbda2a9c26f777a3cf8ee9e212008a0c613044ef7e9701cf1f",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/77/31/47",
+      "direction_r": [
+        0.999911388023,
+        0.999857161138,
+        0.999268718761,
+        0.999100425432
+      ],
+      "file": "035.npy",
+      "id": "035",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 24.439,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.01763674775354,
+        -0.12228937693534,
+        0.99233777183852
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.999270679362,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.01763674775354,
+        0.12228937693534,
+        -0.99233777183852
+      ],
+      "origin_zyx": [
+        9856,
+        3968,
+        6016
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2320,
+        7095
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999958156702,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/18/55",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9023.5,
+        3647.5,
+        3135.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "20958fa04ebc1fe090acbc4ede8623d29650c2960c605dd59354c7f65ed8950e",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/70/28/24",
+      "direction_r": [
+        0.999895784512,
+        0.999849124454,
+        0.997780739873,
+        0.996377247827
+      ],
+      "file": "036.npy",
+      "id": "036",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 13.273,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.2702337418313,
+        -0.21807382856989,
+        -0.93777264305839
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.997376081726,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.2702337418313,
+        0.21807382856989,
+        0.93777264305839
+      ],
+      "origin_zyx": [
+        8960,
+        3584,
+        3072
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1585,
+        3136
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999964723043,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/12/24",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10559.5,
+        4671.5,
+        5695.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "b38dc38d8ac0f105df76cc1305e8a87f1e2309a95165ca0572d21615af5df54c",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/36/44",
+      "direction_r": [
+        0.999615735837,
+        0.999410017757,
+        0.998061131956,
+        0.994888327372
+      ],
+      "file": "037.npy",
+      "id": "037",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 26.432,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.20884820370071,
+        0.75975287066861,
+        0.61575807207198
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.993600948276,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.20884820370071,
+        -0.75975287066861,
+        -0.61575807207198
+      ],
+      "origin_zyx": [
+        10496,
+        4608,
+        5632
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1045,
+        2734
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999961545829,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/8/21",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10687.5,
+        3775.5,
+        4159.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "e729d05345116687eeb8583e99886973318aed7dd1d622fbf39d0d0c61e82df5",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/83/29/32",
+      "direction_r": [
+        0.993153967504,
+        0.993620100879,
+        0.982653553138,
+        0.962367794583
+      ],
+      "file": "038.npy",
+      "id": "038",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 16.441,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.57997360541146,
+        -0.08696901449908,
+        -0.80997963402983
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.977100135005,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.57997360541146,
+        0.08696901449908,
+        0.80997963402983
+      ],
+      "origin_zyx": [
+        10624,
+        3712,
+        4096
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        385,
+        443
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999966300231,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/3/3",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10047.5,
+        5055.5,
+        5439.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "60fe362717bd74f18f4b2c4ff0aa9013bbbd10bd0ee8c03e9d032a4e438e88e0",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/78/39/42",
+      "direction_r": [
+        0.99550198148,
+        0.994678181242,
+        0.981913219627,
+        0.960932121683
+      ],
+      "file": "039.npy",
+      "id": "039",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 14.195,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.68877561927455,
+        0.63503730964032,
+        0.34973670333231
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.967518380095,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.68877561927455,
+        -0.63503730964032,
+        -0.34973670333231
+      ],
+      "origin_zyx": [
+        9984,
+        4992,
+        5376
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1728,
+        2432
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999966956149,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/13/19",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10431.5,
+        4927.5,
+        5183.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "2a47501e6c5ffc5cdfe759e2f1ec17daaf70a1dbef33dfa59e6fb2f7b55379f6",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/81/38/40",
+      "direction_r": [
+        0.999441988408,
+        0.999577902079,
+        0.999240856279,
+        0.998521258718
+      ],
+      "file": "040.npy",
+      "id": "040",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 21.639,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.38170435690744,
+        0.91120787408817,
+        0.15492576970147
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.998647139887,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.38170435690744,
+        -0.91120787408817,
+        -0.15492576970147
+      ],
+      "origin_zyx": [
+        10368,
+        4864,
+        5120
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1290,
+        2176
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999751475048,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/17",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        12735.5,
+        3007.5,
+        3647.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "96b8cf8d44e31cb958ab10947f90958dc8ce4364a1188d4c522674ae3b52de3a",
+      "ct_source": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/23/28",
+      "direction_r": [
+        0.999004771221,
+        0.997539163026,
+        0.990536922806,
+        0.990609389449
+      ],
+      "file": "041.npy",
+      "id": "041",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 28.66,
+      "mesh_source": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/mesh/20260220214732-on-20250821151531-9.366um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.20960367810034,
+        -0.82876321328938,
+        0.51886205722241
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.992541019559,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.20960367810034,
+        0.82876321328938,
+        -0.51886205722241
+      ],
+      "origin_zyx": [
+        12672,
+        2944,
+        3584
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 28,
+      "ref_origin_yx": [
+        563,
+        1817
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999973660405,
+      "safe_z0_exclusive": 12805,
+      "sample": "PHerc0841",
+      "segment": "20260220214732",
+      "sign": 1,
+      "spacing_um": 9.366,
+      "stack_source": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/0/0/4/14",
+      "volume": "20250821151531"
+    },
+    {
+      "center_zyx": [
+        10303.5,
+        2495.5,
+        4671.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "80560ad867a3941a171657fd64b64d0cd11583306dc08606269fe0b5852b3047",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/80/19/36",
+      "direction_r": [
+        0.999798534359,
+        0.9998327381,
+        0.999421828274,
+        0.998715958778
+      ],
+      "file": "042.npy",
+      "id": "042",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 26.915,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.465671127395,
+        -0.70884296404579,
+        0.52980378767375
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.99946984611,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.465671127395,
+        0.70884296404579,
+        -0.52980378767375
+      ],
+      "origin_zyx": [
+        10240,
+        2432,
+        4608
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        3090,
+        5021
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999936516451,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/24/39",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10175.5,
+        5055.5,
+        4799.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "0c517995217120c110ecbb73f03bcb3cb22efb3466f79299d36175ab90390ec5",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/79/39/37",
+      "direction_r": [
+        0.997786373346,
+        0.99745915016,
+        0.990559875332,
+        0.98070820207
+      ],
+      "file": "043.npy",
+      "id": "043",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 14.894,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.22165357958094,
+        0.63037986901891,
+        -0.74396969790084
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.987397575156,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.22165357958094,
+        -0.63037986901891,
+        0.74396969790084
+      ],
+      "origin_zyx": [
+        10112,
+        4992,
+        4736
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2688,
+        545
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999969801864,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/21/4",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        9919.5,
+        3903.5,
+        5695.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "0de9fd1696ea6eb07ef6cab1b8d30c8baae0522abfae780462d0dfafa7e4e655",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/77/30/44",
+      "direction_r": [
+        0.999625983033,
+        0.999594622064,
+        0.998342784297,
+        0.997290320804
+      ],
+      "file": "044.npy",
+      "id": "044",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 25.521,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.32384696774293,
+        -0.75695294745299,
+        0.56757852040572
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.998640887699,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.32384696774293,
+        0.75695294745299,
+        -0.56757852040572
+      ],
+      "origin_zyx": [
+        9856,
+        3840,
+        5632
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1408,
+        3883
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999924961111,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/11/30",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        9791.5,
+        3647.5,
+        3263.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "9c94101dfaf0110c693bacd7bcaed846e4df13731ca30dd4dcca6c6fb7708530",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/76/28/25",
+      "direction_r": [
+        0.999914517015,
+        0.999932110397,
+        0.999878802207,
+        0.999784995633
+      ],
+      "file": "047.npy",
+      "id": "047",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 25.66,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.04441258423634,
+        -0.40834069132562,
+        -0.9117485410842
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.999780508529,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.04441258423634,
+        0.40834069132562,
+        0.9117485410842
+      ],
+      "origin_zyx": [
+        9728,
+        3584,
+        3200
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2351,
+        3078
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999952400124,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/18/24",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10943.5,
+        3903.5,
+        5823.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "abd1c29712727f79fb0f95f520c4c876b3efb103eb9f923f7078fbd12876fe95",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/30/45",
+      "direction_r": [
+        0.996806682427,
+        0.995035463441,
+        0.988525633686,
+        0.971282741968
+      ],
+      "file": "048.npy",
+      "id": "048",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 14.248,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        -0.34356549031202,
+        -0.34289912347152,
+        0.87428996619492
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.987764207149,
+      "normal_increasing": true,
+      "normal_zyx": [
+        0.34356549031202,
+        0.34289912347152,
+        -0.87428996619492
+      ],
+      "origin_zyx": [
+        10880,
+        3840,
+        5760
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        398,
+        3491
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999768473067,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/3/27",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        7743.5,
+        3775.5,
+        3263.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "be6c6e937088bd27cc7ae6a28eb5343736a564f2cbe325451901bbff1c1fd3ab",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/60/29/25",
+      "direction_r": [
+        0.999674712627,
+        0.999520048459,
+        0.996484843177,
+        0.990050007735
+      ],
+      "file": "049.npy",
+      "id": "049",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 12.08,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": [
+        0.21772009646112,
+        -0.18814165041251,
+        -0.95770594598604
+      ],
+      "native_xyz_sign": -1,
+      "normal_coherence": 0.992527247147,
+      "normal_increasing": true,
+      "normal_zyx": [
+        -0.21772009646112,
+        0.18814165041251,
+        0.95770594598604
+      ],
+      "origin_zyx": [
+        7680,
+        3712,
+        3200
+      ],
+      "reasons": [],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        256,
+        3354
+      ],
+      "ref_width": 64,
+      "registration_r": 0.999972346442,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": 1,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/2/26",
+      "volume": "20250521133212"
+    }
+  ],
+  "excluded": [
+    {
+      "center_zyx": [
+        9535.5,
+        4031.5,
+        5567.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "b838bd5b2f677a4f3ce2df34bb4eda7652df9bcbce65e1e62b4d9e98e1fbe8b9",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/74/31/43",
+      "direction_r": [
+        0.991391690427,
+        0.992599690435,
+        0.972117480783,
+        0.952800237177
+      ],
+      "file": null,
+      "id": "006",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 21.363,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.977067362362,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        9472,
+        3968,
+        5504
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1836,
+        4032
+      ],
+      "ref_width": 64,
+      "registration_r": 0.892844283211,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": null,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/14/31",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        8895.5,
+        5567.5,
+        4799.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "486d945bee503da46502f0cd5698a8038da4c1d32d53145915f08cdb0b21185b",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/69/43/37",
+      "direction_r": [
+        0.936510727661,
+        0.937559822618,
+        0.974512395933,
+        0.984985446087
+      ],
+      "file": null,
+      "id": "017",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 15.348,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.999710305934,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        8832,
+        5504,
+        4736
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        1152,
+        60
+      ],
+      "ref_width": 64,
+      "registration_r": 0.587285511999,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": null,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/9/0",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        10943.5,
+        4671.5,
+        5311.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "257c0d33b97ea10e5283167271b0dec87c27a8f780206eaddf4a16bda2cba7b2",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/36/41",
+      "direction_r": [
+        0.964481757139,
+        0.960107954594,
+        0.951166699031,
+        0.976586515416
+      ],
+      "file": null,
+      "id": "022",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 14.166,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.997167232754,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        10880,
+        4608,
+        5248
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        647,
+        2304
+      ],
+      "ref_width": 64,
+      "registration_r": 0.800467633223,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": null,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/5/18",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        7359.5,
+        3775.5,
+        5439.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "386a40936a06691084d768bfd98f2c9ac5c5f8732a2f4c51c5b5abc1e3c66cc8",
+      "ct_source": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/57/29/42",
+      "direction_r": [
+        0.918466796214,
+        0.895217346707,
+        0.820197200309,
+        0.790993020218
+      ],
+      "file": null,
+      "id": "029",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 17.761,
+      "mesh_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.907449573741,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        7296,
+        3712,
+        5376
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        20,
+        6684
+      ],
+      "ref_width": 64,
+      "registration_r": 0.410505438798,
+      "safe_z0_exclusive": 10470,
+      "sample": "PHerc0306B",
+      "segment": "20261028110559",
+      "sign": null,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/0/52",
+      "volume": "20250521133212"
+    },
+    {
+      "center_zyx": [
+        12735.5,
+        3391.5,
+        4159.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "7783384be1a703fd4283ae34dfcc2a4436ef1eed8384ff1a10656e124c4d476c",
+      "ct_source": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/26/32",
+      "direction_r": [
+        0.959605095406,
+        0.911250533612,
+        0.935345195538,
+        0.978965774189
+      ],
+      "file": null,
+      "id": "045",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 25.319,
+      "mesh_source": "PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.994755736054,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        12672,
+        3328,
+        4096
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 28,
+      "ref_origin_yx": [
+        60,
+        2496
+      ],
+      "ref_width": 64,
+      "registration_r": 0.653263856994,
+      "safe_z0_exclusive": 12805,
+      "sample": "PHerc0841",
+      "segment": "20260220213127",
+      "sign": null,
+      "spacing_um": 9.366,
+      "stack_source": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/0/0/0/19",
+      "volume": "20250821151531"
+    },
+    {
+      "center_zyx": [
+        10943.5,
+        4415.5,
+        5951.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "0d552cee21ef85b7e7fb949fc53dd8720429932b5b8ac6cfe7bd4aa1dac67f7e",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/34/46",
+      "direction_r": [
+        0.975851096729,
+        0.980960371029,
+        0.938820728949,
+        0.833794738066
+      ],
+      "file": null,
+      "id": "046",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 12.685,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.981227014492,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        10880,
+        4352,
+        5888
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        560,
+        2972
+      ],
+      "ref_width": 64,
+      "registration_r": 0.765447367817,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": null,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/4/23",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        9535.5,
+        4287.5,
+        4415.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "7f887aa057afb11b85b867e0ad8d60dbb9149f0c3cbb9b4d993b1fbd60529317",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/74/33/34",
+      "direction_r": [
+        0.964788275886,
+        0.967063381346,
+        0.951512904293,
+        0.892682928962
+      ],
+      "file": null,
+      "id": "050",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 20.816,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.963226883528,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        9472,
+        4224,
+        4352
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        2076,
+        5180
+      ],
+      "ref_width": 64,
+      "registration_r": 0.730248199,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": null,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/16/40",
+      "volume": "20250521140437"
+    },
+    {
+      "center_zyx": [
+        10943.5,
+        4287.5,
+        4287.5
+      ],
+      "control_l0_zyx": null,
+      "control_source": null,
+      "ct_sha256": "7b60ba80800eeef517ca4315cda984624874771675e9d441cc690c846deffb0d",
+      "ct_source": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/33/33",
+      "direction_r": [
+        0.977720930228,
+        0.979576657137,
+        0.991312294423,
+        0.994046239366
+      ],
+      "file": null,
+      "id": "051",
+      "interlevel_r": null,
+      "level": 0,
+      "margin_l2_or_l0": 12.491,
+      "mesh_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+      "native_xyz_normal_zyx": null,
+      "native_xyz_sign": null,
+      "normal_coherence": 0.994275236161,
+      "normal_increasing": null,
+      "normal_zyx": null,
+      "origin_zyx": [
+        10880,
+        4224,
+        4224
+      ],
+      "reasons": [
+        "central correlation below .90"
+      ],
+      "ref_count": 4096,
+      "ref_depth": 31,
+      "ref_origin_yx": [
+        660,
+        6176
+      ],
+      "ref_width": 64,
+      "registration_r": 0.877125295602,
+      "safe_z0_exclusive": 11870,
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sign": null,
+      "spacing_um": 8.64,
+      "stack_source": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/5/48",
+      "volume": "20250521140437"
+    }
+  ],
+  "native_basis": "native_xyz_sign multiplies the XYZ column cross row normal, stored as native_xyz_normal_zyx in ZYX order",
+  "order": "unit normal in ZYX pointing toward increasing ordered stack index",
+  "plan": {
+    "PIANO.md": "d1a8ce7f5d4cb714b2858147b0c2837817bbcddd37bf1e0989bcdfaee314ae76",
+    "finestre.py": "2874df346432659d3257a04467d134a0fecc7f37d0dbedb79976b4d408cf3572",
+    "select_holdout.py": "589bfa7106e04737b897dbb8d40577aee3f4cc8da712a0a67cfe883ac485a722",
+    "selection.json": "124d5d451223d4f57f3ce62d6d0fdbd0800bfba5fba02e4b3e1c1dfee81875a3",
+    "sources.json": "b9df3603dc978a82d197950e7619e2924e40fd16775c96b062996641db61a6bc"
+  },
+  "schema": 2,
+  "sign_basis": "sign multiplies the cross product of column and row derivatives expressed directly in ZYX",
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/",
+  "units": "voxel coordinates at the indicated level. origin is the first included voxel"
+}

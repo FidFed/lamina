@@ -1,0 +1,5 @@
+# Nota prima di applicare il metodo
+
+28 dicembre 2026, 13.14 UTC, prima della ricezione delle griglie anonime e delle misure di Lamina. Il primo preventivo era di cinque aree per rotolo. Il preparatore ha fissato su sole geometrie un piano di 24 aree, con 7 su PHerc0800, 7 su PHerc1447, 5 su PHerc0343 e 5 su PHerc0211. Lo scopo delle quattro posizioni aggiunte è rappresentare convenzioni diverse anche all’interno di uno stesso rotolo. Non è stato esaminato alcun risultato di Lamina per la selezione. Verrà usato **l’intero piano di 24** secondo gli stessi criteri e soglie, senza sostituire i casi. Sarà riportato separatamente l’esito sui 5 casi per rotolo con i primi indici anonimi previsti (prima delle esclusioni), come controllo di sensibilità. Questo sottoinsieme non condiziona il risultato principale.
+
+Il file di selezione ha impronta SHA-256 `42c2607c49bf6057d6c66cb1ae763fbbdf1b39810d59810066696d4f44505b38` e il piano di campionamento `e6ce13fc07708bb851fd71bd004b39cbd5e481be19b7e35e5fda479783ea3b30`. Sono registrazioni locali, senza attestazione esterna.

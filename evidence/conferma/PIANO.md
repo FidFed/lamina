@@ -1,0 +1,21 @@
+# Verifica aggiuntiva dell’ordine degli strati
+
+Protocollo locale, 28 dicembre 2026. La scelta dei nuovi cubi si basa soltanto sulle geometrie e sugli ingombri storici. Non ho letto valori degli stimatori sulle nuove aree, etichette di inchiostro o scansioni nuove prima della selezione. Non è una preregistrazione esterna. Il criterio di scelta è stato raffinato sui conteggi e sui vincoli geometrici, in particolare aumentando la densità di posizioni candidate su PHerc0800. Il gruppo di destinazione è di venti aree per campione, o tutte quelle ammissibili se ne restano meno.
+
+## Aree e separazione
+
+I frammenti PHerc0009B e PHerc0500P2 e i rotoli PHerc0800 e PHerc0211 sono già rappresentati nelle prove precedenti. Si tratta di nuove zone delle medesime scansioni e dei medesimi segmenti, non di campioni materiali prima sconosciuti. Eventuali correlazioni fra ritagli di uno stesso oggetto possono essere forti.
+
+Congelare prima degli scaricamenti delle intensità l’elenco delle coordinate e i criteri di verifica. Usare un singolo blocco nativo di 128³ per prova. Livello 0 per i due rotoli e livello 2 per i due frammenti. Riservare il terzo superiore in z del volume di origine e altri 128 voxel nativi di guardia, anche sui frammenti dove il bando non lo richiede. Scartare intere tessere di controllo degli strati se il loro inviluppo completo e la profondità di campionamento possono entrare nella zona esclusa. Le geometrie già disponibili servono a questo controllo. Non usare dati di intensità da quella zona.
+
+Per i nuovi cubi escludere l’intersezione con tutti i cubi preesistenti della stessa scansione, anche con gli altri componenti dei gruppi in esame. Tenere separati i blocchi di controllo già scaricati e gli inviluppi conservativi degli strati precedentemente esaminati. I cubi possono risultare adiacenti, senza voxel in comune. Sui rotoli esaminare solo una finestra di 64 × 64 punti nella tessera di controllo. Con un margine di almeno 12 voxel, anche gli scostamenti usati per il controllo e le celle per l’interpolazione sono interni al nuovo cubo. Sui frammenti esaminare la tessera di 128 × 128 punti a risoluzione nativa. Verificare che il blocco ausiliario L0 sia contenuto nella regione del corrispondente L2, e tenere separati gli inviluppi completi. Nessuna tessera di controllo può essere riutilizzata.
+
+## Riferimento e criteri di accettazione
+
+Per ogni area calcolare i punti ai centri di pixel della superficie tramite interpolazione bilineare della griglia, usando la scala dei metadati. Il versore candidato è il prodotto vettoriale delle tangenti secondo colonna e riga espresso direttamente nelle coordinate Z,Y,X del programma. Si risolve il segno confrontando la TAC interpolata trilinearmente con le intensità della pila pubblicata. Quando la profondità è pari, il centro è la media dei due strati centrali e lo spostamento minimo delle coppie è aumentato di mezzo voxel. Le distanze nominali sono 1, 2, 4 e 6 voxel. Riferimento finale per il confronto con un predittore per cubo è il versore medio rinormalizzato della finestra, orientato nel verso d’indice crescente della pila.
+
+Per i frammenti si verifica il segno direttamente nel volume L0 su almeno 1.600 punti della tessera. Si osserva inoltre la corrispondenza tra la media delle celle elementari 4³ e i valori L2 negli stessi 32³ siti. Per i rotoli si usano tutti i 4.096 punti della finestra. Richiedere correlazione centrale almeno 0,90, quattro correlazioni delle differenze con lo stesso segno e modulo almeno 0,50, norma della media dei versori almeno 0,80. Sui frammenti richiedere anche correlazione fra livelli almeno 0,98. Altrimenti escludere il riferimento dal confronto annotandone il motivo e lasciando la posizione vacante. Nessuna sostituzione. Evitare la pubblicazione di immagini o testi. La concordanza con una pila preesistente non è una dimostrazione anatomica su quale sia la faccia scritta del papiro.
+
+## Separazione delle informazioni
+
+Conservare soltanto i tensori numerati 128 × 128 × 128 di tipo uint8, in ordine Z,Y,X, nella directory anonima. Nessuna informazione per scegliere fra una scansione e l’altra viene fornita al metodo. Tenere distinta la chiave di valutazione. Nessuna selezione in base all’esito delle previsioni, neppure dopo la preparazione dei riferimenti.

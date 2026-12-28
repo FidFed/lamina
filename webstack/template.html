@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; worker-src blob:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Lamina · Local stack</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header><div class="top">
+<div class="word">
+<svg viewBox="0 0 42 38" width="43" height="39" fill="none" aria-hidden="true">
+<path d="M2 23l19 11 19-11" stroke="#98432b" stroke-width="2.6"/>
+<path d="M2 16l19 11 19-11" stroke="currentColor" stroke-width="2.6"/>
+<path d="M2 10L21 0l19 10-19 10Z" fill="currentColor"/><path d="m13 7 11 7m-5-10 11 7" stroke="#f4f3ec" stroke-width="1.5"/>
+</svg>Lamina</div>
+<span class="brandtag" data-i="brand"></span>
+<div class="langgroup"><span class="privacy"><i></i><span data-i="local"></span></span><div class="langs"><button id="en" lang="en">EN</button><button id="it" lang="it">IT</button></div></div>
+</div></header>
+<main>
+<section class="lead">
+<div><h1 data-i="title"></h1><p data-i="subtitle"></p></div>
+<a class="how" href="#notes" data-i="how"></a>
+</section>
+<div class="tools">
+<div id="examples" class="examples" role="group">
+<span class="toolabel" data-i="try"></span>
+<button class="chip" data-mode="demo" data-i="demo" aria-pressed="false"></button>
+<button class="chip" data-mode="flip" data-i="flip" aria-pressed="false"></button>
+<button class="chip" data-mode="weak" data-i="weak" aria-pressed="false"></button>
+</div>
+<button class="open" id="open" aria-expanded="false" aria-controls="input"><svg width="20" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 19V5h7l3 3h8v4M3 19l3-8h16l-3 8z"/></svg><span data-i="open"></span></button>
+</div>
+<section id="input" hidden>
+<div class="upload"><div><h2 data-i="filesTitle"></h2><p data-i="inputIntro"></p></div><button id="browse" class="chip" data-i="browse"></button><input id="files" type="file" multiple hidden accept=".npy,.tif,.tiff,.json"></div>
+<div class="list" id="names"></div><div class="dataentry">
+<label><span data-i="voxel"></span><input id="spacing" type="text" inputmode="decimal" maxlength="12" placeholder="7.5 – 10.5" autocomplete="off"></label>
+<label><span data-i="pitch"></span><input id="pitch" type="text" inputmode="numeric" maxlength="3" placeholder="meta.json" autocomplete="off"></label>
+<button id="clear" class="chip" data-i="clear"></button><button id="go" class="open" data-i="run"></button></div>
+<p class="weak" data-i="inputNote"></p></section>
+<div class="bad" role="alert" id="problem" hidden></div>
+<section id="lab" data-state="idle">
+<div class="plate">
+<div class="labelrow"><div class="tag"><span class="dot"></span><span id="material"></span></div><div id="size"></div></div>
+<div class="viewer">
+<div class="sheet"><canvas width="100" height="100" id="view" role="img"></canvas><div id="modal"><span id="modaltitle"></span><progress id="progress" max="26" value="0"></progress><p id="modaltext"></p></div></div>
+<div class="film" id="film"></div></div>
+<div class="controls"><button id="back">‹</button><input type="range" min="0" max="16" value="6" step="1" id="depth"><button id="next">›</button><output for="depth" id="depthText"></output></div>
+<div class="caption"><div id="position"></div><button id="fullrange" aria-pressed="false" data-i="display"></button></div>
+</div>
+<div class="answer">
+<div class="flag"><i></i><span id="state" role="status"></span></div>
+<h2 id="decision"></h2><p id="why"></p>
+<div id="ballot" hidden><div class="pair"><div id="nine" role="group"></div><div id="tallies"></div></div>
+<div id="sample"><div class="meta"><div id="spot"></div><strong id="verdict"></strong></div><div class="measure" id="measure"></div><div id="signal"></div></div>
+<p data-i="rules" class="finenote"></p><p class="warning" id="warning" hidden></p></div>
+<div class="downloads"><button id="download" class="save" data-i="down" disabled></button><button id="report" class="chip" data-i="report" disabled></button></div>
+<p class="finenote" id="output"></p>
+</div></section>
+<div class="under"><p data-i="care"></p><button id="example" data-i="sampleZip" disabled></button></div>
+<section id="notes"><h2 data-i="notes"></h2>
+<div class="guide"><div><h3 data-i="n1"></h3><p data-i="t1"></p></div>
+<div><h3 data-i="n2"></h3><p data-i="t2"></p></div>
+<div><h3 data-i="n3"></h3><p data-i="t3"></p></div></div>
+<details><summary data-i="evidence"></summary><p data-i="result"></p><p data-i="source"></p><p data-i="hx"></p></details>
+<details><summary data-i="handling"></summary><p data-i="memory"></p><p data-i="limitations"></p></details>
+</section>
+</main><footer><span data-i="footer"></span><span>Lamina · 2026.12</span></footer>
+<script type="text/plain" id="engine">@@WORKER@@</script>
+<script type="text/plain" id="notice">@@NOTICE@@</script>
+<script>@@COPY@@
+@@APP@@</script></body></html>

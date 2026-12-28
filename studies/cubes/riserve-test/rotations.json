@@ -1,0 +1,52 @@
+{
+  "n": 82,
+  "turns": 4,
+  "max_score": 2.011067750133308e-08,
+  "max_term": 2.6346490588149973e-08,
+  "min_direction": 0.9997335455344849,
+  "max_rotated_score": 0.001752337637442633,
+  "changed_decision": 2,
+  "changed_sign": 4,
+  "changes": [
+    {
+      "id": "035",
+      "m": "candidate",
+      "turn": 1,
+      "d": -0.9999996666272125,
+      "original": -0.001991248541384494,
+      "rotated": 0.0006239819590828431,
+      "initial_skip": false,
+      "rotated_skip": true
+    },
+    {
+      "id": "035",
+      "m": "candidate",
+      "turn": 3,
+      "d": -0.9999992869129526,
+      "original": -0.001991248541384494,
+      "rotated": 0.0004290374386695764,
+      "initial_skip": false,
+      "rotated_skip": true
+    },
+    {
+      "id": "044",
+      "m": "candidate",
+      "turn": 2,
+      "d": -0.99999937062846,
+      "original": -0.0003662994500885668,
+      "rotated": -0.000305637450338096,
+      "initial_skip": true,
+      "rotated_skip": true
+    },
+    {
+      "id": "044",
+      "m": "candidate",
+      "turn": 3,
+      "d": -0.9999995116045841,
+      "original": -0.0003662994500885668,
+      "rotated": -0.0003435087018838425,
+      "initial_skip": true,
+      "rotated_skip": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "node": "v26.5.0",
+  "render_sha256": "8463a9fcd695306461d6b22be2bc27936acbca93875979f50fedef5903019db6",
+  "phantom_sha256": "597e6b9891342cc985808b47deae10c162e30b49c908e675a8f0dfa7ea9bf4a3",
+  "runs": [
+    {
+      "mode": "demo",
+      "cells": 5,
+      "pitch": 20,
+      "dtype": "uint8",
+      "decision": "keep",
+      "keep": 9,
+      "reverse": 0,
+      "abstentions": 0
+    },
+    {
+      "mode": "flip",
+      "cells": 5,
+      "pitch": 20,
+      "dtype": "uint8",
+      "decision": "reverse",
+      "keep": 0,
+      "reverse": 9,
+      "abstentions": 0
+    },
+    {
+      "mode": "weak",
+      "cells": 5,
+      "pitch": 20,
+      "dtype": "uint8",
+      "decision": "abstain",
+      "keep": 0,
+      "reverse": 0,
+      "abstentions": 9
+    },
+    {
+      "mode": "demo",
+      "cells": 7,
+      "pitch": 16,
+      "dtype": "uint16",
+      "decision": "keep",
+      "keep": 9,
+      "reverse": 0,
+      "abstentions": 0
+    },
+    {
+      "mode": "flip",
+      "cells": 8,
+      "pitch": 16,
+      "dtype": "uint16",
+      "decision": "reverse",
+      "keep": 0,
+      "reverse": 9,
+      "abstentions": 0
+    }
+  ],
+  "python": {
+    "patches": 5,
+    "keep": 2,
+    "reverse": 2,
+    "abstain": 1,
+    "samples": 45,
+    "votes": 36,
+    "crop_digests": 45,
+    "tiff_digests": 68,
+    "pixels": 831776,
+    "max_score_error": 1.1396165927601842e-8,
+    "max_geometry_error": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "node": "v26.5.0",
+  "platform": "win32",
+  "arch": "x64",
+  "wasm_sha256": "27bf2315010adce271b6c89bdb4568b0dc7b80b1cc3fb195e39cda1d96281fd2",
+  "js_sha256": "343fb07dc370f7cf09d9812313dfc64ed289808954d2c4590a9fefdb81db7f99",
+  "bytes": 22956,
+  "memory": 10223616,
+  "imports": [],
+  "rejections": 12,
+  "native": {
+    "count": 83,
+    "max_component_or_score_difference": 0
+  },
+  "synthetic_count": 8,
+  "real_count": 75,
+  "predictions_sha256": "c26056c05a6693768d08cac197b30d5ce109578226f4a0995c299a8ecc8b524f",
+  "median_ms": 100.41949999999997,
+  "max_score_error_vs_numpy": 1.925620292560215e-08
+}

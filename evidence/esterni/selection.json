@@ -1,0 +1,1583 @@
+[
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8192,
+        4096,
+        5888
+      ],
+      [
+        8320,
+        4224,
+        6016
+      ]
+    ],
+    "id": "001",
+    "margin_milli": 18355,
+    "name": "PHerc0306B",
+    "origin": [
+      8192,
+      4096,
+      5888
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 8366,
+    "yx": [
+      679,
+      6912
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10496,
+        3456,
+        4608
+      ],
+      [
+        10624,
+        3584,
+        4736
+      ]
+    ],
+    "id": "002",
+    "margin_milli": 16024,
+    "name": "PHerc0343",
+    "origin": [
+      10496,
+      3456,
+      4608
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10586,
+    "yx": [
+      640,
+      4928
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10240,
+        4096,
+        3328
+      ],
+      [
+        10368,
+        4224,
+        3456
+      ]
+    ],
+    "id": "003",
+    "margin_milli": 31860,
+    "name": "PHerc0306B",
+    "origin": [
+      10240,
+      4096,
+      3328
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 10384,
+    "yx": [
+      2861,
+      2333
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9984,
+        4992,
+        4736
+      ],
+      [
+        10112,
+        5120,
+        4864
+      ]
+    ],
+    "id": "004",
+    "margin_milli": 16695,
+    "name": "PHerc0343",
+    "origin": [
+      9984,
+      4992,
+      4736
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10099,
+    "yx": [
+      1798,
+      1728
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10112,
+        3840,
+        4480
+      ],
+      [
+        10240,
+        3968,
+        4608
+      ]
+    ],
+    "id": "005",
+    "margin_milli": 23117,
+    "name": "PHerc0343",
+    "origin": [
+      10112,
+      3840,
+      4480
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10298,
+    "yx": [
+      1190,
+      5120
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9472,
+        3968,
+        5504
+      ],
+      [
+        9600,
+        4096,
+        5632
+      ]
+    ],
+    "id": "006",
+    "margin_milli": 21363,
+    "name": "PHerc0343",
+    "origin": [
+      9472,
+      3968,
+      5504
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 9643,
+    "yx": [
+      1836,
+      4032
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        7808,
+        3456,
+        4352
+      ],
+      [
+        7936,
+        3584,
+        4480
+      ]
+    ],
+    "id": "007",
+    "margin_milli": 19393,
+    "name": "PHerc0306B",
+    "origin": [
+      7808,
+      3456,
+      4352
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 7938,
+    "yx": [
+      309,
+      5377
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10240,
+        3584,
+        5376
+      ],
+      [
+        10368,
+        3712,
+        5504
+      ]
+    ],
+    "id": "008",
+    "margin_milli": 14411,
+    "name": "PHerc0343",
+    "origin": [
+      10240,
+      3584,
+      5376
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10406,
+    "yx": [
+      951,
+      4143
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9088,
+        4480,
+        3072
+      ],
+      [
+        9216,
+        4608,
+        3200
+      ]
+    ],
+    "id": "009",
+    "margin_milli": 21057,
+    "name": "PHerc0306B",
+    "origin": [
+      9088,
+      4480,
+      3072
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9238,
+    "yx": [
+      1579,
+      2238
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10368,
+        3840,
+        5760
+      ],
+      [
+        10496,
+        3968,
+        5888
+      ]
+    ],
+    "id": "010",
+    "margin_milli": 12891,
+    "name": "PHerc0343",
+    "origin": [
+      10368,
+      3840,
+      5760
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10533,
+    "yx": [
+      924,
+      3644
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8320,
+        4224,
+        2944
+      ],
+      [
+        8448,
+        4352,
+        3072
+      ]
+    ],
+    "id": "011",
+    "margin_milli": 19823,
+    "name": "PHerc0306B",
+    "origin": [
+      8320,
+      4224,
+      2944
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 8429,
+    "yx": [
+      832,
+      2589
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9728,
+        2944,
+        3584
+      ],
+      [
+        9856,
+        3072,
+        3712
+      ]
+    ],
+    "id": "012",
+    "margin_milli": 22281,
+    "name": "PHerc0306B",
+    "origin": [
+      9728,
+      2944,
+      3584
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9903,
+    "yx": [
+      2442,
+      3847
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8448,
+        4864,
+        3968
+      ],
+      [
+        8576,
+        4992,
+        4096
+      ]
+    ],
+    "id": "013",
+    "margin_milli": 21158,
+    "name": "PHerc0306B",
+    "origin": [
+      8448,
+      4864,
+      3968
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 8614,
+    "yx": [
+      935,
+      1158
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10496,
+        4224,
+        5888
+      ],
+      [
+        10624,
+        4352,
+        6016
+      ]
+    ],
+    "id": "014",
+    "margin_milli": 26460,
+    "name": "PHerc0343",
+    "origin": [
+      10496,
+      4224,
+      5888
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10642,
+    "yx": [
+      910,
+      3203
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10112,
+        4352,
+        3968
+      ],
+      [
+        10240,
+        4480,
+        4096
+      ]
+    ],
+    "id": "015",
+    "margin_milli": 16457,
+    "name": "PHerc0343",
+    "origin": [
+      10112,
+      4352,
+      3968
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10267,
+    "yx": [
+      1334,
+      694
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9472,
+        4608,
+        4096
+      ],
+      [
+        9600,
+        4736,
+        4224
+      ]
+    ],
+    "id": "016",
+    "margin_milli": 18011,
+    "name": "PHerc0306B",
+    "origin": [
+      9472,
+      4608,
+      4096
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9660,
+    "yx": [
+      2055,
+      1168
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8832,
+        5504,
+        4736
+      ],
+      [
+        8960,
+        5632,
+        4864
+      ]
+    ],
+    "id": "017",
+    "margin_milli": 15348,
+    "name": "PHerc0306B",
+    "origin": [
+      8832,
+      5504,
+      4736
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9044,
+    "yx": [
+      1152,
+      60
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        7808,
+        4736,
+        3072
+      ],
+      [
+        7936,
+        4864,
+        3200
+      ]
+    ],
+    "id": "018",
+    "margin_milli": 18795,
+    "name": "PHerc0306B",
+    "origin": [
+      7808,
+      4736,
+      3072
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 7973,
+    "yx": [
+      297,
+      2061
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8576,
+        3072,
+        3712
+      ],
+      [
+        8704,
+        3200,
+        3840
+      ]
+    ],
+    "id": "019",
+    "margin_milli": 16807,
+    "name": "PHerc0306B",
+    "origin": [
+      8576,
+      3072,
+      3712
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 8683,
+    "yx": [
+      1190,
+      4255
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9600,
+        4224,
+        5888
+      ],
+      [
+        9728,
+        4352,
+        6016
+      ]
+    ],
+    "id": "020",
+    "margin_milli": 16605,
+    "name": "PHerc0343",
+    "origin": [
+      9600,
+      4224,
+      5888
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 9808,
+    "yx": [
+      1856,
+      3520
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10112,
+        4352,
+        5888
+      ],
+      [
+        10240,
+        4480,
+        6016
+      ]
+    ],
+    "id": "021",
+    "margin_milli": 25143,
+    "name": "PHerc0343",
+    "origin": [
+      10112,
+      4352,
+      5888
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10282,
+    "yx": [
+      1334,
+      3200
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10880,
+        4608,
+        5248
+      ],
+      [
+        11008,
+        4736,
+        5376
+      ]
+    ],
+    "id": "022",
+    "margin_milli": 14166,
+    "name": "PHerc0343",
+    "origin": [
+      10880,
+      4608,
+      5248
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10989,
+    "yx": [
+      647,
+      2304
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10240,
+        4736,
+        3840
+      ],
+      [
+        10368,
+        4864,
+        3968
+      ]
+    ],
+    "id": "023",
+    "margin_milli": 25934,
+    "name": "PHerc0306B",
+    "origin": [
+      10240,
+      4736,
+      3840
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 10363,
+    "yx": [
+      2871,
+      1451
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9472,
+        5248,
+        4864
+      ],
+      [
+        9600,
+        5376,
+        4992
+      ]
+    ],
+    "id": "024",
+    "margin_milli": 20682,
+    "name": "PHerc0306B",
+    "origin": [
+      9472,
+      5248,
+      4864
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9681,
+    "yx": [
+      2222,
+      142
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9856,
+        3712,
+        5120
+      ],
+      [
+        9984,
+        3840,
+        5248
+      ]
+    ],
+    "id": "025",
+    "margin_milli": 16337,
+    "name": "PHerc0343",
+    "origin": [
+      9856,
+      3712,
+      5120
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10031,
+    "yx": [
+      1344,
+      4411
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9984,
+        2944,
+        5504
+      ],
+      [
+        10112,
+        3072,
+        5632
+      ]
+    ],
+    "id": "026",
+    "margin_milli": 27600,
+    "name": "PHerc0306B",
+    "origin": [
+      9984,
+      2944,
+      5504
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 10160,
+    "yx": [
+      2715,
+      6020
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10752,
+        3328,
+        5120
+      ],
+      [
+        10880,
+        3456,
+        5248
+      ]
+    ],
+    "id": "027",
+    "margin_milli": 21378,
+    "name": "PHerc0343",
+    "origin": [
+      10752,
+      3328,
+      5120
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10958,
+    "yx": [
+      320,
+      4408
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9344,
+        2816,
+        4608
+      ],
+      [
+        9472,
+        2944,
+        4736
+      ]
+    ],
+    "id": "028",
+    "margin_milli": 14094,
+    "name": "PHerc0306B",
+    "origin": [
+      9344,
+      2816,
+      4608
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9451,
+    "yx": [
+      2111,
+      5056
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        7296,
+        3712,
+        5376
+      ],
+      [
+        7424,
+        3840,
+        5504
+      ]
+    ],
+    "id": "029",
+    "margin_milli": 17761,
+    "name": "PHerc0306B",
+    "origin": [
+      7296,
+      3712,
+      5376
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 7466,
+    "yx": [
+      20,
+      6684
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9728,
+        4864,
+        4224
+      ],
+      [
+        9856,
+        4992,
+        4352
+      ]
+    ],
+    "id": "030",
+    "margin_milli": 21007,
+    "name": "PHerc0343",
+    "origin": [
+      9728,
+      4864,
+      4224
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 9880,
+    "yx": [
+      2206,
+      6208
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        12672,
+        3200,
+        3968
+      ],
+      [
+        12800,
+        3328,
+        4096
+      ]
+    ],
+    "id": "031",
+    "margin_milli": 16341,
+    "name": "PHerc0841",
+    "origin": [
+      12672,
+      3200,
+      3968
+    ],
+    "points_l0": 4096,
+    "sid": "20260220213127",
+    "side": 64,
+    "tile_guard_max_exclusive": 12787,
+    "yx": [
+      64,
+      2341
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10496,
+        4736,
+        4480
+      ],
+      [
+        10624,
+        4864,
+        4608
+      ]
+    ],
+    "id": "032",
+    "margin_milli": 30830,
+    "name": "PHerc0343",
+    "origin": [
+      10496,
+      4736,
+      4480
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10657,
+    "yx": [
+      1338,
+      6549
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8960,
+        3840,
+        6016
+      ],
+      [
+        9088,
+        3968,
+        6144
+      ]
+    ],
+    "id": "033",
+    "margin_milli": 27039,
+    "name": "PHerc0306B",
+    "origin": [
+      8960,
+      3840,
+      6016
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9098,
+    "yx": [
+      1469,
+      6800
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8704,
+        3456,
+        5120
+      ],
+      [
+        8832,
+        3584,
+        5248
+      ]
+    ],
+    "id": "034",
+    "margin_milli": 21440,
+    "name": "PHerc0306B",
+    "origin": [
+      8704,
+      3456,
+      5120
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 8881,
+    "yx": [
+      1297,
+      5776
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9856,
+        3968,
+        6016
+      ],
+      [
+        9984,
+        4096,
+        6144
+      ]
+    ],
+    "id": "035",
+    "margin_milli": 24439,
+    "name": "PHerc0306B",
+    "origin": [
+      9856,
+      3968,
+      6016
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 10036,
+    "yx": [
+      2320,
+      7095
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        8960,
+        3584,
+        3072
+      ],
+      [
+        9088,
+        3712,
+        3200
+      ]
+    ],
+    "id": "036",
+    "margin_milli": 13273,
+    "name": "PHerc0306B",
+    "origin": [
+      8960,
+      3584,
+      3072
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9132,
+    "yx": [
+      1585,
+      3136
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10496,
+        4608,
+        5632
+      ],
+      [
+        10624,
+        4736,
+        5760
+      ]
+    ],
+    "id": "037",
+    "margin_milli": 26432,
+    "name": "PHerc0343",
+    "origin": [
+      10496,
+      4608,
+      5632
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10650,
+    "yx": [
+      1045,
+      2734
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10624,
+        3712,
+        4096
+      ],
+      [
+        10752,
+        3840,
+        4224
+      ]
+    ],
+    "id": "038",
+    "margin_milli": 16441,
+    "name": "PHerc0343",
+    "origin": [
+      10624,
+      3712,
+      4096
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10738,
+    "yx": [
+      385,
+      443
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9984,
+        4992,
+        5376
+      ],
+      [
+        10112,
+        5120,
+        5504
+      ]
+    ],
+    "id": "039",
+    "margin_milli": 14195,
+    "name": "PHerc0343",
+    "origin": [
+      9984,
+      4992,
+      5376
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10146,
+    "yx": [
+      1728,
+      2432
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10368,
+        4864,
+        5120
+      ],
+      [
+        10496,
+        4992,
+        5248
+      ]
+    ],
+    "id": "040",
+    "margin_milli": 21639,
+    "name": "PHerc0343",
+    "origin": [
+      10368,
+      4864,
+      5120
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10485,
+    "yx": [
+      1290,
+      2176
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        12672,
+        2944,
+        3584
+      ],
+      [
+        12800,
+        3072,
+        3712
+      ]
+    ],
+    "id": "041",
+    "margin_milli": 28660,
+    "name": "PHerc0841",
+    "origin": [
+      12672,
+      2944,
+      3584
+    ],
+    "points_l0": 4096,
+    "sid": "20260220214732",
+    "side": 64,
+    "tile_guard_max_exclusive": 12805,
+    "yx": [
+      563,
+      1817
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10240,
+        2432,
+        4608
+      ],
+      [
+        10368,
+        2560,
+        4736
+      ]
+    ],
+    "id": "042",
+    "margin_milli": 26915,
+    "name": "PHerc0306B",
+    "origin": [
+      10240,
+      2432,
+      4608
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 10405,
+    "yx": [
+      3090,
+      5021
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10112,
+        4992,
+        4736
+      ],
+      [
+        10240,
+        5120,
+        4864
+      ]
+    ],
+    "id": "043",
+    "margin_milli": 14894,
+    "name": "PHerc0306B",
+    "origin": [
+      10112,
+      4992,
+      4736
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 10340,
+    "yx": [
+      2688,
+      545
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9856,
+        3840,
+        5632
+      ],
+      [
+        9984,
+        3968,
+        5760
+      ]
+    ],
+    "id": "044",
+    "margin_milli": 25521,
+    "name": "PHerc0343",
+    "origin": [
+      9856,
+      3840,
+      5632
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 9988,
+    "yx": [
+      1408,
+      3883
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        12672,
+        3328,
+        4096
+      ],
+      [
+        12800,
+        3456,
+        4224
+      ]
+    ],
+    "id": "045",
+    "margin_milli": 25319,
+    "name": "PHerc0841",
+    "origin": [
+      12672,
+      3328,
+      4096
+    ],
+    "points_l0": 4096,
+    "sid": "20260220213127",
+    "side": 64,
+    "tile_guard_max_exclusive": 12804,
+    "yx": [
+      60,
+      2496
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10880,
+        4352,
+        5888
+      ],
+      [
+        11008,
+        4480,
+        6016
+      ]
+    ],
+    "id": "046",
+    "margin_milli": 12685,
+    "name": "PHerc0343",
+    "origin": [
+      10880,
+      4352,
+      5888
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 10991,
+    "yx": [
+      560,
+      2972
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9728,
+        3584,
+        3200
+      ],
+      [
+        9856,
+        3712,
+        3328
+      ]
+    ],
+    "id": "047",
+    "margin_milli": 25660,
+    "name": "PHerc0306B",
+    "origin": [
+      9728,
+      3584,
+      3200
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 9872,
+    "yx": [
+      2351,
+      3078
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10880,
+        3840,
+        5760
+      ],
+      [
+        11008,
+        3968,
+        5888
+      ]
+    ],
+    "id": "048",
+    "margin_milli": 14248,
+    "name": "PHerc0343",
+    "origin": [
+      10880,
+      3840,
+      5760
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 11002,
+    "yx": [
+      398,
+      3491
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        7680,
+        3712,
+        3200
+      ],
+      [
+        7808,
+        3840,
+        3328
+      ]
+    ],
+    "id": "049",
+    "margin_milli": 12080,
+    "name": "PHerc0306B",
+    "origin": [
+      7680,
+      3712,
+      3200
+    ],
+    "points_l0": 4096,
+    "sid": "20261028110559",
+    "side": 64,
+    "tile_guard_max_exclusive": 7889,
+    "yx": [
+      256,
+      3354
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        9472,
+        4224,
+        4352
+      ],
+      [
+        9600,
+        4352,
+        4480
+      ]
+    ],
+    "id": "050",
+    "margin_milli": 20816,
+    "name": "PHerc0343",
+    "origin": [
+      9472,
+      4224,
+      4352
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 9628,
+    "yx": [
+      2076,
+      5180
+    ]
+  },
+  {
+    "control_zyx": null,
+    "envelope_l0": [
+      [
+        10880,
+        4224,
+        4224
+      ],
+      [
+        11008,
+        4352,
+        4352
+      ]
+    ],
+    "id": "051",
+    "margin_milli": 12491,
+    "name": "PHerc0343",
+    "origin": [
+      10880,
+      4224,
+      4224
+    ],
+    "points_l0": 4096,
+    "sid": "20261007213123",
+    "side": 64,
+    "tile_guard_max_exclusive": 11000,
+    "yx": [
+      660,
+      6176
+    ]
+  }
+]

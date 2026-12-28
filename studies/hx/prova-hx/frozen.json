@@ -1,0 +1,21 @@
+{
+  "planned": 18,
+  "preparation": {
+    "selection.json": "6505213e2871d4ba219f87e4c572501a9b20e8038930abe7a7c723b0149bb0ba",
+    "PIANO.md": "708378afb725db58bcafc73500f42881e4b367f96648de35e7fd113a08a9a98b",
+    "freeze.json": "6003469c9b84b504ce8f994849fa19777771b77e135ce63d4bfc8c9bf5fa850a"
+  },
+  "frozen": {
+    "PROTOCOLLO.md": "a59fc21e903eb23d235bdb4be8a1717e7535976e3314f7d7f8158446fda2aca5",
+    "choose.py": "7b7aa40ca611e85511d5fc54f27c4e9647ca75550e7126dd1275f4b89eac40c7",
+    "judge.py": "165c8aa608616fb393c9e4a0c90e2ec10c2df4c52469e5c55cf7504eaf48f5f0",
+    "test_native.py": "4439d14813a41cd6293b72f972b806ced013601b9f5198eca96bdde33ac9cde2",
+    "fissa.py": "6b64fbc1c9850c3ce62fe4d8d1ae765565f250db9ee2985a689779599aa2e245",
+    "method/chunk_guard.py": "8b852f3d6a4fffd82996180ca2e0312c18063b6ffb844a5d423a172242088e73",
+    "method/edge_order.py": "67a63a0fd9cf2a99c5a4069f72623117d7f980533c5d8da154bece8567035cfb",
+    "method/local_order.py": "f4c2af7dc4ddf98bcac4cc043b5592c06ec1c17734a77083461ad8e7311e0987",
+    "method/order_io.py": "02efc95b8d3477b1aab9fa64e03c7851e06a7b3c8b69f70fc2ac12be9dee43ff",
+    "method/orient_mesh.py": "e8a46faabfe57094ab8b35e1ad16c55f7adb6090d607a9a1e90ba21dcbfed2c9",
+    "method/render_patch.py": "3b9c34a942c25473515459b107f3d2f4bd19770fe3d4a67a987342b5a6393e0f"
+  }
+}

@@ -1,0 +1,1717 @@
+{
+  "groups": {
+    "PHerc0009B": {
+      "original": {
+        "total": 16,
+        "answered": 10,
+        "correct": 5,
+        "wrong": 5,
+        "abstain": 6,
+        "coverage": 0.625,
+        "agreement": 0.5
+      },
+      "axis_filter": {
+        "total": 16,
+        "answered": 10,
+        "correct": 5,
+        "wrong": 5,
+        "abstain": 6,
+        "coverage": 0.625,
+        "agreement": 0.5
+      },
+      "guarded": {
+        "total": 16,
+        "answered": 8,
+        "correct": 4,
+        "wrong": 4,
+        "abstain": 8,
+        "coverage": 0.5,
+        "agreement": 0.5
+      },
+      "abs_cos": {
+        "minimum": 0.961025008526755,
+        "median": 0.9872036499406918,
+        "maximum": 0.9991516629556474,
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "below_05": []
+      },
+      "withheld_good": 1,
+      "withheld_bad": 1,
+      "lost_fraction": 0.125,
+      "equal_count": {
+        "n": 8,
+        "threshold": 0.003853371120856688,
+        "tie": 1,
+        "taken": 1,
+        "min_correct": 4,
+        "max_correct": 4
+      },
+      "decisions": {
+        "ok": 8,
+        "weak_signal": 6,
+        "scale_conflict": 2
+      },
+      "errors": [
+        "002",
+        "029",
+        "048",
+        "060"
+      ]
+    },
+    "PHerc0800": {
+      "original": {
+        "total": 20,
+        "answered": 19,
+        "correct": 19,
+        "wrong": 0,
+        "abstain": 1,
+        "coverage": 0.95,
+        "agreement": 1.0
+      },
+      "axis_filter": {
+        "total": 20,
+        "answered": 19,
+        "correct": 19,
+        "wrong": 0,
+        "abstain": 1,
+        "coverage": 0.95,
+        "agreement": 1.0
+      },
+      "guarded": {
+        "total": 20,
+        "answered": 19,
+        "correct": 19,
+        "wrong": 0,
+        "abstain": 1,
+        "coverage": 0.95,
+        "agreement": 1.0
+      },
+      "abs_cos": {
+        "minimum": 0.9886989848465458,
+        "median": 0.9976276469164087,
+        "maximum": 0.9996528846995212,
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          20
+        ],
+        "below_05": []
+      },
+      "withheld_good": 0,
+      "withheld_bad": 0,
+      "lost_fraction": 0.0,
+      "equal_count": {
+        "n": 19,
+        "threshold": 0.0037916568108194147,
+        "tie": 1,
+        "taken": 1,
+        "min_correct": 19,
+        "max_correct": 19
+      },
+      "decisions": {
+        "ok": 19,
+        "weak_signal": 1
+      },
+      "errors": []
+    },
+    "PHerc0500P2": {
+      "original": {
+        "total": 19,
+        "answered": 16,
+        "correct": 14,
+        "wrong": 2,
+        "abstain": 3,
+        "coverage": 0.8421052631578947,
+        "agreement": 0.875
+      },
+      "axis_filter": {
+        "total": 19,
+        "answered": 16,
+        "correct": 14,
+        "wrong": 2,
+        "abstain": 3,
+        "coverage": 0.8421052631578947,
+        "agreement": 0.875
+      },
+      "guarded": {
+        "total": 19,
+        "answered": 16,
+        "correct": 14,
+        "wrong": 2,
+        "abstain": 3,
+        "coverage": 0.8421052631578947,
+        "agreement": 0.875
+      },
+      "abs_cos": {
+        "minimum": 0.8544726348946876,
+        "median": 0.9904176129707619,
+        "maximum": 0.9995785231771103,
+        "distribution": [
+          0,
+          0,
+          2,
+          2,
+          15
+        ],
+        "below_05": []
+      },
+      "withheld_good": 0,
+      "withheld_bad": 0,
+      "lost_fraction": 0.0,
+      "equal_count": {
+        "n": 16,
+        "threshold": 0.0038028712368834362,
+        "tie": 1,
+        "taken": 1,
+        "min_correct": 14,
+        "max_correct": 14
+      },
+      "decisions": {
+        "ok": 16,
+        "weak_signal": 3
+      },
+      "errors": [
+        "036",
+        "054"
+      ]
+    },
+    "PHerc0211": {
+      "original": {
+        "total": 20,
+        "answered": 20,
+        "correct": 20,
+        "wrong": 0,
+        "abstain": 0,
+        "coverage": 1.0,
+        "agreement": 1.0
+      },
+      "axis_filter": {
+        "total": 20,
+        "answered": 20,
+        "correct": 20,
+        "wrong": 0,
+        "abstain": 0,
+        "coverage": 1.0,
+        "agreement": 1.0
+      },
+      "guarded": {
+        "total": 20,
+        "answered": 19,
+        "correct": 19,
+        "wrong": 0,
+        "abstain": 1,
+        "coverage": 0.95,
+        "agreement": 1.0
+      },
+      "abs_cos": {
+        "minimum": 0.9725142206408296,
+        "median": 0.9952726473831491,
+        "maximum": 0.9999914110502389,
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          20
+        ],
+        "below_05": []
+      },
+      "withheld_good": 1,
+      "withheld_bad": 0,
+      "lost_fraction": 0.05,
+      "equal_count": {
+        "n": 19,
+        "threshold": 0.006500336930298785,
+        "tie": 1,
+        "taken": 1,
+        "min_correct": 19,
+        "max_correct": 19
+      },
+      "decisions": {
+        "ok": 19,
+        "scale_conflict": 1
+      },
+      "errors": []
+    },
+    "primary": {
+      "original": {
+        "total": 36,
+        "answered": 29,
+        "correct": 24,
+        "wrong": 5,
+        "abstain": 7,
+        "coverage": 0.8055555555555556,
+        "agreement": 0.8275862068965517
+      },
+      "axis_filter": {
+        "total": 36,
+        "answered": 29,
+        "correct": 24,
+        "wrong": 5,
+        "abstain": 7,
+        "coverage": 0.8055555555555556,
+        "agreement": 0.8275862068965517
+      },
+      "guarded": {
+        "total": 36,
+        "answered": 27,
+        "correct": 23,
+        "wrong": 4,
+        "abstain": 9,
+        "coverage": 0.75,
+        "agreement": 0.8518518518518519
+      },
+      "abs_cos": {
+        "minimum": 0.961025008526755,
+        "median": 0.9955106115845886,
+        "maximum": 0.9996528846995212,
+        "distribution": [
+          0,
+          0,
+          0,
+          0,
+          36
+        ],
+        "below_05": []
+      },
+      "withheld_good": 1,
+      "withheld_bad": 1,
+      "lost_fraction": 0.05555555555555555,
+      "equal_count": {
+        "n": 27,
+        "threshold": 0.0037916568108194147,
+        "tie": 1,
+        "taken": 1,
+        "min_correct": 23,
+        "max_correct": 23
+      },
+      "decisions": {
+        "ok": 27,
+        "weak_signal": 7,
+        "scale_conflict": 2
+      },
+      "errors": [
+        "002",
+        "029",
+        "048",
+        "060"
+      ]
+    },
+    "other": {
+      "original": {
+        "total": 39,
+        "answered": 36,
+        "correct": 34,
+        "wrong": 2,
+        "abstain": 3,
+        "coverage": 0.9230769230769231,
+        "agreement": 0.9444444444444444
+      },
+      "axis_filter": {
+        "total": 39,
+        "answered": 36,
+        "correct": 34,
+        "wrong": 2,
+        "abstain": 3,
+        "coverage": 0.9230769230769231,
+        "agreement": 0.9444444444444444
+      },
+      "guarded": {
+        "total": 39,
+        "answered": 35,
+        "correct": 33,
+        "wrong": 2,
+        "abstain": 4,
+        "coverage": 0.8974358974358975,
+        "agreement": 0.9428571428571428
+      },
+      "abs_cos": {
+        "minimum": 0.8544726348946876,
+        "median": 0.993292982028928,
+        "maximum": 0.9999914110502389,
+        "distribution": [
+          0,
+          0,
+          2,
+          2,
+          35
+        ],
+        "below_05": []
+      },
+      "withheld_good": 1,
+      "withheld_bad": 0,
+      "lost_fraction": 0.02564102564102564,
+      "equal_count": {
+        "n": 35,
+        "threshold": 0.004252414296324859,
+        "tie": 1,
+        "taken": 1,
+        "min_correct": 34,
+        "max_correct": 34
+      },
+      "decisions": {
+        "ok": 35,
+        "weak_signal": 3,
+        "scale_conflict": 1
+      },
+      "errors": [
+        "036",
+        "054"
+      ]
+    },
+    "all": {
+      "original": {
+        "total": 75,
+        "answered": 65,
+        "correct": 58,
+        "wrong": 7,
+        "abstain": 10,
+        "coverage": 0.8666666666666667,
+        "agreement": 0.8923076923076924
+      },
+      "axis_filter": {
+        "total": 75,
+        "answered": 65,
+        "correct": 58,
+        "wrong": 7,
+        "abstain": 10,
+        "coverage": 0.8666666666666667,
+        "agreement": 0.8923076923076924
+      },
+      "guarded": {
+        "total": 75,
+        "answered": 62,
+        "correct": 56,
+        "wrong": 6,
+        "abstain": 13,
+        "coverage": 0.8266666666666667,
+        "agreement": 0.9032258064516129
+      },
+      "abs_cos": {
+        "minimum": 0.8544726348946876,
+        "median": 0.9933863724662408,
+        "maximum": 0.9999914110502389,
+        "distribution": [
+          0,
+          0,
+          2,
+          2,
+          71
+        ],
+        "below_05": []
+      },
+      "withheld_good": 2,
+      "withheld_bad": 1,
+      "lost_fraction": 0.04,
+      "equal_count": {
+        "n": 62,
+        "threshold": 0.0038028712368834362,
+        "tie": 1,
+        "taken": 1,
+        "min_correct": 56,
+        "max_correct": 56
+      },
+      "decisions": {
+        "ok": 62,
+        "weak_signal": 10,
+        "scale_conflict": 3
+      },
+      "errors": [
+        "002",
+        "029",
+        "036",
+        "048",
+        "054",
+        "060"
+      ]
+    }
+  },
+  "practical_target": false,
+  "evidence_fewer_errors": false,
+  "rows": [
+    {
+      "id": "001",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8576,
+        3840,
+        2816
+      ],
+      "cosine": 0.9861508308617158,
+      "fine": 0.022274323835410555,
+      "margin": 0.022274323835410555,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "002",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        3712,
+        4096,
+        3456
+      ],
+      "cosine": -0.9772931532284256,
+      "fine": 0.007189052090824113,
+      "margin": 0.007189052090824113,
+      "correct": false,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "003",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11520,
+        6400,
+        3712
+      ],
+      "cosine": 0.998995592919902,
+      "fine": 0.010913604497317729,
+      "margin": 0.010913604497317729,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "004",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        1536,
+        1920,
+        1664
+      ],
+      "cosine": 0.9852819619742544,
+      "fine": 0.00698627615257215,
+      "margin": 0.00698627615257215,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "005",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8192,
+        3968,
+        2944
+      ],
+      "cosine": 0.9981933755456939,
+      "fine": 0.01862324290998312,
+      "margin": 0.01862324290998312,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "006",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        2304,
+        2048,
+        3072
+      ],
+      "cosine": 0.9885254505603401,
+      "fine": 0.02096800866923168,
+      "margin": 0.02096800866923168,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "007",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        1920,
+        2048,
+        1408
+      ],
+      "cosine": 0.8643487120108663,
+      "fine": 0.0009476305611063161,
+      "margin": 0.0006725215985937842,
+      "correct": true,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "008",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        3072,
+        4096,
+        2944
+      ],
+      "cosine": 0.9703711862726023,
+      "fine": 0.0023189743859577654,
+      "margin": 0.0023189743859577654,
+      "correct": true,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "009",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11648,
+        5760,
+        3200
+      ],
+      "cosine": 0.9996528846995212,
+      "fine": 0.008616574871887538,
+      "margin": 0.008616574871887538,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "010",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8960,
+        3968,
+        3456
+      ],
+      "cosine": 0.9977250329015898,
+      "fine": 0.034197115445405483,
+      "margin": 0.03262998034581088,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "011",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12928,
+        6400,
+        3072
+      ],
+      "cosine": 0.99323482428174,
+      "fine": 0.013435119385715096,
+      "margin": 0.013435119385715096,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "012",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12032,
+        6144,
+        3200
+      ],
+      "cosine": 0.9977356986720405,
+      "fine": 0.00784560066012738,
+      "margin": 0.006675849147601427,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "014",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        1920,
+        3840,
+        1792
+      ],
+      "cosine": -0.9837168159379751,
+      "fine": 0.0011773027288713217,
+      "margin": 0.0005837356074985164,
+      "correct": false,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "015",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        1152,
+        1920,
+        1792
+      ],
+      "cosine": 0.9215668007277037,
+      "fine": 0.008525986416664648,
+      "margin": 0.008525986416664648,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "016",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8832,
+        4096,
+        3968
+      ],
+      "cosine": 0.9746494401761533,
+      "fine": 0.025059724053442305,
+      "margin": 0.025059724053442305,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "017",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        4352,
+        3840,
+        4096
+      ],
+      "cosine": 0.9969431674478157,
+      "fine": 0.003853371120856688,
+      "margin": 0.003853371120856688,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "018",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        7808,
+        3584,
+        2944
+      ],
+      "cosine": 0.9960580323750711,
+      "fine": 0.01617788129361119,
+      "margin": 0.01617788129361119,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "019",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11904,
+        5376,
+        2944
+      ],
+      "cosine": 0.9976245656289708,
+      "fine": 0.004404645932511178,
+      "margin": 0.004404645932511178,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "020",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        1792,
+        1920,
+        2688
+      ],
+      "cosine": 0.9995540757814882,
+      "fine": 0.02115307591559725,
+      "margin": 0.02115307591559725,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "021",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        3072,
+        2048,
+        1280
+      ],
+      "cosine": 0.9995785231771103,
+      "fine": 0.0008732197882223436,
+      "margin": 0.0008732197882223436,
+      "correct": true,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "023",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8064,
+        3456,
+        3712
+      ],
+      "cosine": 0.9928962161100201,
+      "fine": 0.02154306691435968,
+      "margin": 0.02154306691435968,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "024",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11136,
+        6016,
+        3456
+      ],
+      "cosine": 0.9986810237112775,
+      "fine": 0.0011219920847241863,
+      "margin": 0.0011219920847241863,
+      "correct": true,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "025",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12032,
+        6144,
+        3328
+      ],
+      "cosine": 0.9891830106490229,
+      "fine": 0.014795576276436724,
+      "margin": 0.014795576276436724,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "026",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        4480,
+        2432,
+        896
+      ],
+      "cosine": 0.9994285252493844,
+      "fine": 0.01593046322587894,
+      "margin": 0.01593046322587894,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "027",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12800,
+        6400,
+        3072
+      ],
+      "cosine": 0.9967492813485058,
+      "fine": 0.012874219606998598,
+      "margin": 0.011928931048229714,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "028",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        4352,
+        2176,
+        3456
+      ],
+      "cosine": 0.9958072646897538,
+      "fine": 0.02324153168400489,
+      "margin": 0.02324153168400489,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "029",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        3968,
+        3584,
+        2176
+      ],
+      "cosine": -0.9980759174633734,
+      "fine": 0.003755324529007551,
+      "margin": 0.0033840336143980466,
+      "correct": false,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "030",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8320,
+        4096,
+        3840
+      ],
+      "cosine": 0.9933863724662408,
+      "fine": 0.016035818323513463,
+      "margin": 0.016035818323513463,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "031",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        7808,
+        3328,
+        3456
+      ],
+      "cosine": 0.993292982028928,
+      "fine": 0.004252414296324859,
+      "margin": 0.004252414296324859,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "032",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11776,
+        5760,
+        3200
+      ],
+      "cosine": 0.9977441371176239,
+      "fine": 0.012705396454319513,
+      "margin": 0.012705396454319513,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "033",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        7808,
+        3840,
+        3968
+      ],
+      "cosine": 0.9998049312398094,
+      "fine": 0.015401242545129068,
+      "margin": 0.015401242545129068,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "035",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11904,
+        6016,
+        3200
+      ],
+      "cosine": 0.9988157067502844,
+      "fine": 0.01212764538760703,
+      "margin": 0.01212764538760703,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "036",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        2816,
+        2176,
+        3328
+      ],
+      "cosine": -0.9925266686939719,
+      "fine": 0.005641076855120106,
+      "margin": 0.005641076855120106,
+      "correct": false,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "037",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11136,
+        6016,
+        3584
+      ],
+      "cosine": 0.9888891381223466,
+      "fine": 0.011998489762741564,
+      "margin": 0.011998489762741564,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "038",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11648,
+        6656,
+        3968
+      ],
+      "cosine": 0.9976307282038465,
+      "fine": 0.008623395106786119,
+      "margin": 0.008623395106786119,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "039",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11904,
+        5760,
+        3072
+      ],
+      "cosine": 0.9917870986069167,
+      "fine": 0.005408859744710411,
+      "margin": 0.005408859744710411,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "040",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        2560,
+        1920,
+        1920
+      ],
+      "cosine": 0.9918171131151586,
+      "fine": 0.0023001450117980772,
+      "margin": 0.0009008932179301171,
+      "correct": true,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "042",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        4352,
+        2304,
+        1536
+      ],
+      "cosine": 0.9940765869367088,
+      "fine": 0.013984724254109567,
+      "margin": 0.013984724254109567,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "043",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12032,
+        6016,
+        3200
+      ],
+      "cosine": 0.9964036074501817,
+      "fine": 0.01527451943187487,
+      "margin": 0.01527451943187487,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "044",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        1920,
+        4096,
+        3456
+      ],
+      "cosine": -0.9873024993623608,
+      "fine": 0.0018385042132702894,
+      "margin": -2.5944838506887155e-05,
+      "correct": false,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "045",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12416,
+        6016,
+        2944
+      ],
+      "cosine": 0.9886989848465458,
+      "fine": 0.004602773750598085,
+      "margin": 0.004602773750598085,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "046",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8832,
+        3712,
+        2560
+      ],
+      "cosine": 0.9993523057582298,
+      "fine": 0.013631106629562075,
+      "margin": 0.013631106629562075,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "047",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8960,
+        3840,
+        3968
+      ],
+      "cosine": 0.9953846173137915,
+      "fine": 0.02096443208958221,
+      "margin": 0.02096443208958221,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "048",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        4480,
+        3712,
+        4992
+      ],
+      "cosine": -0.9991516629556474,
+      "fine": 0.008354130050228519,
+      "margin": 0.004757971294483075,
+      "correct": false,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "049",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8448,
+        3328,
+        3584
+      ],
+      "cosine": 0.9871641905647923,
+      "fine": 0.02545273792186563,
+      "margin": 0.02545273792186563,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "050",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8192,
+        3840,
+        2560
+      ],
+      "cosine": 0.9985029692102321,
+      "fine": 0.01506452523377039,
+      "margin": 0.01217444861629144,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "051",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        2432,
+        2048,
+        1280
+      ],
+      "cosine": 0.9609638750056532,
+      "fine": 0.006914012001510971,
+      "margin": 0.005155020667160563,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "053",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        2944,
+        3712,
+        1920
+      ],
+      "cosine": 0.9708601151817593,
+      "fine": 0.003473217316926718,
+      "margin": 0.002261564514360285,
+      "correct": true,
+      "reason": "scale_conflict",
+      "original": true,
+      "axis_filter": true,
+      "guarded": false
+    },
+    {
+      "id": "054",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        3328,
+        2176,
+        3456
+      ],
+      "cosine": -0.9867000498879529,
+      "fine": 0.0038028712368834362,
+      "margin": 0.0038028712368834362,
+      "correct": false,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "055",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        2816,
+        4096,
+        3712
+      ],
+      "cosine": -0.9892327728673393,
+      "fine": 0.004358095072486096,
+      "margin": 0.001700331209493595,
+      "correct": false,
+      "reason": "scale_conflict",
+      "original": true,
+      "axis_filter": true,
+      "guarded": false
+    },
+    {
+      "id": "056",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        7936,
+        3968,
+        2944
+      ],
+      "cosine": 0.9999914110502389,
+      "fine": 0.024078750645640624,
+      "margin": 0.01906402885969688,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "057",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        4608,
+        3968,
+        3328
+      ],
+      "cosine": 0.9982809277788793,
+      "fine": 0.006481884988663683,
+      "margin": 0.006481884988663683,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "058",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11904,
+        5888,
+        3200
+      ],
+      "cosine": 0.997721881857055,
+      "fine": 0.019995667972064826,
+      "margin": 0.019995667972064826,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "059",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        11904,
+        6144,
+        3328
+      ],
+      "cosine": 0.9946176157189957,
+      "fine": 0.010235541769974576,
+      "margin": 0.010235541769974576,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "060",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        1792,
+        4096,
+        4736
+      ],
+      "cosine": -0.9909789379911523,
+      "fine": 0.008755042085176565,
+      "margin": 0.0077173372380191585,
+      "correct": false,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "061",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        3200,
+        2048,
+        1792
+      ],
+      "cosine": 0.9977037033165014,
+      "fine": 0.011212487783247993,
+      "margin": 0.011212487783247993,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "062",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        3072,
+        3840,
+        5504
+      ],
+      "cosine": -0.961025008526755,
+      "fine": 0.0013557031129363718,
+      "margin": -0.00036859643152856777,
+      "correct": false,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "063",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        7936,
+        3840,
+        2560
+      ],
+      "cosine": 0.9725142206408296,
+      "fine": 0.006500336930298785,
+      "margin": 0.006500336930298785,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "064",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8832,
+        3328,
+        3712
+      ],
+      "cosine": 0.9966953062487296,
+      "fine": 0.026709312688277115,
+      "margin": 0.026709312688277115,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "065",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        3840,
+        2176,
+        3584
+      ],
+      "cosine": 0.9950224134285417,
+      "fine": 0.0075806549385290705,
+      "margin": 0.0075806549385290705,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "066",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        3456,
+        3968,
+        4224
+      ],
+      "cosine": 0.9822362559226121,
+      "fine": 0.007147449567354082,
+      "margin": 0.007147449567354082,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "067",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8320,
+        3328,
+        3200
+      ],
+      "cosine": 0.9957336519996,
+      "fine": 0.014902589985875004,
+      "margin": 0.014902589985875004,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "068",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        640,
+        1920,
+        2304
+      ],
+      "cosine": 0.8544726348946876,
+      "fine": 0.005232940191862669,
+      "margin": 0.004067955837253432,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "069",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12416,
+        6144,
+        3072
+      ],
+      "cosine": 0.999475240228517,
+      "fine": 0.0037916568108194147,
+      "margin": 0.0037916568108194147,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "070",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12288,
+        6528,
+        3456
+      ],
+      "cosine": 0.9990674564703003,
+      "fine": 0.0043807614788742575,
+      "margin": 0.0043807614788742575,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "071",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        7680,
+        3968,
+        2816
+      ],
+      "cosine": 0.9931542987472104,
+      "fine": 0.007001001464168824,
+      "margin": 0.007001001464168824,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "072",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8192,
+        3584,
+        2944
+      ],
+      "cosine": 0.9951606774525068,
+      "fine": 0.006618268876542479,
+      "margin": 0.0006182688765424792,
+      "correct": true,
+      "reason": "scale_conflict",
+      "original": true,
+      "axis_filter": true,
+      "guarded": false
+    },
+    {
+      "id": "073",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        3840,
+        3712,
+        5504
+      ],
+      "cosine": 0.9871048005190227,
+      "fine": 0.004838689645975714,
+      "margin": 0.00352454570819306,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "074",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        1152,
+        1920,
+        2688
+      ],
+      "cosine": 0.9096954646520078,
+      "fine": 0.004766584128492632,
+      "margin": 0.004739727811687539,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "075",
+      "sample": "PHerc0211",
+      "origin_zyx": [
+        8832,
+        3200,
+        3328
+      ],
+      "cosine": 0.991633400210699,
+      "fine": 0.011721268588344495,
+      "margin": 0.011721268588344495,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "076",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        2560,
+        3968,
+        4480
+      ],
+      "cosine": -0.9866096250021344,
+      "fine": 0.001581089867963466,
+      "margin": -0.00013425687195759567,
+      "correct": false,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "077",
+      "sample": "PHerc0009B",
+      "origin_zyx": [
+        2304,
+        3968,
+        2560
+      ],
+      "cosine": 0.9980636561663229,
+      "fine": 0.001313829894001318,
+      "margin": 0.001313829894001318,
+      "correct": true,
+      "reason": "weak_signal",
+      "original": false,
+      "axis_filter": false,
+      "guarded": false
+    },
+    {
+      "id": "078",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        3584,
+        2176,
+        1280
+      ],
+      "cosine": 0.9904176129707619,
+      "fine": 0.015625256700052985,
+      "margin": 0.015625256700052985,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "079",
+      "sample": "PHerc0500P2",
+      "origin_zyx": [
+        3840,
+        2304,
+        896
+      ],
+      "cosine": 0.9612760658636457,
+      "fine": 0.00490021135742302,
+      "margin": 0.00490021135742302,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    },
+    {
+      "id": "080",
+      "sample": "PHerc0800",
+      "origin_zyx": [
+        12800,
+        6144,
+        2944
+      ],
+      "cosine": 0.992644391726949,
+      "fine": 0.007094304792367821,
+      "margin": 0.007094304792367821,
+      "correct": true,
+      "reason": "ok",
+      "original": true,
+      "axis_filter": true,
+      "guarded": true
+    }
+  ],
+  "missing": 5
+}

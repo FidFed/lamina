@@ -1,0 +1,27 @@
+{
+  "node": "v26.5.0",
+  "render_sha256": "8463a9fcd695306461d6b22be2bc27936acbca93875979f50fedef5903019db6",
+  "invalid_or_unsupported": {
+    "scan": 3,
+    "npy": 16,
+    "size": 8,
+    "spacing": 6,
+    "pitch": 7,
+    "meta": 6,
+    "tiff": 28,
+    "geometry": 6,
+    "engine": 3,
+    "coverage": 1
+  },
+  "rejections": 84,
+  "ballot_cases": 5,
+  "byte_orders": 2,
+  "strip_layouts": 2,
+  "npy_versions": [
+    1,
+    2,
+    3
+  ],
+  "nearest_even": true,
+  "private_snapshots": true
+}

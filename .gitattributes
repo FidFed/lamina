@@ -1,0 +1,2 @@
+# Preserve the exact bytes used for reproducibility checks, including on Windows.
+* -text

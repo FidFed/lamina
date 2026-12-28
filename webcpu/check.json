@@ -1,0 +1,922 @@
+{
+  "node": "v26.5.0",
+  "platform": "win32",
+  "arch": "x64",
+  "wasm_sha256": "27bf2315010adce271b6c89bdb4568b0dc7b80b1cc3fb195e39cda1d96281fd2",
+  "js_sha256": "343fb07dc370f7cf09d9812313dfc64ed289808954d2c4590a9fefdb81db7f99",
+  "bytes": 22956,
+  "memory": 10223616,
+  "imports": [],
+  "synthetic": {
+    "tilted": {
+      "normal_zyx": [
+        0.0012896610297018615,
+        0.9995454451433166,
+        -0.03012042276724788
+      ],
+      "score": -0.36212627792734514,
+      "ambiguous": false,
+      "near_vertical_axis": false,
+      "sha256": "1ee917f25453ddc4eac106149f1b2939d293d824745166d947948eb6abae6dc4",
+      "comparison": {
+        "score_error": 4.10281675300439e-9,
+        "angle_deg": 1.9917253852254544e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    },
+    "reverse": {
+      "normal_zyx": [
+        0.0012471060211341313,
+        -0.9995426080294347,
+        -0.030216211878520846
+      ],
+      "score": 0.36210918966314565,
+      "ambiguous": false,
+      "near_vertical_axis": false,
+      "sha256": "e4479f14e0e0c0577be9a6991d68e996c6fdc4ba606ec26c6e103a5dc67ec596",
+      "comparison": {
+        "score_error": 1.0784178550160561e-9,
+        "angle_deg": 3.882513093561218e-19,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    },
+    "curved": {
+      "normal_zyx": [
+        0.004006167314202198,
+        0.9993645910685359,
+        -0.035417012040383195
+      ],
+      "score": -0.35810539571138705,
+      "ambiguous": false,
+      "near_vertical_axis": false,
+      "sha256": "92542e8c4c97d22b29e544851d5c3988a9b0c0aeac46b7c351900378b674b9c3",
+      "comparison": {
+        "score_error": 3.324536140825174e-8,
+        "angle_deg": 4.969616573333481e-17,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    },
+    "axial": {
+      "normal_zyx": [
+        0.9712711170163096,
+        0.2358820187370186,
+        -0.031497467936942525
+      ],
+      "score": -0.3328941261328605,
+      "ambiguous": false,
+      "near_vertical_axis": true,
+      "sha256": "f4abf411e7304309078997800bf30382e5e2f1e7e92d9e1aac42b387bd5f4425",
+      "comparison": {
+        "score_error": 1.5260347985268652e-9,
+        "angle_deg": 2.0490254939168857e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    },
+    "near_x": {
+      "normal_zyx": [
+        -0.10888648310994134,
+        0.00304890059264167,
+        0.9940495148638847
+      ],
+      "score": -0.3488550349361264,
+      "ambiguous": false,
+      "near_vertical_axis": false,
+      "sha256": "0e2710f73bedfa54ca5785a35ced4cb0092254fbd87e1910719bdfe3f6642626",
+      "comparison": {
+        "score_error": 1.0892178270438535e-9,
+        "angle_deg": 7.955268472280344e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    },
+    "oblique": {
+      "normal_zyx": [
+        -0.5636978582909132,
+        -0.5300244536146623,
+        0.6334972794959076
+      ],
+      "score": -0.029956786498858894,
+      "ambiguous": false,
+      "near_vertical_axis": false,
+      "sha256": "2592dbddba7f30a6e8d56e76354c9bd53f7d3ba1e10877e7d351f9e3673e6d09",
+      "comparison": {
+        "score_error": 3.999915310429203e-8,
+        "angle_deg": 5.5088821456883475e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    },
+    "ramp": {
+      "normal_zyx": [
+        -1,
+        0,
+        0
+      ],
+      "score": 0,
+      "ambiguous": true,
+      "near_vertical_axis": true,
+      "sha256": "44ece242d36e185891fde131db3098a49a544cd565638428502d7a1eca2e6000",
+      "comparison": {
+        "score_error": 0,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    },
+    "noise": {
+      "normal_zyx": [
+        -0.3791917893748323,
+        -0.4476043323176836,
+        0.8098542761269791
+      ],
+      "score": -0.000044832527276003675,
+      "ambiguous": true,
+      "near_vertical_axis": false,
+      "sha256": "a0502c9dcb931ec64998ed114fdc172f4ce4a635585937c0133980e1636a2003",
+      "comparison": {
+        "score_error": 4.149489078440782e-8,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true
+      }
+    }
+  },
+  "rejections": 12,
+  "real": {
+    "predictions_sha256": "c26056c05a6693768d08cac197b30d5ce109578226f4a0995c299a8ecc8b524f",
+    "count": 75,
+    "median_ms": 96.73309999999947,
+    "low_ms": 83.6918999999998,
+    "high_ms": 119.30010000000038,
+    "direction_matches": 75,
+    "ambiguous_matches": 75,
+    "axis_flag_matches": 75,
+    "weak_signal": 10,
+    "max_angle_deg": 4.567723992510109e-15,
+    "max_score_error": 1.925620292560215e-8,
+    "details": [
+      {
+        "id": "001",
+        "score_error": 5.012933342735115e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 103.04540000000088,
+        "ambiguous": false
+      },
+      {
+        "id": "002",
+        "score_error": 3.09894390964488e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 94.41219999999976,
+        "ambiguous": false
+      },
+      {
+        "id": "003",
+        "score_error": 6.138551660039848e-9,
+        "angle_deg": 3.180554626747196e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 110.94250000000011,
+        "ambiguous": false
+      },
+      {
+        "id": "004",
+        "score_error": 4.62910976044284e-10,
+        "angle_deg": 3.180651828274947e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 100.4996000000001,
+        "ambiguous": false
+      },
+      {
+        "id": "005",
+        "score_error": 1.6986635112403725e-8,
+        "angle_deg": 1.5933803683142707e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 101.04369999999926,
+        "ambiguous": false
+      },
+      {
+        "id": "006",
+        "score_error": 4.64549032574979e-9,
+        "angle_deg": 3.2053064791265786e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 91.05290000000059,
+        "ambiguous": false
+      },
+      {
+        "id": "007",
+        "score_error": 3.6232298194702195e-10,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 94.79680000000008,
+        "ambiguous": true
+      },
+      {
+        "id": "008",
+        "score_error": 1.006167748510839e-9,
+        "angle_deg": 1.590277360125677e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 97.42820000000029,
+        "ambiguous": true
+      },
+      {
+        "id": "009",
+        "score_error": 3.051757384991971e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.60139999999956,
+        "ambiguous": false
+      },
+      {
+        "id": "010",
+        "score_error": 3.4193232481549707e-9,
+        "angle_deg": 3.180942914752962e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 107.96789999999964,
+        "ambiguous": false
+      },
+      {
+        "id": "011",
+        "score_error": 1.2960866794739512e-8,
+        "angle_deg": 1.7779841111856364e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 99.21039999999994,
+        "ambiguous": false
+      },
+      {
+        "id": "012",
+        "score_error": 3.7193903131005346e-9,
+        "angle_deg": 7.951386581039672e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 109.55379999999968,
+        "ambiguous": false
+      },
+      {
+        "id": "014",
+        "score_error": 1.0366346509492474e-9,
+        "angle_deg": 1.5902773454848875e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.37159999999858,
+        "ambiguous": true
+      },
+      {
+        "id": "015",
+        "score_error": 6.759812985410174e-9,
+        "angle_deg": 1.9878466907495293e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.33549999999923,
+        "ambiguous": false
+      },
+      {
+        "id": "016",
+        "score_error": 1.3100925136400043e-9,
+        "angle_deg": 4.969616788844234e-17,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 93.39010000000053,
+        "ambiguous": false
+      },
+      {
+        "id": "017",
+        "score_error": 1.3672556038735184e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 100.70169999999962,
+        "ambiguous": false
+      },
+      {
+        "id": "018",
+        "score_error": 1.3660639668067187e-8,
+        "angle_deg": 2.2489917959866378e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 95.52280000000064,
+        "ambiguous": false
+      },
+      {
+        "id": "019",
+        "score_error": 4.329127865215776e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 108.94310000000041,
+        "ambiguous": false
+      },
+      {
+        "id": "020",
+        "score_error": 1.005586666713576e-8,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 103.15390000000116,
+        "ambiguous": false
+      },
+      {
+        "id": "021",
+        "score_error": 4.7370535294919205e-9,
+        "angle_deg": 7.951386559640513e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 88.86410000000069,
+        "ambiguous": true
+      },
+      {
+        "id": "023",
+        "score_error": 3.931530968837027e-10,
+        "angle_deg": 3.1805546577643165e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 93.86250000000109,
+        "ambiguous": false
+      },
+      {
+        "id": "024",
+        "score_error": 1.10622380830247e-10,
+        "angle_deg": 3.555968201884414e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 109.8705000000009,
+        "ambiguous": true
+      },
+      {
+        "id": "025",
+        "score_error": 4.5691838958250575e-9,
+        "angle_deg": 1.5902773218444688e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 95.98749999999927,
+        "ambiguous": false
+      },
+      {
+        "id": "026",
+        "score_error": 6.492562501514421e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.84540000000015,
+        "ambiguous": false
+      },
+      {
+        "id": "027",
+        "score_error": 1.6102145658503098e-9,
+        "angle_deg": 3.278440752537411e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 99.92170000000078,
+        "ambiguous": false
+      },
+      {
+        "id": "028",
+        "score_error": 2.8537251312021894e-9,
+        "angle_deg": 3.180554605579304e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 102.82839999999851,
+        "ambiguous": false
+      },
+      {
+        "id": "029",
+        "score_error": 3.973057185763934e-9,
+        "angle_deg": 3.555968149302983e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 97.19620000000032,
+        "ambiguous": false
+      },
+      {
+        "id": "030",
+        "score_error": 9.206204711759147e-9,
+        "angle_deg": 3.2053064966410526e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 108.27809999999954,
+        "ambiguous": false
+      },
+      {
+        "id": "031",
+        "score_error": 3.972319599990226e-10,
+        "angle_deg": 3.1805546343645165e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.94560000000092,
+        "ambiguous": false
+      },
+      {
+        "id": "032",
+        "score_error": 6.166643050364851e-9,
+        "angle_deg": 7.951386579556921e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 105.50929999999971,
+        "ambiguous": false
+      },
+      {
+        "id": "033",
+        "score_error": 1.949809848300621e-9,
+        "angle_deg": 1.2424041490676347e-17,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 97.14930000000095,
+        "ambiguous": false
+      },
+      {
+        "id": "035",
+        "score_error": 1.4241580900686834e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 117.22270000000026,
+        "ambiguous": false
+      },
+      {
+        "id": "036",
+        "score_error": 1.0917612898800333e-9,
+        "angle_deg": 9.939233227622624e-17,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 101.56750000000102,
+        "ambiguous": false
+      },
+      {
+        "id": "037",
+        "score_error": 4.460423775123901e-9,
+        "angle_deg": 1.5902773634553427e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 108.27869999999893,
+        "ambiguous": false
+      },
+      {
+        "id": "038",
+        "score_error": 4.619852002687996e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 89.84060000000136,
+        "ambiguous": false
+      },
+      {
+        "id": "039",
+        "score_error": 8.109767708937288e-9,
+        "angle_deg": 3.555968243582167e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 102.59360000000015,
+        "ambiguous": false
+      },
+      {
+        "id": "040",
+        "score_error": 7.316249488621002e-9,
+        "angle_deg": 1.5933802914944806e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 95.4400999999998,
+        "ambiguous": true
+      },
+      {
+        "id": "042",
+        "score_error": 8.862296311737405e-9,
+        "angle_deg": 3.9756934260177044e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 91.50250000000051,
+        "ambiguous": false
+      },
+      {
+        "id": "043",
+        "score_error": 1.2660330303213008e-8,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 94.21440000000075,
+        "ambiguous": false
+      },
+      {
+        "id": "044",
+        "score_error": 9.473042599048714e-9,
+        "angle_deg": 4.567723992510109e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 90.83779999999933,
+        "ambiguous": true
+      },
+      {
+        "id": "045",
+        "score_error": 1.0981881000925175e-8,
+        "angle_deg": 3.97569332681111e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 99.89449999999852,
+        "ambiguous": false
+      },
+      {
+        "id": "046",
+        "score_error": 1.925620292560215e-8,
+        "angle_deg": 3.1805546776882923e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 104.58569999999963,
+        "ambiguous": false
+      },
+      {
+        "id": "047",
+        "score_error": 7.070751970039701e-11,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.06340000000091,
+        "ambiguous": false
+      },
+      {
+        "id": "048",
+        "score_error": 7.1184866629742105e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 92.65040000000045,
+        "ambiguous": false
+      },
+      {
+        "id": "049",
+        "score_error": 8.210501504374301e-9,
+        "angle_deg": 3.9756932701579855e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.73309999999947,
+        "ambiguous": false
+      },
+      {
+        "id": "050",
+        "score_error": 8.962521660590972e-9,
+        "angle_deg": 3.1806517914816332e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 97.67839999999887,
+        "ambiguous": false
+      },
+      {
+        "id": "051",
+        "score_error": 5.6244805592478575e-9,
+        "angle_deg": 1.9878467287505723e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 98.77530000000115,
+        "ambiguous": false
+      },
+      {
+        "id": "053",
+        "score_error": 2.0289088295717683e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 101.27930000000015,
+        "ambiguous": false
+      },
+      {
+        "id": "054",
+        "score_error": 1.854161167484658e-9,
+        "angle_deg": 3.205306531017391e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 96.1180000000004,
+        "ambiguous": false
+      },
+      {
+        "id": "055",
+        "score_error": 6.135146207904285e-9,
+        "angle_deg": 7.951386696429348e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 86.63090000000011,
+        "ambiguous": false
+      },
+      {
+        "id": "056",
+        "score_error": 1.2658531962222996e-8,
+        "angle_deg": 1.1244958782035117e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 95.76959999999963,
+        "ambiguous": false
+      },
+      {
+        "id": "057",
+        "score_error": 3.5438993076924996e-9,
+        "angle_deg": 3.5559682799241956e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 107.39799999999923,
+        "ambiguous": false
+      },
+      {
+        "id": "058",
+        "score_error": 1.1938576592596117e-8,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 102.20329999999922,
+        "ambiguous": false
+      },
+      {
+        "id": "059",
+        "score_error": 1.6181967554124155e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 110.29870000000119,
+        "ambiguous": false
+      },
+      {
+        "id": "060",
+        "score_error": 2.066314116339063e-9,
+        "angle_deg": 3.1805546938919343e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 105.22659999999996,
+        "ambiguous": false
+      },
+      {
+        "id": "061",
+        "score_error": 2.294840359406969e-9,
+        "angle_deg": 9.939233636927768e-17,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 95.48520000000099,
+        "ambiguous": false
+      },
+      {
+        "id": "062",
+        "score_error": 1.011227307922899e-8,
+        "angle_deg": 3.20530644024225e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 92.22049999999945,
+        "ambiguous": true
+      },
+      {
+        "id": "063",
+        "score_error": 3.3655316233546784e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 104.46249999999964,
+        "ambiguous": false
+      },
+      {
+        "id": "064",
+        "score_error": 7.673265564611675e-9,
+        "angle_deg": 3.9756932433470345e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 91.76770000000033,
+        "ambiguous": false
+      },
+      {
+        "id": "065",
+        "score_error": 1.0182481853353298e-8,
+        "angle_deg": 1.7779841414857018e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 94.98309999999947,
+        "ambiguous": false
+      },
+      {
+        "id": "066",
+        "score_error": 1.6552845292366891e-9,
+        "angle_deg": 3.180554695369758e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 94.7445000000007,
+        "ambiguous": false
+      },
+      {
+        "id": "067",
+        "score_error": 9.522775174311549e-9,
+        "angle_deg": 2.248991734957713e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 91.64140000000043,
+        "ambiguous": false
+      },
+      {
+        "id": "068",
+        "score_error": 4.769597963111272e-9,
+        "angle_deg": 1.9878467182753357e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 90.16489999999976,
+        "ambiguous": false
+      },
+      {
+        "id": "069",
+        "score_error": 2.520602008799361e-9,
+        "angle_deg": 3.180554672397483e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 106.44940000000133,
+        "ambiguous": false
+      },
+      {
+        "id": "070",
+        "score_error": 8.030075432721717e-10,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 100.9357,
+        "ambiguous": false
+      },
+      {
+        "id": "071",
+        "score_error": 1.3782028296382975e-9,
+        "angle_deg": 3.9756933118421156e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 89.21700000000055,
+        "ambiguous": false
+      },
+      {
+        "id": "072",
+        "score_error": 2.2870724333476367e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 83.6918999999998,
+        "ambiguous": false
+      },
+      {
+        "id": "073",
+        "score_error": 1.571985036932788e-8,
+        "angle_deg": 3.278440817997877e-15,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 94.79910000000018,
+        "ambiguous": false
+      },
+      {
+        "id": "074",
+        "score_error": 1.9343254506823393e-9,
+        "angle_deg": 7.951386696934526e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 88.85560000000078,
+        "ambiguous": false
+      },
+      {
+        "id": "075",
+        "score_error": 8.403917787364046e-9,
+        "angle_deg": 7.9513864942003635e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 86.82740000000013,
+        "ambiguous": false
+      },
+      {
+        "id": "076",
+        "score_error": 1.9907115259617386e-9,
+        "angle_deg": 1.9878466859843487e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 89.54010000000017,
+        "ambiguous": true
+      },
+      {
+        "id": "077",
+        "score_error": 2.0247810546270006e-10,
+        "angle_deg": 1.987846620459624e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 88.79039999999986,
+        "ambiguous": true
+      },
+      {
+        "id": "078",
+        "score_error": 5.8076535039419674e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 88.35630000000128,
+        "ambiguous": false
+      },
+      {
+        "id": "079",
+        "score_error": 1.6990950243989111e-9,
+        "angle_deg": 8.196102006644928e-16,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 87.4288000000015,
+        "ambiguous": false
+      },
+      {
+        "id": "080",
+        "score_error": 2.429628832324726e-9,
+        "angle_deg": 0,
+        "direction_match": true,
+        "ambiguous_match": true,
+        "axis_flag_match": true,
+        "ms": 119.30010000000038,
+        "ambiguous": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "normal": {
+    "sha256": "c4e97fe618372938ffdc087879220f69cfd6e2cfff8514d10a2d8ecff359d965",
+    "gap": 0.2724769967491492,
+    "low_structure": false,
+    "normal_zyx": [
+      0.20982207641414313,
+      -0.45101735605298054,
+      -0.8675010321539892
+    ],
+    "score": 0.2790875036764566,
+    "ambiguous": false,
+    "near_vertical_axis": false
+  },
+  "flip": {
+    "sha256": "316352b6e39b87fc4149ab111a0bd7a9193822fd88376fd55517c86a408de3c5",
+    "gap": 0.27254797064079495,
+    "low_structure": false,
+    "normal_zyx": [
+      0.20976583976371427,
+      -0.4511474737097776,
+      0.8674469721161687
+    ],
+    "score": -0.27907571894671174,
+    "ambiguous": false,
+    "near_vertical_axis": false
+  },
+  "weak": {
+    "sha256": "c1e54394de6ffcdd26cf6ae31e720878ec3399e00de63e3cd9cd6fd646413b4b",
+    "gap": 0.9404472129789266,
+    "low_structure": false,
+    "normal_zyx": [
+      0.16026424114524934,
+      -0.34226465744193674,
+      -0.9258349082186796
+    ],
+    "score": 0.00012443950681462416,
+    "ambiguous": true,
+    "near_vertical_axis": false
+  }
+}

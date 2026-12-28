@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; worker-src blob:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Lamina · CT orientation</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header><div class="top">
+<div class="word">
+<svg viewBox="0 0 42 38" width="43" height="39" fill="none" aria-hidden="true">
+<path d="M2 23l19 11 19-11" stroke="#98432b" stroke-width="2.6"/>
+<path d="M2 16l19 11 19-11" stroke="currentColor" stroke-width="2.6"/>
+<path d="M2 10L21 0l19 10-19 10Z" fill="currentColor"/><path d="m13 7 11 7m-5-10 11 7" stroke="#f4f3ec" stroke-width="1.5"/>
+</svg>Lamina</div>
+<span class="brandtag" data-i="brand"></span>
+<div class="langgroup"><span class="privacy"><i></i><span data-i="local"></span></span><div class="langs"><button id="en" lang="en">EN</button><button id="it" lang="it">IT</button></div></div>
+</div></header>
+<main>
+<section class="lead">
+<div><h1 data-i="title"></h1><p data-i="subtitle"></p></div>
+<a class="how" href="#notes" data-i="how"></a>
+</section>
+<div class="tools">
+<div id="examples" class="examples" role="group">
+<span class="toolabel" data-i="try"></span>
+<button class="chip" data-type="base" data-i="base" aria-pressed="true"></button>
+<button class="chip" data-type="flip" data-i="flip" aria-pressed="false"></button>
+<button class="chip" data-type="weak" data-i="weak" aria-pressed="false"></button>
+</div>
+<button id="pick" class="open"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" width="18" height="18" aria-hidden="true"><path d="M10 14V3m-5 5 5-5 5 5M3 12v5h14v-5"/></svg><span data-i="pick"></span></button>
+<input type="file" id="filepick" hidden accept=".npy,.bin,.raw,.u8">
+</div>
+<p class="error" id="error" role="alert" hidden></p>
+<div id="lab">
+<div class="workspace">
+<div class="fileline"><span id="source"></span><span class="dims">128 × 128 × 128</span></div>
+<div class="slices" id="slices">
+<div class="mainview view"><canvas width="512" height="512" id="big"></canvas>
+<span class="label" id="biglabel"></span><span class="axis" id="axis"></span>
+<span class="ruler">32 vx</span></div>
+<div class="minis">
+<button class="view" id="first"><canvas id="one" width="256" height="256"></canvas><span class="label" id="onelabel"></span><span class="zoom" aria-hidden="true">↗</span></button>
+<button class="view" id="second"><canvas id="two" width="256" height="256"></canvas><span class="label" id="twolabel"></span><span class="zoom" aria-hidden="true">↗</span></button>
+</div></div>
+<div class="slide"><label for="depth" id="coord"></label><button id="minus" aria-label="−">−</button><input id="depth" type="range" min="0" max="127" step="1" value="64"><button id="plus" aria-label="+">+</button><output for="depth" id="at">64</output></div>
+<div class="footline"><label><input id="arrow" type="checkbox" checked><span data-i="arrows"></span></label><button id="reset" data-i="reset"></button></div>
+</div>
+<aside id="analysis" aria-live="polite">
+<div class="flag"><i></i><span data-i="answer"></span></div>
+<h2 id="decision"></h2>
+<p id="meaning"></p>
+<p id="advisory" class="error" role="status" hidden></p>
+<div class="barline"><h3 data-i="signal"></h3><span class="readout" id="score"></span></div>
+<div class="signal" id="signal"><div id="fill"></div><i></i></div>
+<div class="hint"><span id="threshold"></span><span data-i="log"></span></div>
+<div class="vector" id="vector">
+<div class="barline"><h3 data-i="vector"></h3><span class="unit" data-i="units"></span></div>
+<div class="component"><b>X</b><div class="ray"><i id="xr"></i></div><output id="xn"></output></div>
+<div class="component"><b>Y</b><div class="ray"><i id="yr"></i></div><output id="yn"></output></div>
+<div class="component"><b>Z</b><div class="ray"><i id="zr"></i></div><output id="zn"></output></div>
+</div>
+<div id="explain"><b id="why"></b> <span id="remark"></span></div>
+<button class="save" id="save" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" width="18" height="18" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 12v5h14v-5"/></svg><span data-i="json"></span></button>
+</aside>
+</div>
+<section id="notes">
+<h2 data-i="notes"></h2>
+<div class="columns">
+<article><h3 data-i="a1"></h3><p data-i="b1"></p></article>
+<article><h3 data-i="a2"></h3><p data-i="b2"></p></article>
+<article><h3 data-i="a3"></h3><p data-i="b3"></p></article></div>
+<details><summary data-i="files"></summary><p data-i="formats"></p>
+<pre>import numpy as np
+x = np.load("cube.npy", allow_pickle=False)
+assert x.shape == (128, 128, 128)
+assert x.dtype == np.uint8
+np.ascontiguousarray(x).tofile("cube.u8")</pre>
+<p data-i="data"></p></details>
+<details><summary data-i="limits"></summary><p data-i="lim1"></p><p data-i="lim2"></p><p data-i="lim3"></p></details>
+</section>
+</main>
+<footer><span>Lamina · 01</span><span data-i="credits"></span><a href="#lab" data-i="top"></a></footer>
+<div id="drop" hidden><span data-i="drop"></span></div>
+<noscript>Enable JavaScript and WebAssembly to use the offline tool.</noscript>
+<script type="text/plain" id="worker-code">@@WORKER@@</script>
+<script>@@MATERIALS@@
+@@COPY@@
+@@APP@@</script>
+</body></html>

@@ -1,0 +1,17 @@
+{
+  "node": "v26.5.0",
+  "render_sha256": "8463a9fcd695306461d6b22be2bc27936acbca93875979f50fedef5903019db6",
+  "python_reports_sha256": "4f1163f4c861827189066847e7fb765cf563f755a9900fb7bb619879d23ab189",
+  "patches": 18,
+  "keep": 8,
+  "reverse": 8,
+  "abstain": 2,
+  "samples": 162,
+  "votes": 154,
+  "crop_digests": 162,
+  "tiff_digests": 272,
+  "pixels": 2720000,
+  "max_score_error": 1.1852029632025696e-8,
+  "max_geometry_error": 0,
+  "byte_identical_tiffs": 272
+}

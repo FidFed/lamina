@@ -1,0 +1,1398 @@
+{
+  "rows": [
+    {
+      "id": "001",
+      "sample": "PHerc0800",
+      "segment": "20251028222030",
+      "kind": "registered",
+      "pitch": 8.64,
+      "origin": [
+        11673,
+        6324,
+        3518
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 10000,
+      "central": 0.999944964469,
+      "maxres": 0.0,
+      "correlations": [
+        -0.08925516,
+        0.99638257
+      ],
+      "output": 0.99638257,
+      "scale": [
+        41,
+        162
+      ],
+      "even": false
+    },
+    {
+      "id": "003",
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "kind": "tifxyz_flattened",
+      "pitch": 8.64,
+      "origin": [
+        10283,
+        4876,
+        4672
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "abstain",
+        "ballots": [
+          null,
+          null,
+          null,
+          null,
+          "keep",
+          null,
+          null,
+          null,
+          null
+        ],
+        "reasons": [
+          "weak_signal",
+          "weak_signal",
+          "weak_signal",
+          "weak_signal",
+          "ok",
+          "weak_signal",
+          "weak_signal",
+          "weak_signal",
+          "weak_signal"
+        ]
+      },
+      "edge": {
+        "answer": "abstain",
+        "ballots": [
+          null,
+          null,
+          "reverse",
+          "reverse",
+          null,
+          null,
+          "reverse",
+          null,
+          "reverse"
+        ],
+        "reasons": [
+          "weak_signal",
+          "weak_signal",
+          "ok",
+          "ok",
+          "weak_signal",
+          "weak_signal",
+          "ok",
+          "weak_signal",
+          "ok"
+        ]
+      },
+      "matched_pixels": 9751,
+      "central": 0.999944458947,
+      "maxres": 2.0304870566,
+      "correlations": [
+        -0.12693733,
+        0.92551898
+      ],
+      "output": null,
+      "scale": [
+        35,
+        150
+      ],
+      "even": false
+    },
+    {
+      "id": "004",
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "kind": "tifxyz_flattened",
+      "pitch": 8.64,
+      "origin": [
+        10571,
+        4749,
+        5320
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 9756,
+      "central": 0.999965992138,
+      "maxres": 0.9730955046,
+      "correlations": [
+        -0.03898042,
+        0.97825444
+      ],
+      "output": 0.97825444,
+      "scale": [
+        37,
+        157
+      ],
+      "even": false
+    },
+    {
+      "id": "006",
+      "sample": "PHerc1447",
+      "segment": "20250703025628",
+      "kind": "registered",
+      "pitch": 8.64,
+      "origin": [
+        5968,
+        3891,
+        4802
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 10000,
+      "central": 0.993732117965,
+      "maxres": 0.0,
+      "correlations": [
+        -0.11188705,
+        0.9985297
+      ],
+      "output": 0.9985297,
+      "scale": [
+        38,
+        158
+      ],
+      "even": false
+    },
+    {
+      "id": "007",
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "kind": "tifxyz_flattened",
+      "pitch": 8.64,
+      "origin": [
+        10570,
+        4762,
+        4818
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 9761,
+      "central": 0.999954759731,
+      "maxres": 1.1701392662,
+      "correlations": [
+        -0.24399335,
+        0.98247559
+      ],
+      "output": 0.98247559,
+      "scale": [
+        36,
+        162
+      ],
+      "even": false
+    },
+    {
+      "id": "008",
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "kind": "tifxyz_flattened",
+      "pitch": 9.362,
+      "origin": [
+        8000,
+        3986,
+        3239
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 10000,
+      "central": 0.999927213878,
+      "maxres": 0.0,
+      "correlations": [
+        -0.13262725,
+        0.98107973
+      ],
+      "output": 0.98107973,
+      "scale": [
+        52,
+        163
+      ],
+      "even": true
+    },
+    {
+      "id": "009",
+      "sample": "PHerc0800",
+      "segment": "20251028222030",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        11952,
+        6881,
+        4227
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8276,
+      "central": 0.999940032269,
+      "maxres": 1.3650512656,
+      "correlations": [
+        0.96629761,
+        -0.08547208
+      ],
+      "output": 0.96629761,
+      "scale": [
+        36,
+        151
+      ],
+      "even": false
+    },
+    {
+      "id": "010",
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "kind": "tifxyz_flattened",
+      "pitch": 9.362,
+      "origin": [
+        8115,
+        4007,
+        3532
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 10000,
+      "central": 0.999938601055,
+      "maxres": 0.0,
+      "correlations": [
+        -0.24498313,
+        0.98730204
+      ],
+      "output": 0.98730204,
+      "scale": [
+        36,
+        172
+      ],
+      "even": true
+    },
+    {
+      "id": "012",
+      "sample": "PHerc0800",
+      "segment": "20251028225813",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        12301,
+        5427,
+        2855
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          null,
+          null,
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "weak_signal",
+          "weak_signal",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "abstain",
+        "ballots": [
+          "reverse",
+          "reverse",
+          null,
+          "keep",
+          null,
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "weak_signal",
+          "ok",
+          "weak_signal",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8320,
+      "central": 0.999917821237,
+      "maxres": 2.1756352936,
+      "correlations": [
+        0.9590567,
+        -0.19442643
+      ],
+      "output": null,
+      "scale": [
+        41,
+        157
+      ],
+      "even": false
+    },
+    {
+      "id": "013",
+      "sample": "PHerc0800",
+      "segment": "20251028220955",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        11547,
+        6463,
+        3876
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          null,
+          "reverse",
+          null,
+          null
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "weak_signal",
+          "ok",
+          "weak_signal",
+          "weak_signal"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8202,
+      "central": 0.999947187071,
+      "maxres": 1.2561726472,
+      "correlations": [
+        0.96493058,
+        0.04974538
+      ],
+      "output": 0.96493058,
+      "scale": [
+        40,
+        169
+      ],
+      "even": false
+    },
+    {
+      "id": "014",
+      "sample": "PHerc1447",
+      "segment": "20250703034159",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        4367,
+        4292,
+        2146
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8826,
+      "central": 0.994637730421,
+      "maxres": 0.8539520586,
+      "correlations": [
+        0.98742567,
+        -0.3883052
+      ],
+      "output": 0.98742567,
+      "scale": [
+        30,
+        149
+      ],
+      "even": false
+    },
+    {
+      "id": "015",
+      "sample": "PHerc1447",
+      "segment": "20250703034159",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        4623,
+        3643,
+        1981
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8715,
+      "central": 0.997427521146,
+      "maxres": 1.7354905764,
+      "correlations": [
+        0.96830888,
+        -0.39803682
+      ],
+      "output": 0.96830888,
+      "scale": [
+        29,
+        152
+      ],
+      "even": false
+    },
+    {
+      "id": "016",
+      "sample": "PHerc1447",
+      "segment": "20250703025628",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        4617,
+        3725,
+        4304
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 9796,
+      "central": 0.997887796531,
+      "maxres": 0.6036305825,
+      "correlations": [
+        0.99425511,
+        -0.4373966
+      ],
+      "output": 0.99425511,
+      "scale": [
+        26,
+        157
+      ],
+      "even": false
+    },
+    {
+      "id": "017",
+      "sample": "PHerc0800",
+      "segment": "20251028213516",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        11412,
+        5676,
+        3202
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8421,
+      "central": 0.99994455302,
+      "maxres": 1.2613977656,
+      "correlations": [
+        0.97277033,
+        -0.11949084
+      ],
+      "output": 0.97277033,
+      "scale": [
+        34,
+        161
+      ],
+      "even": false
+    },
+    {
+      "id": "018",
+      "sample": "PHerc0800",
+      "segment": "20251028220042",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        11525,
+        6080,
+        3372
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          null,
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "weak_signal",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8803,
+      "central": 0.999965425876,
+      "maxres": 1.3946273536,
+      "correlations": [
+        0.97269863,
+        -0.19584184
+      ],
+      "output": 0.97269863,
+      "scale": [
+        35,
+        154
+      ],
+      "even": false
+    },
+    {
+      "id": "019",
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "kind": "tifxyz_flattened",
+      "pitch": 8.64,
+      "origin": [
+        10440,
+        4488,
+        4104
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 9756,
+      "central": 0.999960110897,
+      "maxres": 1.7146969019,
+      "correlations": [
+        -0.26869412,
+        0.97738335
+      ],
+      "output": 0.97738335,
+      "scale": [
+        23,
+        157
+      ],
+      "even": false
+    },
+    {
+      "id": "020",
+      "sample": "PHerc1447",
+      "segment": "20250703034159",
+      "kind": "tifxyz_original",
+      "pitch": 8.64,
+      "origin": [
+        6073,
+        4865,
+        3077
+      ],
+      "expected": "keep",
+      "base": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "keep",
+        "ballots": [
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep",
+          "keep"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 8952,
+      "central": 0.997892773852,
+      "maxres": 0.4487712337,
+      "correlations": [
+        0.98763543,
+        -0.05271782
+      ],
+      "output": 0.98763543,
+      "scale": [
+        36,
+        158
+      ],
+      "even": false
+    },
+    {
+      "id": "021",
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "kind": "tifxyz_flattened",
+      "pitch": 8.64,
+      "origin": [
+        10044,
+        3665,
+        4791
+      ],
+      "expected": "reverse",
+      "base": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "edge": {
+        "answer": "reverse",
+        "ballots": [
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse",
+          "reverse"
+        ],
+        "reasons": [
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok",
+          "ok"
+        ]
+      },
+      "matched_pixels": 9764,
+      "central": 0.999964176779,
+      "maxres": 1.0285883274,
+      "correlations": [
+        -0.3203331,
+        0.97824634
+      ],
+      "output": 0.97824634,
+      "scale": [
+        32,
+        158
+      ],
+      "even": false
+    }
+  ],
+  "removed": [
+    {
+      "id": "002",
+      "sample": "PHerc0211"
+    },
+    {
+      "id": "005",
+      "sample": "PHerc0800"
+    },
+    {
+      "id": "011",
+      "sample": "PHerc1447"
+    },
+    {
+      "id": "022",
+      "sample": "PHerc0211"
+    },
+    {
+      "id": "023",
+      "sample": "PHerc0211"
+    },
+    {
+      "id": "024",
+      "sample": "PHerc1447"
+    }
+  ]
+}

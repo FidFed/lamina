@@ -1,0 +1,7512 @@
+{
+  "PHerc0139": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [
+      {
+        "origin": [
+          4480,
+          2816,
+          4224
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          6016,
+          2944,
+          3968
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          6912,
+          4096,
+          4352
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          4480,
+          4096,
+          3072
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          3584,
+          2432,
+          3712
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          6144,
+          3200,
+          2176
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          7552,
+          4608,
+          3200
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          7552,
+          4608,
+          3072
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          4608,
+          4096,
+          3072
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          4736,
+          3328,
+          4352
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          6784,
+          3328,
+          4480
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          4352,
+          3840,
+          3840
+        ],
+        "study": "rotoli"
+      },
+      {
+        "origin": [
+          3200,
+          3840,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3200,
+          3840,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3200,
+          3840,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3200,
+          3840,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3200,
+          3968,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3200,
+          3968,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3200,
+          3968,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3584,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3200,
+          3968,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3584,
+          3328
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3584,
+          3456
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3712,
+          3328
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3712,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3712,
+          3456
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3840,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3840,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3840,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3840,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3840,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3840,
+          2944
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3840,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3968,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3968,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3968,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3968,
+          2944
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3584,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3968,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3584,
+          3328
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3712,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3712,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3712,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3328,
+          3968,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3712,
+          3328
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3840,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3840,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3584,
+          3456
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3840,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3712,
+          3456
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3840,
+          2944
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3840,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3840,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3840,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3968,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3968,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3968,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3968,
+          2944
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3968,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3456,
+          3968,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3584,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3712,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3584,
+          3456
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3712,
+          3328
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3840,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3712,
+          3456
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3712,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3840,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3840,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3840,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3584,
+          3328
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3840,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3840,
+          2944
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3968,
+          1920
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3968,
+          2048
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3968,
+          2304
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3968,
+          2176
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3968,
+          2944
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3840,
+          3200
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3968,
+          3712,
+          3712
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3968,
+          3840,
+          3840
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3968,
+          3840,
+          3712
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3968,
+          3712,
+          3840
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          4096,
+          3712,
+          3712
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          3584,
+          3968,
+          3072
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          4096,
+          3712,
+          3840
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          4096,
+          3840,
+          3712
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          4096,
+          3840,
+          3840
+        ],
+        "study": "finestre"
+      },
+      {
+        "origin": [
+          4480,
+          3456,
+          4224
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          4608,
+          3456,
+          4352
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          4608,
+          3456,
+          4224
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          4480,
+          3584,
+          4224
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          4608,
+          3584,
+          4224
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          4608,
+          2560,
+          3840
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          4608,
+          3584,
+          4352
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          4608,
+          2560,
+          3968
+        ],
+        "study": "coppie"
+      },
+      {
+        "origin": [
+          6272,
+          4480,
+          3328
+        ],
+        "study": "verifica_inchiostro"
+      },
+      {
+        "origin": [
+          3328,
+          2816,
+          2176
+        ],
+        "study": "verifica_inchiostro"
+      },
+      {
+        "origin": [
+          4608,
+          4096,
+          2176
+        ],
+        "study": "verifica_inchiostro"
+      },
+      {
+        "origin": [
+          3968,
+          3072,
+          4224
+        ],
+        "study": "verifica_inchiostro"
+      },
+      {
+        "origin": [
+          4352,
+          2560,
+          3968
+        ],
+        "study": "verifica_inchiostro"
+      },
+      {
+        "origin": [
+          7936,
+          3840,
+          4096
+        ],
+        "study": "verifica_inchiostro"
+      }
+    ],
+    "old_ct_objects": [
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/30/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/30/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/30/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/30/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/31/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/31/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/31/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/25/31/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/22/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/28/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/28/26",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/28/27",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/29/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/29/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/29/26",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/29/27",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/30/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/30/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/30/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/30/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/30/23",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/30/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/30/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/31/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/31/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/31/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/31/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/31/23",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/26/31/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/28/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/28/26",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/28/27",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/29/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/29/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/29/26",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/29/27",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/30/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/30/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/30/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/30/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/30/23",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/30/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/30/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/31/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/31/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/31/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/31/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/31/23",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/27/31/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/19/29",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/28/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/28/26",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/28/27",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/29/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/29/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/29/26",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/29/27",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/30/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/30/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/30/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/30/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/30/23",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/30/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/30/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/31/15",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/31/16",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/31/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/31/18",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/31/23",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/28/31/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/31/24/33",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/31/29/29",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/31/29/30",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/31/30/29",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/31/30/30",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/32/29/29",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/32/29/30",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/32/30/29",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/32/30/30",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/34/20/31",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/34/30/30",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/35/22/33",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/35/27/33",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/35/28/33",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/35/32/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/20/30",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/20/31",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/27/33",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/27/34",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/28/33",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/28/34",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/32/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/36/32/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/37/26/34",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/47/23/31",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/48/25/17",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/49/35/26",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/53/26/35",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/54/32/34",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/59/36/24",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/59/36/25",
+      "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/62/30/32"
+    ],
+    "old_tiles": [
+      {
+        "box": [
+          [
+            5981,
+            2882,
+            3958
+          ],
+          [
+            6144,
+            3064,
+            4112
+          ]
+        ],
+        "sid": "20250831000000",
+        "yx": [
+          3712,
+          1792
+        ]
+      },
+      {
+        "box": [
+          [
+            6127,
+            3163,
+            2112
+          ],
+          [
+            6262,
+            3365,
+            2306
+          ]
+        ],
+        "sid": "20250831000000",
+        "yx": [
+          3840,
+          6784
+        ]
+      },
+      {
+        "box": [
+          [
+            4419,
+            2802,
+            4243
+          ],
+          [
+            4605,
+            2962,
+            4370
+          ]
+        ],
+        "sid": "20260108000000",
+        "yx": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "box": [
+          [
+            7564,
+            4584,
+            3177
+          ],
+          [
+            7741,
+            4679,
+            3352
+          ]
+        ],
+        "sid": "20260108000000",
+        "yx": [
+          5376,
+          4352
+        ]
+      },
+      {
+        "box": [
+          [
+            6798,
+            3294,
+            4467
+          ],
+          [
+            6969,
+            3468,
+            4574
+          ]
+        ],
+        "sid": "20260115000000",
+        "yx": [
+          4480,
+          2304
+        ]
+      },
+      {
+        "box": [
+          [
+            6906,
+            4029,
+            4335
+          ],
+          [
+            7084,
+            4180,
+            4476
+          ]
+        ],
+        "sid": "20260115000000",
+        "yx": [
+          4608,
+          3072
+        ]
+      },
+      {
+        "box": [
+          [
+            4531,
+            4111,
+            3076
+          ],
+          [
+            4669,
+            4251,
+            3279
+          ]
+        ],
+        "sid": "20260302000000",
+        "yx": [
+          4480,
+          4096
+        ]
+      },
+      {
+        "box": [
+          [
+            4744,
+            3272,
+            4375
+          ],
+          [
+            4949,
+            3458,
+            4442
+          ]
+        ],
+        "sid": "20260302000000",
+        "yx": [
+          4736,
+          2432
+        ]
+      },
+      {
+        "box": [
+          [
+            4373,
+            3799,
+            3850
+          ],
+          [
+            4546,
+            3950,
+            3992
+          ]
+        ],
+        "sid": "20260317000000",
+        "yx": [
+          1792,
+          2688
+        ]
+      },
+      {
+        "box": [
+          [
+            3515,
+            2459,
+            3720
+          ],
+          [
+            3694,
+            2575,
+            3880
+          ]
+        ],
+        "sid": "20260317000000",
+        "yx": [
+          768,
+          1152
+        ]
+      }
+    ],
+    "safe_z0": 13854,
+    "segs": {
+      "20250831000000": {
+        "bounds_xyz": [
+          [
+            1670.6915283203125,
+            2141.940185546875,
+            2542.53173828125
+          ],
+          [
+            4553.2138671875,
+            4674.61279296875,
+            8274.353515625
+          ]
+        ],
+        "geom": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/29/14",
+          "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/30/53"
+        ],
+        "render": [
+          28,
+          6400,
+          7980
+        ],
+        "scale": [
+          0.05000000074505806,
+          0.05000000074505806
+        ],
+        "sep": "/",
+        "stack": "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/"
+      },
+      "20260108000000": {
+        "bounds_xyz": [
+          [
+            1638.8812255859375,
+            2131.2802734375,
+            2589.278564453125
+          ],
+          [
+            4573.63671875,
+            4669.58203125,
+            8201.76171875
+          ]
+        ],
+        "geom": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/16/16",
+          "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/42/34"
+        ],
+        "render": [
+          28,
+          6200,
+          8020
+        ],
+        "scale": [
+          0.05000000074505806,
+          0.05000000074505806
+        ],
+        "sep": "/",
+        "stack": "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/"
+      },
+      "20260115000000": {
+        "bounds_xyz": [
+          [
+            1597.87744140625,
+            2105.232177734375,
+            2673.1298828125
+          ],
+          [
+            4614.77294921875,
+            4719.92138671875,
+            8156.49169921875
+          ]
+        ],
+        "geom": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/35/18",
+          "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/36/24"
+        ],
+        "render": [
+          28,
+          6040,
+          8160
+        ],
+        "scale": [
+          0.05000000074505806,
+          0.05000000074505806
+        ],
+        "sep": "/",
+        "stack": "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/"
+      },
+      "20260302000000": {
+        "bounds_xyz": [
+          [
+            1706.06396484375,
+            2203.356689453125,
+            1803.6207275390625
+          ],
+          [
+            5120.36474609375,
+            5118.072265625,
+            8234.9287109375
+          ]
+        ],
+        "geom": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/35/32",
+          "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/37/19"
+        ],
+        "render": [
+          28,
+          8560,
+          7720
+        ],
+        "scale": [
+          0.05000000074505806,
+          0.05000000074505806
+        ],
+        "sep": "/",
+        "stack": "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/"
+      },
+      "20260317000000": {
+        "bounds_xyz": [
+          [
+            1792.0513916015625,
+            2288.8984375,
+            2843.08154296875
+          ],
+          [
+            4419.91552734375,
+            4572.0517578125,
+            8061.2626953125
+          ]
+        ],
+        "geom": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/14/21",
+          "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/0/6/9"
+        ],
+        "render": [
+          28,
+          5820,
+          5240
+        ],
+        "scale": [
+          0.05000000074505806,
+          0.05000000074505806
+        ],
+        "sep": "/",
+        "stack": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/"
+      }
+    },
+    "shape_0": [
+      20974,
+      6621,
+      6621
+    ],
+    "spacing_um": 9.362,
+    "vid": "20250728140407",
+    "volume": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/"
+  },
+  "PHerc0172": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [
+      {
+        "origin": [
+          5120,
+          4352,
+          3712
+        ],
+        "sid": "20251212105627",
+        "study": "orientamento",
+        "yx": [
+          7360,
+          1280
+        ]
+      },
+      {
+        "origin": [
+          6784,
+          3328,
+          7040
+        ],
+        "sid": "20251211095724",
+        "study": "orientamento",
+        "yx": [
+          5824,
+          5824
+        ]
+      },
+      {
+        "origin": [
+          2944,
+          2688,
+          6912
+        ],
+        "sid": "20251207123912",
+        "study": "orientamento",
+        "yx": [
+          9920,
+          6528
+        ]
+      },
+      {
+        "origin": [
+          2048,
+          2560,
+          2816
+        ],
+        "sid": "20251107110950",
+        "study": "orientamento",
+        "yx": [
+          12160,
+          13312
+        ]
+      },
+      {
+        "origin": [
+          6272,
+          1024,
+          3584
+        ],
+        "sid": "20251111010954",
+        "study": "orientamento",
+        "yx": [
+          7744,
+          11520
+        ]
+      },
+      {
+        "origin": [
+          1920,
+          5504,
+          4864
+        ],
+        "sid": "20251113021010",
+        "study": "orientamento",
+        "yx": [
+          12448,
+          2976
+        ]
+      },
+      {
+        "origin": [
+          3584,
+          1024,
+          4608
+        ],
+        "sid": "20251106170358",
+        "study": "orientamento",
+        "yx": [
+          10752,
+          6080
+        ]
+      },
+      {
+        "origin": [
+          6784,
+          3456,
+          1664
+        ],
+        "sid": "20250926114310",
+        "study": "orientamento",
+        "yx": [
+          6784,
+          10368
+        ]
+      },
+      {
+        "origin": [
+          4480,
+          2048,
+          2304
+        ],
+        "sid": "20250926145427",
+        "study": "orientamento",
+        "yx": [
+          7296,
+          9728
+        ]
+      },
+      {
+        "origin": [
+          3968,
+          4736,
+          7936
+        ],
+        "sid": "20250926153406",
+        "study": "orientamento",
+        "yx": [
+          11392,
+          512
+        ]
+      },
+      {
+        "origin": [
+          5120,
+          1664,
+          6784
+        ],
+        "sid": "20251204101314",
+        "study": "orientamento",
+        "yx": [
+          8960,
+          3968
+        ]
+      },
+      {
+        "origin": [
+          6784,
+          1152,
+          5760
+        ],
+        "sid": "20251206184729",
+        "study": "orientamento",
+        "yx": [
+          6784,
+          4416
+        ]
+      }
+    ],
+    "old_ct_objects": [
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/15/43/38",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/16/20/22",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/23/21/54",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/28/8/36",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/31/37/62",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/35/16/18",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/40/13/53",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/40/34/29",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/49/8/28",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/53/26/55",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/53/27/13",
+      "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/0/53/9/45"
+    ],
+    "old_tiles": [
+      {
+        "box": [
+          [
+            6745,
+            3452,
+            1677
+          ],
+          [
+            6918,
+            3626,
+            1773
+          ]
+        ],
+        "sid": "20250926114310",
+        "yx": [
+          6784,
+          10368
+        ]
+      },
+      {
+        "box": [
+          [
+            4400,
+            2048,
+            2311
+          ],
+          [
+            4594,
+            2217,
+            2447
+          ]
+        ],
+        "sid": "20250926145427",
+        "yx": [
+          7296,
+          9728
+        ]
+      },
+      {
+        "box": [
+          [
+            3932,
+            4700,
+            7932
+          ],
+          [
+            4080,
+            4873,
+            8061
+          ]
+        ],
+        "sid": "20250926153406",
+        "yx": [
+          11392,
+          512
+        ]
+      },
+      {
+        "box": [
+          [
+            3557,
+            1010,
+            4606
+          ],
+          [
+            3711,
+            1163,
+            4815
+          ]
+        ],
+        "sid": "20251106170358",
+        "yx": [
+          10752,
+          6016
+        ]
+      },
+      {
+        "box": [
+          [
+            1982,
+            2561,
+            2821
+          ],
+          [
+            2161,
+            2739,
+            2928
+          ]
+        ],
+        "sid": "20251107110950",
+        "yx": [
+          12160,
+          13312
+        ]
+      },
+      {
+        "box": [
+          [
+            6273,
+            1081,
+            3516
+          ],
+          [
+            6460,
+            1158,
+            3701
+          ]
+        ],
+        "sid": "20251111010954",
+        "yx": [
+          7680,
+          11520
+        ]
+      },
+      {
+        "box": [
+          [
+            1908,
+            5507,
+            4847
+          ],
+          [
+            2070,
+            5668,
+            5037
+          ]
+        ],
+        "sid": "20251113021010",
+        "yx": [
+          12416,
+          2944
+        ]
+      },
+      {
+        "box": [
+          [
+            5066,
+            1595,
+            6736
+          ],
+          [
+            5218,
+            1772,
+            6937
+          ]
+        ],
+        "sid": "20251204101314",
+        "yx": [
+          8960,
+          3968
+        ]
+      },
+      {
+        "box": [
+          [
+            6737,
+            1188,
+            5780
+          ],
+          [
+            6916,
+            1303,
+            5943
+          ]
+        ],
+        "sid": "20251206184729",
+        "yx": [
+          6784,
+          4352
+        ]
+      },
+      {
+        "box": [
+          [
+            2941,
+            2630,
+            6882
+          ],
+          [
+            3128,
+            2809,
+            7031
+          ]
+        ],
+        "sid": "20251207123912",
+        "yx": [
+          9856,
+          6528
+        ]
+      },
+      {
+        "box": [
+          [
+            6784,
+            3337,
+            7076
+          ],
+          [
+            6956,
+            3505,
+            7146
+          ]
+        ],
+        "sid": "20251211095724",
+        "yx": [
+          5760,
+          5760
+        ]
+      },
+      {
+        "box": [
+          [
+            5119,
+            4366,
+            3725
+          ],
+          [
+            5314,
+            4474,
+            3900
+          ]
+        ],
+        "sid": "20251212105627",
+        "yx": [
+          7296,
+          1280
+        ]
+      }
+    ],
+    "safe_z0": 13872,
+    "segs": {
+      "20250926114310": {
+        "bounds_xyz": [
+          [
+            1365.6119384765625,
+            779.1884765625,
+            2285.0283203125
+          ],
+          [
+            7946.26416015625,
+            5053.36376953125,
+            12953.1328125
+          ]
+        ],
+        "geom": "PHerc0172/segments/20250926114310-w080_20250926114310705_flatboi/mesh/20250926114310-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20250926114310-w080_20250926114310705_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/53/81"
+        ],
+        "render": [
+          33,
+          12480,
+          11420
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20250926114310-w080_20250926114310705_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20250926145427": {
+        "bounds_xyz": [
+          [
+            1205.9190673828125,
+            663.029296875,
+            2622.42333984375
+          ],
+          [
+            7693.9267578125,
+            5928.517578125,
+            11415.255859375
+          ]
+        ],
+        "geom": "PHerc0172/segments/20250926145427-w084_20250926145427439_flatboi/mesh/20250926145427-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20250926145427-w084_20250926145427439_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/57/76"
+        ],
+        "render": [
+          33,
+          9660,
+          12020
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20250926145427-w084_20250926145427439_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20250926153406": {
+        "bounds_xyz": [
+          [
+            1290.628173828125,
+            555.4039306640625,
+            1382.8642578125
+          ],
+          [
+            8094.73388671875,
+            5193.20361328125,
+            13487.5732421875
+          ]
+        ],
+        "geom": "PHerc0172/segments/20250926153406-w088_20250926153406704_flatboi/mesh/20250926153406-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20250926153406-w088_20250926153406704_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/89/4"
+        ],
+        "render": [
+          33,
+          14560,
+          12500
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20250926153406-w088_20250926153406704_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251106170358": {
+        "bounds_xyz": [
+          [
+            1232.4459228515625,
+            835.6542358398438,
+            1510.92919921875
+          ],
+          [
+            7707.845703125,
+            5346.83837890625,
+            13726.193359375
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251106170358-w076_20251106170358232_flatboi/mesh/20251106170358-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251106170358-w076_20251106170358232_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/84/47"
+        ],
+        "render": [
+          33,
+          13460,
+          12160
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251106170358-w076_20251106170358232_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251107110950": {
+        "bounds_xyz": [
+          [
+            1632.104736328125,
+            1059.6630859375,
+            1293.267822265625
+          ],
+          [
+            7476.296875,
+            5990.701171875,
+            13667.55078125
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251107110950-w064_20251107110950052_flatboi/mesh/20251107110950-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251107110950-w064_20251107110950052_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/95/104"
+        ],
+        "render": [
+          33,
+          13420,
+          14940
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251107110950-w064_20251107110950052_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251111010954": {
+        "bounds_xyz": [
+          [
+            1648.992919921875,
+            1004.4915161132812,
+            1513.48876953125
+          ],
+          [
+            7536.25146484375,
+            6037.49365234375,
+            13552.931640625
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251111010954-w068_20251111010954408_flatboi/mesh/20251111010954-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251111010954-w068_20251111010954408_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/60/90"
+        ],
+        "render": [
+          33,
+          13080,
+          14920
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251111010954-w068_20251111010954408_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251113021010": {
+        "bounds_xyz": [
+          [
+            1614.513671875,
+            934.0689697265625,
+            1655.00439453125
+          ],
+          [
+            7613.7177734375,
+            6074.05322265625,
+            13431.01171875
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251113021010-w072_20251113021010674_flatboi/mesh/20251113021010-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251113021010-w072_20251113021010674_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/97/23"
+        ],
+        "render": [
+          33,
+          12760,
+          15080
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251113021010-w072_20251113021010674_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251204101314": {
+        "bounds_xyz": [
+          [
+            1283.7174072265625,
+            445.9017639160156,
+            1473.7855224609375
+          ],
+          [
+            8100.72802734375,
+            5145.42333984375,
+            13459.287109375
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251204101314-w092_20251204101314959_flatboi/mesh/20251204101314-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251204101314-w092_20251204101314959_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/70/31"
+        ],
+        "render": [
+          33,
+          13540,
+          12560
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251204101314-w092_20251204101314959_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251206184729": {
+        "bounds_xyz": [
+          [
+            1331.374755859375,
+            395.0486755371094,
+            2067.9013671875
+          ],
+          [
+            8008.7939453125,
+            3906.89404296875,
+            13266.3251953125
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251206184729-w095_20251206184729906_flatboi/mesh/20251206184729-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251206184729-w095_20251206184729906_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/53/34"
+        ],
+        "render": [
+          33,
+          14480,
+          11420
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251206184729-w095_20251206184729906_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251207123912": {
+        "bounds_xyz": [
+          [
+            2299.53369140625,
+            1172.2281494140625,
+            2147.456298828125
+          ],
+          [
+            7368.9404296875,
+            5721.7412109375,
+            11999.025390625
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251207123912-w060_20251207123912611_flatboi/mesh/20251207123912-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251207123912-w060_20251207123912611_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/77/51"
+        ],
+        "render": [
+          33,
+          11000,
+          11560
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251207123912-w060_20251207123912611_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251211095724": {
+        "bounds_xyz": [
+          [
+            1940.00439453125,
+            1256.16650390625,
+            2355.70751953125
+          ],
+          [
+            7261.919921875,
+            5687.25537109375,
+            12057.193359375
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251211095724-w056_20251211095724922_flatboi/mesh/20251211095724-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251211095724-w056_20251211095724922_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/45/45"
+        ],
+        "render": [
+          33,
+          10660,
+          12900
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251211095724-w056_20251211095724922_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      },
+      "20251212105627": {
+        "bounds_xyz": [
+          [
+            2005.0970458984375,
+            1337.888916015625,
+            2515.3212890625
+          ],
+          [
+            7158.1435546875,
+            5608.83251953125,
+            12075.998046875
+          ]
+        ],
+        "geom": "PHerc0172/segments/20251212105627-w052_20251212105627148_flatboi/mesh/20251212105627-on-20241024131838-7.91um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0172/segments/20251212105627-w052_20251212105627148_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/0/0/57/10"
+        ],
+        "render": [
+          33,
+          10580,
+          12200
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0172/segments/20251212105627-w052_20251212105627148_flatboi/surface-volumes/7.91um-53keV-volume-20241024131838.zarr/"
+      }
+    },
+    "shape_0": [
+      21000,
+      6700,
+      9100
+    ],
+    "spacing_um": 7.91,
+    "vid": "20241024131838",
+    "volume": "PHerc0172/volumes/20241024131838-7.910um-53keV-masked.zarr/"
+  },
+  "PHerc0211": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [
+      {
+        "origin": [
+          8960,
+          3328,
+          2944
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1552,
+          128
+        ]
+      },
+      {
+        "origin": [
+          7936,
+          4096,
+          3968
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          320,
+          2096
+        ]
+      },
+      {
+        "origin": [
+          7680,
+          3968,
+          2560
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          128,
+          3520
+        ]
+      },
+      {
+        "origin": [
+          9088,
+          4096,
+          4096
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1456,
+          1856
+        ]
+      },
+      {
+        "origin": [
+          7936,
+          3328,
+          3200
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          512,
+          320
+        ]
+      },
+      {
+        "origin": [
+          8576,
+          3456,
+          3840
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1088,
+          1072
+        ]
+      },
+      {
+        "origin": [
+          8448,
+          3968,
+          3072
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          896,
+          2992
+        ]
+      },
+      {
+        "origin": [
+          8576,
+          4096,
+          3840
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          960,
+          2192
+        ]
+      },
+      {
+        "origin": [
+          8448,
+          3712,
+          2560
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          960,
+          3744
+        ]
+      },
+      {
+        "origin": [
+          7808,
+          3584,
+          3840
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          304,
+          1056
+        ]
+      },
+      {
+        "origin": [
+          8960,
+          3200,
+          3456
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1536,
+          656
+        ]
+      },
+      {
+        "origin": [
+          9088,
+          3584,
+          3840
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1568,
+          1280
+        ]
+      },
+      {
+        "origin": [
+          8960,
+          3840,
+          2816
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1424,
+          3216
+        ]
+      },
+      {
+        "origin": [
+          8064,
+          3712,
+          2816
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          560,
+          4000
+        ]
+      },
+      {
+        "origin": [
+          8448,
+          3456,
+          2944
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1024,
+          64
+        ]
+      },
+      {
+        "origin": [
+          8192,
+          3328,
+          3584
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          768,
+          4896
+        ]
+      },
+      {
+        "origin": [
+          8192,
+          3712,
+          3840
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          704,
+          5408
+        ]
+      },
+      {
+        "origin": [
+          8576,
+          3200,
+          3456
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1152,
+          640
+        ]
+      },
+      {
+        "origin": [
+          7680,
+          3712,
+          2816
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          176,
+          4032
+        ]
+      },
+      {
+        "origin": [
+          8320,
+          4096,
+          4096
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          704,
+          1712
+        ]
+      },
+      {
+        "origin": [
+          8704,
+          3584,
+          2688
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1216,
+          3904
+        ]
+      },
+      {
+        "origin": [
+          8192,
+          3968,
+          2688
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          640,
+          3392
+        ]
+      },
+      {
+        "origin": [
+          8448,
+          3840,
+          3968
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          896,
+          1440
+        ]
+      },
+      {
+        "origin": [
+          8832,
+          3968,
+          3072
+        ],
+        "sid": "20261028201525",
+        "study": "independent",
+        "yx": [
+          1280,
+          2960
+        ]
+      },
+      {
+        "origin": [
+          8576,
+          3840,
+          2816
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1048,
+          3264
+        ]
+      },
+      {
+        "origin": [
+          8192,
+          3968,
+          2944
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          640,
+          3136
+        ]
+      },
+      {
+        "origin": [
+          8960,
+          3968,
+          3456
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1408,
+          2584
+        ]
+      },
+      {
+        "origin": [
+          8832,
+          4096,
+          3968
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1208,
+          2056
+        ]
+      },
+      {
+        "origin": [
+          7808,
+          3584,
+          2944
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          320,
+          4224
+        ]
+      },
+      {
+        "origin": [
+          8064,
+          3456,
+          3712
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          576,
+          936
+        ]
+      },
+      {
+        "origin": [
+          8320,
+          4096,
+          3840
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          704,
+          2208
+        ]
+      },
+      {
+        "origin": [
+          7808,
+          3328,
+          3456
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          384,
+          4800
+        ]
+      },
+      {
+        "origin": [
+          7808,
+          3840,
+          3968
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          320,
+          5512
+        ]
+      },
+      {
+        "origin": [
+          8832,
+          3712,
+          2560
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1328,
+          3512
+        ]
+      },
+      {
+        "origin": [
+          8960,
+          3840,
+          3968
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1408,
+          1536
+        ]
+      },
+      {
+        "origin": [
+          8448,
+          3328,
+          3584
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1024,
+          4912
+        ]
+      },
+      {
+        "origin": [
+          8192,
+          3840,
+          2560
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          664,
+          3720
+        ]
+      },
+      {
+        "origin": [
+          7936,
+          3968,
+          2944
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          384,
+          3136
+        ]
+      },
+      {
+        "origin": [
+          7936,
+          3840,
+          2560
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          408,
+          3736
+        ]
+      },
+      {
+        "origin": [
+          8832,
+          3328,
+          3712
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1408,
+          5024
+        ]
+      },
+      {
+        "origin": [
+          8320,
+          3328,
+          3200
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          896,
+          320
+        ]
+      },
+      {
+        "origin": [
+          7680,
+          3968,
+          2816
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          128,
+          3264
+        ]
+      },
+      {
+        "origin": [
+          8192,
+          3584,
+          2944
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          704,
+          4160
+        ]
+      },
+      {
+        "origin": [
+          8832,
+          3200,
+          3328
+        ],
+        "sid": "20261028201525",
+        "study": "conferma",
+        "yx": [
+          1408,
+          520
+        ]
+      }
+    ],
+    "old_ct_objects": [
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/60/29/22",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/60/31/20",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/60/31/22",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/61/26/27",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/61/28/23",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/61/28/30",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/61/30/31",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/62/26/25",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/62/30/20",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/62/31/23",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/62/32/31",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/63/27/29",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/63/29/22",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/64/26/28",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/64/28/23",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/64/29/30",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/64/30/20",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/64/31/21",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/64/31/23",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/65/26/25",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/65/32/30",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/65/32/32",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/66/26/28",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/66/27/23",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/66/29/20",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/66/30/31",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/66/31/24",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/67/25/27",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/67/27/30",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/67/30/22",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/67/32/30",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/68/28/21",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/69/25/26",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/69/26/29",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/69/29/20",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/69/31/24",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/69/32/31",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/70/25/27",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/70/26/23",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/70/30/22",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/70/30/31",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/70/31/27",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/71/28/30",
+      "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/71/32/32"
+    ],
+    "old_tiles": [
+      {
+        "box": [
+          [
+            7702,
+            4005,
+            2825
+          ],
+          [
+            7877,
+            4053,
+            3000
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          128,
+          3200
+        ]
+      },
+      {
+        "box": [
+          [
+            7694,
+            4014,
+            2561
+          ],
+          [
+            7870,
+            4066,
+            2759
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          128,
+          3456
+        ]
+      },
+      {
+        "box": [
+          [
+            7644,
+            3738,
+            2770
+          ],
+          [
+            7829,
+            3878,
+            2914
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          128,
+          3968
+        ]
+      },
+      {
+        "box": [
+          [
+            8855,
+            3933,
+            3040
+          ],
+          [
+            9033,
+            4043,
+            3205
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1280,
+          2944
+        ]
+      },
+      {
+        "box": [
+          [
+            8796,
+            3702,
+            2571
+          ],
+          [
+            8983,
+            3853,
+            2745
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1280,
+          3456
+        ]
+      },
+      {
+        "box": [
+          [
+            8974,
+            3836,
+            3948
+          ],
+          [
+            9169,
+            4023,
+            4077
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1408,
+          1536
+        ]
+      },
+      {
+        "box": [
+          [
+            9022,
+            4039,
+            4078
+          ],
+          [
+            9212,
+            4222,
+            4196
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1408,
+          1792
+        ]
+      },
+      {
+        "box": [
+          [
+            8997,
+            3965,
+            3409
+          ],
+          [
+            9153,
+            4072,
+            3583
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1408,
+          2560
+        ]
+      },
+      {
+        "box": [
+          [
+            8946,
+            3799,
+            2795
+          ],
+          [
+            9126,
+            3919,
+            2961
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1408,
+          3200
+        ]
+      },
+      {
+        "box": [
+          [
+            8854,
+            3298,
+            3684
+          ],
+          [
+            9032,
+            3444,
+            3817
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1408,
+          4992
+        ]
+      },
+      {
+        "box": [
+          [
+            8842,
+            3256,
+            3321
+          ],
+          [
+            9017,
+            3310,
+            3500
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1408,
+          512
+        ]
+      },
+      {
+        "box": [
+          [
+            8942,
+            3329,
+            2953
+          ],
+          [
+            9133,
+            3442,
+            3125
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1536,
+          128
+        ]
+      },
+      {
+        "box": [
+          [
+            9051,
+            3593,
+            3863
+          ],
+          [
+            9259,
+            3782,
+            3944
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1536,
+          1280
+        ]
+      },
+      {
+        "box": [
+          [
+            8966,
+            3199,
+            3449
+          ],
+          [
+            9158,
+            3290,
+            3631
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1536,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            7878,
+            4138,
+            3968
+          ],
+          [
+            8074,
+            4208,
+            4145
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          256,
+          2048
+        ]
+      },
+      {
+        "box": [
+          [
+            7735,
+            3544,
+            2970
+          ],
+          [
+            7937,
+            3695,
+            3119
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          256,
+          4224
+        ]
+      },
+      {
+        "box": [
+          [
+            7742,
+            3841,
+            3980
+          ],
+          [
+            7945,
+            4010,
+            4083
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          256,
+          5504
+        ]
+      },
+      {
+        "box": [
+          [
+            7750,
+            3566,
+            3837
+          ],
+          [
+            7963,
+            3740,
+            3956
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          256,
+          1024
+        ]
+      },
+      {
+        "box": [
+          [
+            7965,
+            4008,
+            2959
+          ],
+          [
+            8140,
+            4055,
+            3134
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          384,
+          3072
+        ]
+      },
+      {
+        "box": [
+          [
+            7930,
+            3859,
+            2560
+          ],
+          [
+            8109,
+            3984,
+            2720
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          384,
+          3712
+        ]
+      },
+      {
+        "box": [
+          [
+            7838,
+            3384,
+            3404
+          ],
+          [
+            8012,
+            3447,
+            3600
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          384,
+          4736
+        ]
+      },
+      {
+        "box": [
+          [
+            7956,
+            3386,
+            3133
+          ],
+          [
+            8130,
+            3507,
+            3307
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          512,
+          256
+        ]
+      },
+      {
+        "box": [
+          [
+            8017,
+            3703,
+            2782
+          ],
+          [
+            8202,
+            3828,
+            2942
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          512,
+          3968
+        ]
+      },
+      {
+        "box": [
+          [
+            7983,
+            3432,
+            3724
+          ],
+          [
+            8177,
+            3599,
+            3871
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          512,
+          896
+        ]
+      },
+      {
+        "box": [
+          [
+            8252,
+            4060,
+            4105
+          ],
+          [
+            8445,
+            4210,
+            4243
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          640,
+          1664
+        ]
+      },
+      {
+        "box": [
+          [
+            8267,
+            4085,
+            3816
+          ],
+          [
+            8446,
+            4180,
+            4005
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          640,
+          2176
+        ]
+      },
+      {
+        "box": [
+          [
+            8222,
+            3972,
+            2955
+          ],
+          [
+            8395,
+            4056,
+            3125
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          640,
+          3072
+        ]
+      },
+      {
+        "box": [
+          [
+            8215,
+            3951,
+            2696
+          ],
+          [
+            8379,
+            4033,
+            2870
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          640,
+          3328
+        ]
+      },
+      {
+        "box": [
+          [
+            8183,
+            3811,
+            2555
+          ],
+          [
+            8356,
+            3919,
+            2727
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          640,
+          3712
+        ]
+      },
+      {
+        "box": [
+          [
+            8140,
+            3598,
+            2895
+          ],
+          [
+            8326,
+            3747,
+            3054
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          640,
+          4096
+        ]
+      },
+      {
+        "box": [
+          [
+            8126,
+            3693,
+            3875
+          ],
+          [
+            8311,
+            3891,
+            3984
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          640,
+          5376
+        ]
+      },
+      {
+        "box": [
+          [
+            8213,
+            3340,
+            3557
+          ],
+          [
+            8386,
+            3440,
+            3719
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          768,
+          4864
+        ]
+      },
+      {
+        "box": [
+          [
+            8443,
+            3804,
+            3951
+          ],
+          [
+            8656,
+            3980,
+            4062
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          896,
+          1408
+        ]
+      },
+      {
+        "box": [
+          [
+            8507,
+            4089,
+            3801
+          ],
+          [
+            8706,
+            4182,
+            3995
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          896,
+          2176
+        ]
+      },
+      {
+        "box": [
+          [
+            8333,
+            3344,
+            3117
+          ],
+          [
+            8518,
+            3500,
+            3305
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          896,
+          256
+        ]
+      },
+      {
+        "box": [
+          [
+            8460,
+            3988,
+            3051
+          ],
+          [
+            8657,
+            4076,
+            3234
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          896,
+          2944
+        ]
+      },
+      {
+        "box": [
+          [
+            8409,
+            3721,
+            2536
+          ],
+          [
+            8585,
+            3869,
+            2719
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          896,
+          3712
+        ]
+      },
+      {
+        "box": [
+          [
+            8466,
+            3457,
+            2915
+          ],
+          [
+            8643,
+            3612,
+            3065
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1024,
+          0
+        ]
+      },
+      {
+        "box": [
+          [
+            8575,
+            3875,
+            2814
+          ],
+          [
+            8755,
+            3998,
+            2973
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1024,
+          3200
+        ]
+      },
+      {
+        "box": [
+          [
+            8472,
+            3311,
+            3564
+          ],
+          [
+            8644,
+            3415,
+            3732
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1024,
+          4864
+        ]
+      },
+      {
+        "box": [
+          [
+            8513,
+            3431,
+            3816
+          ],
+          [
+            8707,
+            3610,
+            3915
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "box": [
+          [
+            8773,
+            4139,
+            3922
+          ],
+          [
+            8955,
+            4205,
+            4101
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1152,
+          2048
+        ]
+      },
+      {
+        "box": [
+          [
+            8647,
+            3609,
+            2642
+          ],
+          [
+            8815,
+            3732,
+            2815
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1152,
+          3840
+        ]
+      },
+      {
+        "box": [
+          [
+            8594,
+            3273,
+            3479
+          ],
+          [
+            8772,
+            3331,
+            3657
+          ]
+        ],
+        "sid": "20261028201525",
+        "yx": [
+          1152,
+          640
+        ]
+      }
+    ],
+    "safe_z0": 12816,
+    "segs": {
+      "20261028201525": {
+        "bounds_xyz": [
+          [
+            2480.487060546875,
+            3214.283935546875,
+            7537.84423828125
+          ],
+          [
+            4300.33203125,
+            4288.51025390625,
+            9310.8359375
+          ]
+        ],
+        "geom": "PHerc0211/segments/20261028201525-crop1711-lines123-v9/mesh/20261028201525-on-20250821151803-9.362um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/1/25",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/1/27",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/1/31",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/10/23",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/10/27",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/11/12",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/11/14",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/11/20",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/11/25",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/11/39",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/11/4",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/12/1",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/12/10",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/12/5",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/2/16",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/2/33",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/2/43",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/2/8",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/3/24",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/3/29",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/3/37",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/4/2",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/4/31",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/4/7",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/5/13",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/5/17",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/5/24",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/5/26",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/5/29",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/5/32",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/5/42",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/6/38",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/7/11",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/7/17",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/7/2",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/7/23",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/7/29",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/8/0",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/8/25",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/8/38",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/8/8",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/9/16",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/9/30",
+          "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/0/0/9/5"
+        ],
+        "render": [
+          28,
+          1720,
+          6000
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0211/segments/20261028201525-crop1711-lines123-v9/surface-volumes/9.362um-1.2m-113keV-volume-20250821151803.zarr/"
+      }
+    },
+    "shape_0": [
+      19416,
+      7948,
+      7948
+    ],
+    "spacing_um": 9.362,
+    "vid": "20250821151803",
+    "volume": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/"
+  },
+  "PHerc0306B": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [
+      {
+        "origin": [
+          8192,
+          4096,
+          5888
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          679,
+          6912
+        ]
+      },
+      {
+        "origin": [
+          10240,
+          4096,
+          3328
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2861,
+          2333
+        ]
+      },
+      {
+        "origin": [
+          7808,
+          3456,
+          4352
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          309,
+          5377
+        ]
+      },
+      {
+        "origin": [
+          9088,
+          4480,
+          3072
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          1579,
+          2238
+        ]
+      },
+      {
+        "origin": [
+          8320,
+          4224,
+          2944
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          832,
+          2589
+        ]
+      },
+      {
+        "origin": [
+          9728,
+          2944,
+          3584
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2442,
+          3847
+        ]
+      },
+      {
+        "origin": [
+          8448,
+          4864,
+          3968
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          935,
+          1158
+        ]
+      },
+      {
+        "origin": [
+          9472,
+          4608,
+          4096
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2055,
+          1168
+        ]
+      },
+      {
+        "origin": [
+          8832,
+          5504,
+          4736
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          1152,
+          60
+        ]
+      },
+      {
+        "origin": [
+          7808,
+          4736,
+          3072
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          297,
+          2061
+        ]
+      },
+      {
+        "origin": [
+          8576,
+          3072,
+          3712
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          1190,
+          4255
+        ]
+      },
+      {
+        "origin": [
+          10240,
+          4736,
+          3840
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2871,
+          1451
+        ]
+      },
+      {
+        "origin": [
+          9472,
+          5248,
+          4864
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2222,
+          142
+        ]
+      },
+      {
+        "origin": [
+          9984,
+          2944,
+          5504
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2715,
+          6020
+        ]
+      },
+      {
+        "origin": [
+          9344,
+          2816,
+          4608
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2111,
+          5056
+        ]
+      },
+      {
+        "origin": [
+          7296,
+          3712,
+          5376
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          20,
+          6684
+        ]
+      },
+      {
+        "origin": [
+          8960,
+          3840,
+          6016
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          1469,
+          6800
+        ]
+      },
+      {
+        "origin": [
+          8704,
+          3456,
+          5120
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          1297,
+          5776
+        ]
+      },
+      {
+        "origin": [
+          9856,
+          3968,
+          6016
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2320,
+          7095
+        ]
+      },
+      {
+        "origin": [
+          8960,
+          3584,
+          3072
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          1585,
+          3136
+        ]
+      },
+      {
+        "origin": [
+          10240,
+          2432,
+          4608
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          3090,
+          5021
+        ]
+      },
+      {
+        "origin": [
+          10112,
+          4992,
+          4736
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2688,
+          545
+        ]
+      },
+      {
+        "origin": [
+          9728,
+          3584,
+          3200
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          2351,
+          3078
+        ]
+      },
+      {
+        "origin": [
+          7680,
+          3712,
+          3200
+        ],
+        "sid": "20261028110559",
+        "study": "esterni",
+        "yx": [
+          256,
+          3354
+        ]
+      }
+    ],
+    "old_ct_objects": [
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/57/29/42",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/60/29/25",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/61/27/34",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/61/37/24",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/64/32/46",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/65/33/23",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/66/38/31",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/67/24/29",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/68/27/40",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/69/43/37",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/70/28/24",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/70/30/47",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/71/35/24",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/73/22/36",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/74/36/32",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/74/41/38",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/76/23/28",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/76/28/25",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/77/31/47",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/78/23/43",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/79/39/37",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/80/19/36",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/80/32/26",
+      "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/0/80/37/30"
+    ],
+    "old_tiles": [
+      {
+        "box": [
+          [
+            7287,
+            3748,
+            5348
+          ],
+          [
+            7466,
+            3901,
+            5503
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          0,
+          6656
+        ]
+      },
+      {
+        "box": [
+          [
+            8708,
+            3462,
+            5101
+          ],
+          [
+            8881,
+            3581,
+            5315
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          1280,
+          5760
+        ]
+      },
+      {
+        "box": [
+          [
+            8908,
+            3850,
+            5979
+          ],
+          [
+            9098,
+            4003,
+            6169
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          1408,
+          6784
+        ]
+      },
+      {
+        "box": [
+          [
+            9032,
+            4477,
+            3076
+          ],
+          [
+            9238,
+            4643,
+            3187
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          1536,
+          2176
+        ]
+      },
+      {
+        "box": [
+          [
+            8923,
+            3611,
+            3090
+          ],
+          [
+            9132,
+            3798,
+            3184
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          1536,
+          3072
+        ]
+      },
+      {
+        "box": [
+          [
+            9325,
+            2792,
+            4519
+          ],
+          [
+            9451,
+            2963,
+            4712
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2048,
+          4992
+        ]
+      },
+      {
+        "box": [
+          [
+            9487,
+            4607,
+            4057
+          ],
+          [
+            9660,
+            4758,
+            4228
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2048,
+          1152
+        ]
+      },
+      {
+        "box": [
+          [
+            9429,
+            5255,
+            4797
+          ],
+          [
+            9681,
+            5398,
+            4996
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2176,
+          128
+        ]
+      },
+      {
+        "box": [
+          [
+            9687,
+            3538,
+            3198
+          ],
+          [
+            9872,
+            3713,
+            3301
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2304,
+          3072
+        ]
+      },
+      {
+        "box": [
+          [
+            9831,
+            3913,
+            6008
+          ],
+          [
+            10036,
+            4113,
+            6070
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2304,
+          7040
+        ]
+      },
+      {
+        "box": [
+          [
+            9711,
+            2917,
+            3580
+          ],
+          [
+            9903,
+            3036,
+            3764
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2432,
+          3840
+        ]
+      },
+      {
+        "box": [
+          [
+            7778,
+            4752,
+            3035
+          ],
+          [
+            7973,
+            4877,
+            3198
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          256,
+          2048
+        ]
+      },
+      {
+        "box": [
+          [
+            7700,
+            3661,
+            3212
+          ],
+          [
+            7889,
+            3842,
+            3310
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          256,
+          3328
+        ]
+      },
+      {
+        "box": [
+          [
+            7751,
+            3456,
+            4312
+          ],
+          [
+            7938,
+            3573,
+            4567
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          256,
+          5376
+        ]
+      },
+      {
+        "box": [
+          [
+            10085,
+            4968,
+            4708
+          ],
+          [
+            10340,
+            5163,
+            4866
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2688,
+          512
+        ]
+      },
+      {
+        "box": [
+          [
+            9960,
+            2956,
+            5497
+          ],
+          [
+            10160,
+            3137,
+            5633
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2688,
+          6016
+        ]
+      },
+      {
+        "box": [
+          [
+            10187,
+            4706,
+            3820
+          ],
+          [
+            10363,
+            4856,
+            4021
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2816,
+          1408
+        ]
+      },
+      {
+        "box": [
+          [
+            10199,
+            4079,
+            3301
+          ],
+          [
+            10384,
+            4244,
+            3453
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          2816,
+          2304
+        ]
+      },
+      {
+        "box": [
+          [
+            10224,
+            2409,
+            4582
+          ],
+          [
+            10405,
+            2578,
+            4746
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          3072,
+          4992
+        ]
+      },
+      {
+        "box": [
+          [
+            8169,
+            4142,
+            5885
+          ],
+          [
+            8366,
+            4239,
+            6075
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          640,
+          6912
+        ]
+      },
+      {
+        "box": [
+          [
+            8250,
+            4195,
+            2925
+          ],
+          [
+            8429,
+            4385,
+            3020
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          768,
+          2560
+        ]
+      },
+      {
+        "box": [
+          [
+            8402,
+            4853,
+            3929
+          ],
+          [
+            8614,
+            5012,
+            4071
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          896,
+          1152
+        ]
+      },
+      {
+        "box": [
+          [
+            8843,
+            5493,
+            4742
+          ],
+          [
+            9044,
+            5591,
+            4875
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          1152,
+          0
+        ]
+      },
+      {
+        "box": [
+          [
+            8564,
+            3041,
+            3679
+          ],
+          [
+            8683,
+            3183,
+            3881
+          ]
+        ],
+        "sid": "20261028110559",
+        "yx": [
+          1152,
+          4224
+        ]
+      }
+    ],
+    "safe_z0": 10470,
+    "segs": {
+      "20261028110559": {
+        "bounds_xyz": [
+          [
+            2810.19580078125,
+            2074.922119140625,
+            7303.9296875
+          ],
+          [
+            6259.2001953125,
+            5816.68017578125,
+            11787.234375
+          ]
+        ],
+        "geom": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/mesh/20261028110559-on-20250521133212-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/0/52",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/10/45",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/11/53",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/12/17",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/12/24",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/16/39",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/16/9",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/17/1",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/18/24",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/18/55",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/19/30",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/2/16",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/2/26",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/2/42",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/21/4",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/21/47",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/22/11",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/22/18",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/24/39",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/5/54",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/6/20",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/7/9",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/9/0",
+          "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/0/0/9/33"
+        ],
+        "render": [
+          31,
+          4540,
+          7360
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0306B/segments/20261028110559-w074own_touchup_V5Rc/surface-volumes/8.64um-1.2m-116keV-volume-20250521133212.zarr/"
+      }
+    },
+    "shape_0": [
+      15898,
+      8849,
+      8849
+    ],
+    "spacing_um": 8.64,
+    "vid": "20250521133212",
+    "volume": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr/"
+  },
+  "PHerc0343": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [
+      {
+        "origin": [
+          10496,
+          3456,
+          4608
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          640,
+          4928
+        ]
+      },
+      {
+        "origin": [
+          9984,
+          4992,
+          4736
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1798,
+          1728
+        ]
+      },
+      {
+        "origin": [
+          10112,
+          3840,
+          4480
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1190,
+          5120
+        ]
+      },
+      {
+        "origin": [
+          9472,
+          3968,
+          5504
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1836,
+          4032
+        ]
+      },
+      {
+        "origin": [
+          10240,
+          3584,
+          5376
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          951,
+          4143
+        ]
+      },
+      {
+        "origin": [
+          10368,
+          3840,
+          5760
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          924,
+          3644
+        ]
+      },
+      {
+        "origin": [
+          10496,
+          4224,
+          5888
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          910,
+          3203
+        ]
+      },
+      {
+        "origin": [
+          10112,
+          4352,
+          3968
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1334,
+          694
+        ]
+      },
+      {
+        "origin": [
+          9600,
+          4224,
+          5888
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1856,
+          3520
+        ]
+      },
+      {
+        "origin": [
+          10112,
+          4352,
+          5888
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1334,
+          3200
+        ]
+      },
+      {
+        "origin": [
+          10880,
+          4608,
+          5248
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          647,
+          2304
+        ]
+      },
+      {
+        "origin": [
+          9856,
+          3712,
+          5120
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1344,
+          4411
+        ]
+      },
+      {
+        "origin": [
+          10752,
+          3328,
+          5120
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          320,
+          4408
+        ]
+      },
+      {
+        "origin": [
+          9728,
+          4864,
+          4224
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          2206,
+          6208
+        ]
+      },
+      {
+        "origin": [
+          10496,
+          4736,
+          4480
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1338,
+          6549
+        ]
+      },
+      {
+        "origin": [
+          10496,
+          4608,
+          5632
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1045,
+          2734
+        ]
+      },
+      {
+        "origin": [
+          10624,
+          3712,
+          4096
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          385,
+          443
+        ]
+      },
+      {
+        "origin": [
+          9984,
+          4992,
+          5376
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1728,
+          2432
+        ]
+      },
+      {
+        "origin": [
+          10368,
+          4864,
+          5120
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1290,
+          2176
+        ]
+      },
+      {
+        "origin": [
+          9856,
+          3840,
+          5632
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          1408,
+          3883
+        ]
+      },
+      {
+        "origin": [
+          10880,
+          4352,
+          5888
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          560,
+          2972
+        ]
+      },
+      {
+        "origin": [
+          10880,
+          3840,
+          5760
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          398,
+          3491
+        ]
+      },
+      {
+        "origin": [
+          9472,
+          4224,
+          4352
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          2076,
+          5180
+        ]
+      },
+      {
+        "origin": [
+          10880,
+          4224,
+          4224
+        ],
+        "sid": "20261007213123",
+        "study": "esterni",
+        "yx": [
+          660,
+          6176
+        ]
+      }
+    ],
+    "old_ct_objects": [
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/74/31/43",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/74/33/34",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/75/33/46",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/76/38/33",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/77/29/40",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/77/30/44",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/78/39/37",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/78/39/42",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/79/30/35",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/79/34/31",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/79/34/46",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/80/28/42",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/81/30/45",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/81/38/40",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/27/36",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/33/46",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/36/44",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/82/37/35",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/83/29/32",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/84/26/40",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/30/45",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/33/33",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/34/46",
+      "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/0/85/36/41"
+    ],
+    "old_tiles": [
+      {
+        "box": [
+          [
+            10315,
+            4865,
+            5133
+          ],
+          [
+            10485,
+            4970,
+            5320
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1280,
+          2176
+        ]
+      },
+      {
+        "box": [
+          [
+            10074,
+            4275,
+            5938
+          ],
+          [
+            10282,
+            4478,
+            6000
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1280,
+          3200
+        ]
+      },
+      {
+        "box": [
+          [
+            9875,
+            3698,
+            5143
+          ],
+          [
+            10031,
+            3848,
+            5316
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1280,
+          4352
+        ]
+      },
+      {
+        "box": [
+          [
+            10078,
+            4343,
+            3968
+          ],
+          [
+            10267,
+            4494,
+            4151
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1280,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            10491,
+            4711,
+            4465
+          ],
+          [
+            10657,
+            4845,
+            4645
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1280,
+          6528
+        ]
+      },
+      {
+        "box": [
+          [
+            9791,
+            3847,
+            5617
+          ],
+          [
+            9988,
+            3996,
+            5772
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1408,
+          3840
+        ]
+      },
+      {
+        "box": [
+          [
+            10000,
+            4925,
+            5369
+          ],
+          [
+            10146,
+            5102,
+            5550
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1664,
+          2432
+        ]
+      },
+      {
+        "box": [
+          [
+            9931,
+            5048,
+            4670
+          ],
+          [
+            10099,
+            5135,
+            4843
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1792,
+          1664
+        ]
+      },
+      {
+        "box": [
+          [
+            9602,
+            4201,
+            5887
+          ],
+          [
+            9808,
+            4410,
+            5976
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1792,
+          3456
+        ]
+      },
+      {
+        "box": [
+          [
+            9502,
+            3976,
+            5509
+          ],
+          [
+            9643,
+            4096,
+            5694
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1792,
+          3968
+        ]
+      },
+      {
+        "box": [
+          [
+            9497,
+            4204,
+            4369
+          ],
+          [
+            9628,
+            4373,
+            4536
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          2048,
+          5120
+        ]
+      },
+      {
+        "box": [
+          [
+            9667,
+            4789,
+            4225
+          ],
+          [
+            9880,
+            5006,
+            4354
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          2176,
+          6144
+        ]
+      },
+      {
+        "box": [
+          [
+            10760,
+            3354,
+            5110
+          ],
+          [
+            10958,
+            3452,
+            5286
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          256,
+          4352
+        ]
+      },
+      {
+        "box": [
+          [
+            10809,
+            3797,
+            5806
+          ],
+          [
+            11002,
+            3999,
+            5904
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          384,
+          3456
+        ]
+      },
+      {
+        "box": [
+          [
+            10550,
+            3666,
+            4092
+          ],
+          [
+            10738,
+            3875,
+            4231
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          384,
+          384
+        ]
+      },
+      {
+        "box": [
+          [
+            10848,
+            4298,
+            5865
+          ],
+          [
+            10991,
+            4490,
+            5958
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          512,
+          2944
+        ]
+      },
+      {
+        "box": [
+          [
+            10847,
+            4611,
+            5275
+          ],
+          [
+            10989,
+            4733,
+            5457
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          640,
+          2304
+        ]
+      },
+      {
+        "box": [
+          [
+            10430,
+            3452,
+            4617
+          ],
+          [
+            10586,
+            3626,
+            4798
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          640,
+          4864
+        ]
+      },
+      {
+        "box": [
+          [
+            10811,
+            4186,
+            4215
+          ],
+          [
+            11000,
+            4373,
+            4357
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          640,
+          6144
+        ]
+      },
+      {
+        "box": [
+          [
+            10426,
+            4159,
+            5929
+          ],
+          [
+            10642,
+            4365,
+            5997
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          896,
+          3200
+        ]
+      },
+      {
+        "box": [
+          [
+            10314,
+            3826,
+            5795
+          ],
+          [
+            10533,
+            4018,
+            5924
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          896,
+          3584
+        ]
+      },
+      {
+        "box": [
+          [
+            10211,
+            3554,
+            5373
+          ],
+          [
+            10406,
+            3698,
+            5565
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          896,
+          4096
+        ]
+      },
+      {
+        "box": [
+          [
+            10451,
+            4603,
+            5616
+          ],
+          [
+            10650,
+            4758,
+            5766
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1024,
+          2688
+        ]
+      },
+      {
+        "box": [
+          [
+            10110,
+            3828,
+            4443
+          ],
+          [
+            10298,
+            4016,
+            4593
+          ]
+        ],
+        "sid": "20261007213123",
+        "yx": [
+          1152,
+          5120
+        ]
+      }
+    ],
+    "safe_z0": 11870,
+    "segs": {
+      "20261007213123": {
+        "bounds_xyz": [
+          [
+            3955.480712890625,
+            3335.112060546875,
+            9512.7744140625
+          ],
+          [
+            5982.86572265625,
+            5253.4501953125,
+            10999.1240234375
+          ]
+        ],
+        "geom": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/17",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/25",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/34",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/5",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/10/51",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/11/30",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/13/19",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/14/13",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/14/27",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/14/31",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/16/40",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/17/48",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/2/34",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/3/27",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/3/3",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/4/23",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/5/18",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/5/38",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/5/48",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/7/25",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/7/28",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/7/32",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/8/21",
+          "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/0/0/9/40"
+        ],
+        "render": [
+          31,
+          2660,
+          6780
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/surface-volumes/8.64um-1.2m-116keV-volume-20250521140437.zarr/"
+      }
+    },
+    "shape_0": [
+      17998,
+      8595,
+      8595
+    ],
+    "spacing_um": 8.64,
+    "vid": "20250521140437",
+    "volume": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr/"
+  },
+  "PHerc0800": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [
+      {
+        "origin": [
+          12416,
+          6400,
+          3200
+        ],
+        "sid": "20251028222030",
+        "study": "independent",
+        "yx": [
+          704,
+          1296
+        ]
+      },
+      {
+        "origin": [
+          11264,
+          6144,
+          3456
+        ],
+        "sid": "20251028225813",
+        "study": "independent",
+        "yx": [
+          1984,
+          1056
+        ]
+      },
+      {
+        "origin": [
+          12160,
+          5504,
+          2944
+        ],
+        "sid": "20251028213516",
+        "study": "independent",
+        "yx": [
+          912,
+          256
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          6656,
+          3968
+        ],
+        "sid": "20251028220042",
+        "study": "independent",
+        "yx": [
+          1184,
+          1680
+        ]
+      },
+      {
+        "origin": [
+          12160,
+          6016,
+          3200
+        ],
+        "sid": "20251028220955",
+        "study": "independent",
+        "yx": [
+          704,
+          672
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          6400,
+          3456
+        ],
+        "sid": "20251029010146",
+        "study": "independent",
+        "yx": [
+          576,
+          672
+        ]
+      },
+      {
+        "origin": [
+          11648,
+          5888,
+          3200
+        ],
+        "sid": "20251028222030",
+        "study": "independent",
+        "yx": [
+          1536,
+          896
+        ]
+      },
+      {
+        "origin": [
+          12672,
+          6016,
+          2944
+        ],
+        "sid": "20251028225813",
+        "study": "independent",
+        "yx": [
+          512,
+          672
+        ]
+      },
+      {
+        "origin": [
+          12288,
+          6656,
+          3712
+        ],
+        "sid": "20251028213516",
+        "study": "independent",
+        "yx": [
+          816,
+          1680
+        ]
+      },
+      {
+        "origin": [
+          11264,
+          6400,
+          3840
+        ],
+        "sid": "20251028222030",
+        "study": "independent",
+        "yx": [
+          1984,
+          1680
+        ]
+      },
+      {
+        "origin": [
+          12800,
+          6528,
+          3200
+        ],
+        "sid": "20251028225813",
+        "study": "independent",
+        "yx": [
+          384,
+          1280
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          5632,
+          3072
+        ],
+        "sid": "20251028222030",
+        "study": "independent",
+        "yx": [
+          1296,
+          576
+        ]
+      },
+      {
+        "origin": [
+          12416,
+          5760,
+          2944
+        ],
+        "sid": "20251028225813",
+        "study": "independent",
+        "yx": [
+          784,
+          448
+        ]
+      },
+      {
+        "origin": [
+          11776,
+          6528,
+          3712
+        ],
+        "sid": "20251028213516",
+        "study": "independent",
+        "yx": [
+          1312,
+          1536
+        ]
+      },
+      {
+        "origin": [
+          12544,
+          6656,
+          3456
+        ],
+        "sid": "20251028220042",
+        "study": "independent",
+        "yx": [
+          432,
+          1344
+        ]
+      },
+      {
+        "origin": [
+          12160,
+          6272,
+          3328
+        ],
+        "sid": "20251028220955",
+        "study": "independent",
+        "yx": [
+          704,
+          960
+        ]
+      },
+      {
+        "origin": [
+          11776,
+          6144,
+          3328
+        ],
+        "sid": "20251028222030",
+        "study": "independent",
+        "yx": [
+          1408,
+          1152
+        ]
+      },
+      {
+        "origin": [
+          12160,
+          6784,
+          3968
+        ],
+        "sid": "20251028225813",
+        "study": "independent",
+        "yx": [
+          1168,
+          1952
+        ]
+      },
+      {
+        "origin": [
+          11392,
+          5888,
+          3328
+        ],
+        "sid": "20251028213516",
+        "study": "independent",
+        "yx": [
+          1696,
+          784
+        ]
+      },
+      {
+        "origin": [
+          11520,
+          6272,
+          3584
+        ],
+        "sid": "20251028220042",
+        "study": "independent",
+        "yx": [
+          1536,
+          1088
+        ]
+      },
+      {
+        "origin": [
+          12032,
+          6528,
+          3712
+        ],
+        "sid": "20251028220955",
+        "study": "independent",
+        "yx": [
+          896,
+          1424
+        ]
+      },
+      {
+        "origin": [
+          11008,
+          6272,
+          3712
+        ],
+        "sid": "20251028222030",
+        "study": "independent",
+        "yx": [
+          2224,
+          1472
+        ]
+      },
+      {
+        "origin": [
+          12672,
+          6272,
+          3072
+        ],
+        "sid": "20251028225813",
+        "study": "independent",
+        "yx": [
+          512,
+          960
+        ]
+      },
+      {
+        "origin": [
+          12160,
+          5760,
+          3072
+        ],
+        "sid": "20251028213516",
+        "study": "independent",
+        "yx": [
+          912,
+          528
+        ]
+      },
+      {
+        "origin": [
+          11520,
+          6400,
+          3712
+        ],
+        "sid": "20251028222030",
+        "study": "conferma",
+        "yx": [
+          1708,
+          1600
+        ]
+      },
+      {
+        "origin": [
+          11648,
+          5760,
+          3200
+        ],
+        "sid": "20251028213516",
+        "study": "conferma",
+        "yx": [
+          1412,
+          576
+        ]
+      },
+      {
+        "origin": [
+          12928,
+          6400,
+          3072
+        ],
+        "sid": "20251028222030",
+        "study": "conferma",
+        "yx": [
+          172,
+          1216
+        ]
+      },
+      {
+        "origin": [
+          12032,
+          6144,
+          3200
+        ],
+        "sid": "20251029010146",
+        "study": "conferma",
+        "yx": [
+          412,
+          320
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          5376,
+          2944
+        ],
+        "sid": "20251028222030",
+        "study": "conferma",
+        "yx": [
+          1312,
+          296
+        ]
+      },
+      {
+        "origin": [
+          11136,
+          6016,
+          3456
+        ],
+        "sid": "20251028222030",
+        "study": "conferma",
+        "yx": [
+          2060,
+          1152
+        ]
+      },
+      {
+        "origin": [
+          12032,
+          6144,
+          3328
+        ],
+        "sid": "20251028220955",
+        "study": "conferma",
+        "yx": [
+          832,
+          832
+        ]
+      },
+      {
+        "origin": [
+          12800,
+          6400,
+          3072
+        ],
+        "sid": "20251028225813",
+        "study": "conferma",
+        "yx": [
+          384,
+          1076
+        ]
+      },
+      {
+        "origin": [
+          11776,
+          5760,
+          3200
+        ],
+        "sid": "20251028220955",
+        "study": "conferma",
+        "yx": [
+          1152,
+          444
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          6016,
+          3200
+        ],
+        "sid": "20251028225813",
+        "study": "conferma",
+        "yx": [
+          1324,
+          816
+        ]
+      },
+      {
+        "origin": [
+          11136,
+          6016,
+          3584
+        ],
+        "sid": "20251028220955",
+        "study": "conferma",
+        "yx": [
+          1816,
+          896
+        ]
+      },
+      {
+        "origin": [
+          11648,
+          6656,
+          3968
+        ],
+        "sid": "20251028222030",
+        "study": "conferma",
+        "yx": [
+          1600,
+          1964
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          5760,
+          3072
+        ],
+        "sid": "20251028225813",
+        "study": "conferma",
+        "yx": [
+          1328,
+          532
+        ]
+      },
+      {
+        "origin": [
+          12032,
+          6016,
+          3200
+        ],
+        "sid": "20251028213516",
+        "study": "conferma",
+        "yx": [
+          1024,
+          820
+        ]
+      },
+      {
+        "origin": [
+          12416,
+          6016,
+          2944
+        ],
+        "sid": "20251028225813",
+        "study": "conferma",
+        "yx": [
+          768,
+          692
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          5888,
+          3200
+        ],
+        "sid": "20251028213516",
+        "study": "conferma",
+        "yx": [
+          1156,
+          700
+        ]
+      },
+      {
+        "origin": [
+          11904,
+          6144,
+          3328
+        ],
+        "sid": "20251028220042",
+        "study": "conferma",
+        "yx": [
+          1088,
+          832
+        ]
+      },
+      {
+        "origin": [
+          12416,
+          6144,
+          3072
+        ],
+        "sid": "20251028220042",
+        "study": "conferma",
+        "yx": [
+          524,
+          704
+        ]
+      },
+      {
+        "origin": [
+          12288,
+          6528,
+          3456
+        ],
+        "sid": "20251028213516",
+        "study": "conferma",
+        "yx": [
+          768,
+          1408
+        ]
+      },
+      {
+        "origin": [
+          12800,
+          6144,
+          2944
+        ],
+        "sid": "20251028225813",
+        "study": "conferma",
+        "yx": [
+          384,
+          792
+        ]
+      }
+    ],
+    "old_ct_objects": [
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/100/48/23",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/100/50/24",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/100/51/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/101/50/24",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/86/49/29",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/87/47/27",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/87/47/28",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/88/48/27",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/88/50/30",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/89/46/26",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/90/49/28",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/90/50/29",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/91/45/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/91/46/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/91/52/31",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/92/45/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/92/48/26",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/92/51/29",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/42/23",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/44/24",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/45/24",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/46/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/47/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/48/26",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/50/27",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/93/52/31",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/94/47/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/94/48/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/94/48/26",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/94/51/29",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/95/43/23",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/95/45/24",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/95/47/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/95/49/26",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/95/53/31",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/96/51/27",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/96/52/29",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/97/45/23",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/97/47/23",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/97/48/24",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/97/50/25",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/98/52/27",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/99/47/23",
+      "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/99/49/24"
+    ],
+    "old_tiles": [
+      {
+        "box": [
+          [
+            11753,
+            6528,
+            3704
+          ],
+          [
+            11939,
+            6681,
+            3909
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          1280,
+          1536
+        ]
+      },
+      {
+        "box": [
+          [
+            11611,
+            5682,
+            3182
+          ],
+          [
+            11790,
+            5855,
+            3279
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          1408,
+          512
+        ]
+      },
+      {
+        "box": [
+          [
+            11361,
+            5879,
+            3314
+          ],
+          [
+            11523,
+            6065,
+            3468
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          1664,
+          768
+        ]
+      },
+      {
+        "box": [
+          [
+            12229,
+            6532,
+            3470
+          ],
+          [
+            12417,
+            6664,
+            3661
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          768,
+          1408
+        ]
+      },
+      {
+        "box": [
+          [
+            12272,
+            6666,
+            3687
+          ],
+          [
+            12458,
+            6802,
+            3879
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          768,
+          1664
+        ]
+      },
+      {
+        "box": [
+          [
+            12112,
+            5496,
+            2961
+          ],
+          [
+            12294,
+            5718,
+            3115
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          896,
+          256
+        ]
+      },
+      {
+        "box": [
+          [
+            12102,
+            5737,
+            3052
+          ],
+          [
+            12280,
+            5935,
+            3214
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          896,
+          512
+        ]
+      },
+      {
+        "box": [
+          [
+            11971,
+            5965,
+            3214
+          ],
+          [
+            12147,
+            6144,
+            3323
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          1024,
+          768
+        ]
+      },
+      {
+        "box": [
+          [
+            11861,
+            5837,
+            3187
+          ],
+          [
+            12038,
+            6018,
+            3303
+          ]
+        ],
+        "sid": "20251028213516",
+        "yx": [
+          1152,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            11433,
+            6226,
+            3536
+          ],
+          [
+            11626,
+            6385,
+            3732
+          ]
+        ],
+        "sid": "20251028220042",
+        "yx": [
+          1536,
+          1024
+        ]
+      },
+      {
+        "box": [
+          [
+            12534,
+            6613,
+            3407
+          ],
+          [
+            12708,
+            6773,
+            3599
+          ]
+        ],
+        "sid": "20251028220042",
+        "yx": [
+          384,
+          1280
+        ]
+      },
+      {
+        "box": [
+          [
+            12399,
+            6076,
+            3083
+          ],
+          [
+            12571,
+            6250,
+            3222
+          ]
+        ],
+        "sid": "20251028220042",
+        "yx": [
+          512,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            11923,
+            6082,
+            3301
+          ],
+          [
+            12095,
+            6257,
+            3429
+          ]
+        ],
+        "sid": "20251028220042",
+        "yx": [
+          1024,
+          768
+        ]
+      },
+      {
+        "box": [
+          [
+            11880,
+            6693,
+            3940
+          ],
+          [
+            12071,
+            6813,
+            4129
+          ]
+        ],
+        "sid": "20251028220042",
+        "yx": [
+          1152,
+          1664
+        ]
+      },
+      {
+        "box": [
+          [
+            11101,
+            6020,
+            3578
+          ],
+          [
+            11267,
+            6210,
+            3760
+          ]
+        ],
+        "sid": "20251028220955",
+        "yx": [
+          1792,
+          896
+        ]
+      },
+      {
+        "box": [
+          [
+            12177,
+            5997,
+            3186
+          ],
+          [
+            12345,
+            6186,
+            3328
+          ]
+        ],
+        "sid": "20251028220955",
+        "yx": [
+          640,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            12172,
+            6210,
+            3292
+          ],
+          [
+            12336,
+            6414,
+            3465
+          ]
+        ],
+        "sid": "20251028220955",
+        "yx": [
+          640,
+          896
+        ]
+      },
+      {
+        "box": [
+          [
+            12063,
+            6086,
+            3279
+          ],
+          [
+            12230,
+            6265,
+            3422
+          ]
+        ],
+        "sid": "20251028220955",
+        "yx": [
+          768,
+          768
+        ]
+      },
+      {
+        "box": [
+          [
+            11950,
+            6560,
+            3714
+          ],
+          [
+            12160,
+            6678,
+            3892
+          ]
+        ],
+        "sid": "20251028220955",
+        "yx": [
+          896,
+          1408
+        ]
+      },
+      {
+        "box": [
+          [
+            11707,
+            5692,
+            3206
+          ],
+          [
+            11887,
+            5867,
+            3317
+          ]
+        ],
+        "sid": "20251028220955",
+        "yx": [
+          1152,
+          384
+        ]
+      },
+      {
+        "box": [
+          [
+            12932,
+            6332,
+            3071
+          ],
+          [
+            13108,
+            6501,
+            3182
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          128,
+          1152
+        ]
+      },
+      {
+        "box": [
+          [
+            11873,
+            5334,
+            2960
+          ],
+          [
+            12051,
+            5532,
+            3080
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          1280,
+          256
+        ]
+      },
+      {
+        "box": [
+          [
+            11859,
+            5573,
+            3051
+          ],
+          [
+            12036,
+            5754,
+            3170
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          1280,
+          512
+        ]
+      },
+      {
+        "box": [
+          [
+            11719,
+            6138,
+            3347
+          ],
+          [
+            11891,
+            6306,
+            3482
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          1408,
+          1152
+        ]
+      },
+      {
+        "box": [
+          [
+            11644,
+            6638,
+            3923
+          ],
+          [
+            11843,
+            6787,
+            4113
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          1536,
+          1920
+        ]
+      },
+      {
+        "box": [
+          [
+            11583,
+            5897,
+            3252
+          ],
+          [
+            11784,
+            6086,
+            3359
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          1536,
+          896
+        ]
+      },
+      {
+        "box": [
+          [
+            11498,
+            6360,
+            3641
+          ],
+          [
+            11667,
+            6541,
+            3848
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          1664,
+          1536
+        ]
+      },
+      {
+        "box": [
+          [
+            11256,
+            6424,
+            3814
+          ],
+          [
+            11437,
+            6565,
+            4000
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          1920,
+          1664
+        ]
+      },
+      {
+        "box": [
+          [
+            11117,
+            6026,
+            3494
+          ],
+          [
+            11285,
+            6201,
+            3637
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          2048,
+          1152
+        ]
+      },
+      {
+        "box": [
+          [
+            10986,
+            6224,
+            3681
+          ],
+          [
+            11187,
+            6359,
+            3838
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          2176,
+          1408
+        ]
+      },
+      {
+        "box": [
+          [
+            12421,
+            6400,
+            3212
+          ],
+          [
+            12594,
+            6566,
+            3359
+          ]
+        ],
+        "sid": "20251028222030",
+        "yx": [
+          640,
+          1280
+        ]
+      },
+      {
+        "box": [
+          [
+            11900,
+            5735,
+            3104
+          ],
+          [
+            12071,
+            5913,
+            3225
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          1280,
+          512
+        ]
+      },
+      {
+        "box": [
+          [
+            11886,
+            5973,
+            3214
+          ],
+          [
+            12065,
+            6153,
+            3324
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          1280,
+          768
+        ]
+      },
+      {
+        "box": [
+          [
+            11280,
+            6109,
+            3454
+          ],
+          [
+            11451,
+            6275,
+            3616
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          1920,
+          1024
+        ]
+      },
+      {
+        "box": [
+          [
+            12732,
+            6566,
+            3235
+          ],
+          [
+            12911,
+            6717,
+            3369
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          384,
+          1280
+        ]
+      },
+      {
+        "box": [
+          [
+            12727,
+            6112,
+            2972
+          ],
+          [
+            12900,
+            6283,
+            3091
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          384,
+          768
+        ]
+      },
+      {
+        "box": [
+          [
+            12727,
+            6345,
+            3096
+          ],
+          [
+            12901,
+            6510,
+            3220
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          384,
+          1024
+        ]
+      },
+      {
+        "box": [
+          [
+            12609,
+            5987,
+            2953
+          ],
+          [
+            12788,
+            6166,
+            3054
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          512,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            12608,
+            6211,
+            3049
+          ],
+          [
+            12782,
+            6399,
+            3177
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          512,
+          896
+        ]
+      },
+      {
+        "box": [
+          [
+            12371,
+            5707,
+            2941
+          ],
+          [
+            12558,
+            5893,
+            3007
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          768,
+          384
+        ]
+      },
+      {
+        "box": [
+          [
+            12356,
+            5957,
+            2990
+          ],
+          [
+            12532,
+            6147,
+            3099
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          768,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            12113,
+            6795,
+            3942
+          ],
+          [
+            12301,
+            6931,
+            4129
+          ]
+        ],
+        "sid": "20251028225813",
+        "yx": [
+          1152,
+          1920
+        ]
+      },
+      {
+        "box": [
+          [
+            12013,
+            6066,
+            3196
+          ],
+          [
+            12186,
+            6261,
+            3327
+          ]
+        ],
+        "sid": "20251029010146",
+        "yx": [
+          384,
+          256
+        ]
+      },
+      {
+        "box": [
+          [
+            11911,
+            6394,
+            3419
+          ],
+          [
+            12088,
+            6558,
+            3589
+          ]
+        ],
+        "sid": "20251029010146",
+        "yx": [
+          512,
+          640
+        ]
+      }
+    ],
+    "safe_z0": 16070,
+    "segs": {
+      "20251028213516": {
+        "bounds_xyz": [
+          [
+            2963.6953125,
+            5306.8388671875,
+            11083.4970703125
+          ],
+          [
+            4250.04638671875,
+            6947.79052734375,
+            13077.0224609375
+          ]
+        ],
+        "geom": "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/mesh/20251028213516-on-20250521135224-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/10/12",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/11/4",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/13/6",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/6/11",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/6/13",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/7/2",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/7/4",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/8/6",
+          "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/9/5"
+        ],
+        "render": [
+          31,
+          2160,
+          2240
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/"
+      },
+      "20251028220042": {
+        "bounds_xyz": [
+          [
+            2956.458740234375,
+            5488.59423828125,
+            11151.9619140625
+          ],
+          [
+            4280.96826171875,
+            6844.96484375,
+            13034.0966796875
+          ]
+        ],
+        "geom": "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/mesh/20251028220042-on-20250521135224-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/12/8",
+          "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/3/10",
+          "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/4/5",
+          "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/8/6",
+          "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/9/13"
+        ],
+        "render": [
+          31,
+          2040,
+          2000
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/"
+      },
+      "20251028220955": {
+        "bounds_xyz": [
+          [
+            3083.927001953125,
+            5391.02587890625,
+            10986.3974609375
+          ],
+          [
+            4314.04833984375,
+            6913.109375,
+            12902.7060546875
+          ]
+        ],
+        "geom": "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/mesh/20251028220955-on-20250521135224-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/14/7",
+          "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/5/5",
+          "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/5/7",
+          "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/6/6",
+          "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/7/11",
+          "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/9/3"
+        ],
+        "render": [
+          31,
+          2100,
+          2100
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/"
+      },
+      "20251028222030": {
+        "bounds_xyz": [
+          [
+            2926.172607421875,
+            5152.0693359375,
+            10860.3330078125
+          ],
+          [
+            4423.8154296875,
+            7032.79833984375,
+            13188.8330078125
+          ]
+        ],
+        "geom": "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/mesh/20251028222030-on-20250521135224-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/1/9",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/10/2",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/10/4",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/11/9",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/12/15",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/12/7",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/13/12",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/15/13",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/16/9",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/17/11",
+          "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/5/10"
+        ],
+        "render": [
+          31,
+          2580,
+          2580
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/"
+      },
+      "20251028225813": {
+        "bounds_xyz": [
+          [
+            2891.698974609375,
+            5364.5576171875,
+            11106.2578125
+          ],
+          [
+            4252.9833984375,
+            6975.5068359375,
+            13243.2177734375
+          ]
+        ],
+        "geom": "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/mesh/20251028225813-on-20250521135224-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/10/4",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/10/6",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/15/8",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/3/10",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/3/6",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/3/8",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/4/5",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/4/7",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/6/3",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/6/5",
+          "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/9/15"
+        ],
+        "render": [
+          31,
+          2300,
+          2260
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/"
+      },
+      "20251029010146": {
+        "bounds_xyz": [
+          [
+            3089.978515625,
+            5907.083984375,
+            11617.8837890625
+          ],
+          [
+            3703.01904296875,
+            6614.24560546875,
+            12497.9765625
+          ]
+        ],
+        "geom": "PHerc0800/segments/20251029010146-auto_grown_20251029010146642/mesh/20251029010146-on-20250521135224-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc0800/segments/20251029010146-auto_grown_20251029010146642/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/3/2",
+          "PHerc0800/segments/20251029010146-auto_grown_20251029010146642/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/0/0/4/5"
+        ],
+        "render": [
+          31,
+          980,
+          980
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": "/",
+        "stack": "PHerc0800/segments/20251029010146-auto_grown_20251029010146642/surface-volumes/8.64um-1.2m-116keV-volume-20250521135224.zarr/"
+      }
+    },
+    "shape_0": [
+      24298,
+      9867,
+      9867
+    ],
+    "spacing_um": 8.64,
+    "vid": "20250521135224",
+    "volume": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/"
+  },
+  "PHerc1447": {
+    "level": 0,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": [
+      {
+        "origin": [
+          5888,
+          4352,
+          5504
+        ],
+        "sid": "20250703025628",
+        "study": "orientamento",
+        "yx": [
+          2944,
+          3648
+        ]
+      },
+      {
+        "origin": [
+          5888,
+          3200,
+          1920
+        ],
+        "sid": "20250703034159",
+        "study": "orientamento",
+        "yx": [
+          2304,
+          3584
+        ]
+      },
+      {
+        "origin": [
+          3072,
+          3840,
+          3968
+        ],
+        "sid": "20250703025628",
+        "study": "orientamento",
+        "yx": [
+          128,
+          2048
+        ]
+      },
+      {
+        "origin": [
+          5248,
+          5120,
+          3328
+        ],
+        "sid": "20250703034159",
+        "study": "orientamento",
+        "yx": [
+          1536,
+          960
+        ]
+      },
+      {
+        "origin": [
+          4864,
+          3456,
+          3712
+        ],
+        "sid": "20250703025628",
+        "study": "orientamento",
+        "yx": [
+          1920,
+          1664
+        ]
+      },
+      {
+        "origin": [
+          3968,
+          3712,
+          2048
+        ],
+        "sid": "20250703034159",
+        "study": "orientamento",
+        "yx": [
+          320,
+          3328
+        ]
+      },
+      {
+        "origin": [
+          4224,
+          4224,
+          4992
+        ],
+        "sid": "20250703025628",
+        "study": "orientamento",
+        "yx": [
+          1280,
+          3136
+        ]
+      },
+      {
+        "origin": [
+          6528,
+          4352,
+          2560
+        ],
+        "sid": "20250703034159",
+        "study": "orientamento",
+        "yx": [
+          2816,
+          2176
+        ]
+      },
+      {
+        "origin": [
+          6528,
+          3456,
+          4480
+        ],
+        "sid": "20250703025628",
+        "study": "orientamento",
+        "yx": [
+          3648,
+          2304
+        ]
+      },
+      {
+        "origin": [
+          5120,
+          4096,
+          2176
+        ],
+        "sid": "20250703034159",
+        "study": "orientamento",
+        "yx": [
+          1408,
+          2752
+        ]
+      },
+      {
+        "origin": [
+          4736,
+          2944,
+          2560
+        ],
+        "sid": "20250703025628",
+        "study": "orientamento",
+        "yx": [
+          1792,
+          320
+        ]
+      },
+      {
+        "origin": [
+          6272,
+          4864,
+          3840
+        ],
+        "sid": "20250703034159",
+        "study": "orientamento",
+        "yx": [
+          2688,
+          704
+        ]
+      }
+    ],
+    "old_ct_objects": [
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/24/30/31",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/31/29/16",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/33/33/39",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/37/23/20",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/38/27/29",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/40/32/17",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/41/40/26",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/46/25/15",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/46/34/43",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/49/38/30",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/51/27/35",
+      "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0/51/34/20"
+    ],
+    "old_tiles": [
+      {
+        "box": [
+          [
+            3098,
+            3835,
+            3967
+          ],
+          [
+            3267,
+            3971,
+            4144
+          ]
+        ],
+        "sid": "20250703025628",
+        "yx": [
+          128,
+          2048
+        ]
+      },
+      {
+        "box": [
+          [
+            4248,
+            4210,
+            4928
+          ],
+          [
+            4418,
+            4338,
+            5106
+          ]
+        ],
+        "sid": "20250703025628",
+        "yx": [
+          1280,
+          3072
+        ]
+      },
+      {
+        "box": [
+          [
+            4726,
+            2889,
+            2514
+          ],
+          [
+            4900,
+            3060,
+            2648
+          ]
+        ],
+        "sid": "20250703025628",
+        "yx": [
+          1792,
+          256
+        ]
+      },
+      {
+        "box": [
+          [
+            4870,
+            3503,
+            3738
+          ],
+          [
+            5043,
+            3589,
+            3911
+          ]
+        ],
+        "sid": "20250703025628",
+        "yx": [
+          1920,
+          1664
+        ]
+      },
+      {
+        "box": [
+          [
+            5896,
+            4301,
+            5460
+          ],
+          [
+            6065,
+            4459,
+            5633
+          ]
+        ],
+        "sid": "20250703025628",
+        "yx": [
+          2944,
+          3584
+        ]
+      },
+      {
+        "box": [
+          [
+            6490,
+            3481,
+            4478
+          ],
+          [
+            6668,
+            3627,
+            4631
+          ]
+        ],
+        "sid": "20250703025628",
+        "yx": [
+          3584,
+          2304
+        ]
+      },
+      {
+        "box": [
+          [
+            5119,
+            4092,
+            2171
+          ],
+          [
+            5303,
+            4283,
+            2299
+          ]
+        ],
+        "sid": "20250703034159",
+        "yx": [
+          1408,
+          2688
+        ]
+      },
+      {
+        "box": [
+          [
+            5228,
+            5156,
+            3309
+          ],
+          [
+            5445,
+            5253,
+            3539
+          ]
+        ],
+        "sid": "20250703034159",
+        "yx": [
+          1536,
+          896
+        ]
+      },
+      {
+        "box": [
+          [
+            5888,
+            3148,
+            1943
+          ],
+          [
+            6075,
+            3315,
+            2023
+          ]
+        ],
+        "sid": "20250703034159",
+        "yx": [
+          2304,
+          3584
+        ]
+      },
+      {
+        "box": [
+          [
+            3899,
+            3652,
+            2094
+          ],
+          [
+            4104,
+            3843,
+            2179
+          ]
+        ],
+        "sid": "20250703034159",
+        "yx": [
+          256,
+          3328
+        ]
+      },
+      {
+        "box": [
+          [
+            6261,
+            4906,
+            3841
+          ],
+          [
+            6454,
+            4971,
+            4039
+          ]
+        ],
+        "sid": "20250703034159",
+        "yx": [
+          2688,
+          640
+        ]
+      },
+      {
+        "box": [
+          [
+            6531,
+            4301,
+            2529
+          ],
+          [
+            6732,
+            4460,
+            2693
+          ]
+        ],
+        "sid": "20250703034159",
+        "yx": [
+          2816,
+          2176
+        ]
+      }
+    ],
+    "safe_z0": 16070,
+    "segs": {
+      "20250703025628": {
+        "bounds_xyz": [
+          [
+            2499.520751953125,
+            2692.083984375,
+            3016.423828125
+          ],
+          [
+            6045.98779296875,
+            4751.4453125,
+            6964.19873046875
+          ]
+        ],
+        "geom": "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/mesh/20250703025628-on-20250521151220-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.1.16",
+          "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.10.24",
+          "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.14.2",
+          "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.15.13",
+          "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.23.28",
+          "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.28.18"
+        ],
+        "render": [
+          31,
+          4100,
+          4260
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": ".",
+        "stack": "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/"
+      },
+      "20250703034159": {
+        "bounds_xyz": [
+          [
+            1922.40966796875,
+            2821.185302734375,
+            3693.2548828125
+          ],
+          [
+            4446.41796875,
+            5507.1015625,
+            7194.19677734375
+          ]
+        ],
+        "geom": "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/mesh/20250703034159-on-20250521151220-8.64um.tifxyz/",
+        "old_stack_objects": [
+          "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.11.21",
+          "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.12.7",
+          "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.18.28",
+          "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.2.26",
+          "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.21.5",
+          "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/0.22.17"
+        ],
+        "render": [
+          31,
+          3620,
+          5220
+        ],
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "sep": ".",
+        "stack": "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/"
+      }
+    },
+    "shape_0": [
+      24297,
+      8343,
+      8343
+    ],
+    "spacing_um": 8.64,
+    "vid": "20250521151220",
+    "volume": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/"
+  }
+}

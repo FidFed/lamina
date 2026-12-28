@@ -1,0 +1,22 @@
+{
+  "013": {
+    "key": "PHerc0009B/volumes/20250820154339-2.401um-0.3m-77keV-masked.zarr/2/33/30/49",
+    "status": 404
+  },
+  "022": {
+    "key": "PHerc0500P2/volumes/20250526151718-2.215um-0.4m-111keV-masked.zarr/0/25/66/61",
+    "status": 404
+  },
+  "034": {
+    "key": "PHerc0009B/volumes/20250820154339-2.401um-0.3m-77keV-masked.zarr/2/21/32/51",
+    "status": 404
+  },
+  "041": {
+    "key": "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr/0/0/9/20",
+    "status": 404
+  },
+  "052": {
+    "key": "PHerc0009B/volumes/20250820154339-2.401um-0.3m-77keV-masked.zarr/2/27/30/49",
+    "status": 404
+  }
+}
