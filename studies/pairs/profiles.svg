@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1026" viewBox="0 0 1040 1026" role="img" aria-labelledby="name detail">
+<title id="name">Layer order on six pairs of papyrus patches</title>
+<desc id="detail">Mean CT intensity along depth before and after ordering, compared with the public stack. Each pair requires opposite decisions. All 12 answers match the reference.</desc>
+<rect x="0" y="0" width="1040" height="1026" fill="#fffefa"/>
+<rect x="0" y="0" width="1040" height="116" fill="#163431"/>
+<text x="30" y="31" fill="#b1d6ca" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="start">LAMINA    /    MEASURED DEPTH PROFILES       ·       PHerc 0172</text>
+<text x="30" y="76" fill="#fffefa" font-family="Georgia,serif" font-size="38" font-weight="400" text-anchor="start">One scroll, two directions</text>
+<text x="1011" y="54" fill="#fffefa" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="end">12 agreements</text>
+<text x="1011" y="83" fill="#e7c89e" font-family="Arial,sans-serif" font-size="19" font-weight="400" text-anchor="end">6 pairs · 0 abstentions</text>
+<path d="M32 144L67 144" stroke="#536062" stroke-width="3"/>
+<text x="77" y="150" fill="#536062" font-family="Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Published stack</text>
+<path d="M326 144L361 144" stroke="#aa4823" stroke-width="3"/>
+<text x="371" y="150" fill="#aa4823" font-family="Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Grid order</text>
+<path d="M642 144L677 144" stroke="#076964" stroke-width="3"/>
+<text x="687" y="150" fill="#076964" font-family="Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Lamina output</text>
+<text x="30" y="183" fill="#455d59" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Each curve traces mean intensity from layer 00 to 16. The three plots in a row share a scale.</text>
+<text x="30" y="206" fill="#455d59" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">The two correlations use all 170,000 samples in that patch, with each pixel centred across depth.</text>
+<rect x="0" y="224" width="1040" height="36" fill="#e8f1eb"/>
+<text x="30" y="248" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Patch</text>
+<text x="176" y="248" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Reference</text>
+<text x="382" y="248" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Grid order</text>
+<text x="584" y="248" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">r</text>
+<text x="648" y="248" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Lamina</text>
+<text x="851" y="248" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">r</text>
+<text x="922" y="248" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Action</text>
+<path d="M30 314L1010 314" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="293" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">002</text>
+<text x="71" y="293" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 1</text>
+<path d="M264 265L264 309" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,299.10 187,302.14 198,303.00 209,299.84 220,292.12 231,282.20 242,274.41 253,272.05 264,275.69 275,282.50 286,288.38 297,291.53 308,293.69 319,296.64 330,299.89 341,301.44 352,299.82" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="299.10" r="3" fill="#536062"/>
+<path d="M470 265L470 309" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,298.29 393,301.38 404,302.35 415,299.37 426,291.72 437,281.66 448,273.57 459,271.00 470,274.75 481,281.85 492,287.90 503,290.99 514,292.95 525,295.88 536,299.29 547,300.96 558,299.31" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="298.29" r="3" fill="#aa4823"/>
+<text x="629" y="293" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">0.990</text>
+<path d="M736 265L736 309" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,298.29 659,301.38 670,302.35 681,299.37 692,291.72 703,281.66 714,273.57 725,271.00 736,274.75 747,281.85 758,287.90 769,290.99 780,292.95 791,295.88 802,299.29 813,300.96 824,299.31" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="298.29" r="3" fill="#076964"/>
+<text x="893" y="293" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.990</text>
+<text x="921" y="293" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Keep</text>
+<path d="M30 368L1010 368" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="347" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">012</text>
+<text x="71" y="347" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 1</text>
+<path d="M264 319L264 363" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,357.00 187,354.89 198,350.34 209,344.88 220,338.99 231,332.72 242,327.89 253,326.19 264,328.50 275,334.04 286,339.98 297,343.53 308,343.37 319,341.24 330,339.23 341,337.70 352,336.45" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="357.00" r="3" fill="#536062"/>
+<path d="M470 319L470 363" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,335.79 393,337.06 404,338.76 415,341.01 426,343.24 437,343.29 448,339.50 459,333.22 470,327.43 481,325.00 492,326.67 503,331.72 514,338.23 525,344.36 536,350.04 547,354.56 558,356.42" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="335.79" r="3" fill="#aa4823"/>
+<text x="629" y="347" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">-0.036</text>
+<path d="M736 319L736 363" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,356.42 659,354.56 670,350.04 681,344.36 692,338.23 703,331.72 714,326.67 725,325.00 736,327.43 747,333.22 758,339.50 769,343.29 780,343.24 791,341.01 802,338.76 813,337.06 824,335.79" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="356.42" r="3" fill="#076964"/>
+<text x="893" y="347" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.988</text>
+<text x="921" y="347" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Reverse</text>
+<rect x="0" y="368" width="1040" height="54" fill="#f5f6f1"/>
+<path d="M30 422L1010 422" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="401" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">005</text>
+<text x="71" y="401" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 2</text>
+<path d="M264 373L264 417" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,388.82 187,392.01 198,393.81 209,394.05 220,392.77 231,389.97 242,385.91 253,381.80 264,379.76 275,382.07 286,389.55 297,400.08 308,408.75 319,411.00 330,405.83 341,396.22 352,386.42" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="388.82" r="3" fill="#536062"/>
+<path d="M470 373L470 417" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,388.16 393,391.35 404,393.11 415,393.32 426,392.01 437,389.19 448,385.08 459,380.96 470,379.00 481,381.49 492,389.15 503,399.69 514,408.18 525,410.21 536,404.84 547,395.21 558,385.46" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="388.16" r="3" fill="#aa4823"/>
+<text x="629" y="401" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">0.987</text>
+<path d="M736 373L736 417" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,388.16 659,391.35 670,393.11 681,393.32 692,392.01 703,389.19 714,385.08 725,380.96 736,379.00 747,381.49 758,389.15 769,399.69 780,408.18 791,410.21 802,404.84 813,395.21 824,385.46" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="388.16" r="3" fill="#076964"/>
+<text x="893" y="401" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.987</text>
+<text x="921" y="401" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Keep</text>
+<rect x="0" y="422" width="1040" height="54" fill="#f5f6f1"/>
+<path d="M30 476L1010 476" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="455" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">001</text>
+<text x="71" y="455" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 2</text>
+<path d="M264 427L264 471" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,452.86 187,451.29 198,448.24 209,444.64 220,440.61 231,436.47 242,433.57 253,433.63 264,438.09 275,446.75 286,456.67 297,463.62 308,465.00 319,461.66 330,456.53 341,451.85 352,448.67" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="452.86" r="3" fill="#536062"/>
+<path d="M470 427L470 471" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,447.69 393,450.84 404,455.48 415,460.71 426,464.26 437,463.19 448,456.43 459,446.56 470,437.87 481,433.32 492,433.00 503,435.60 514,439.55 525,443.57 536,447.21 547,450.31 558,451.91" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="447.69" r="3" fill="#aa4823"/>
+<text x="629" y="455" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">-0.157</text>
+<path d="M736 427L736 471" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,451.91 659,450.31 670,447.21 681,443.57 692,439.55 703,435.60 714,433.00 725,433.32 736,437.87 747,446.56 758,456.43 769,463.19 780,464.26 791,460.71 802,455.48 813,450.84 824,447.69" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="451.91" r="3" fill="#076964"/>
+<text x="893" y="455" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.979</text>
+<text x="921" y="455" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Reverse</text>
+<path d="M30 530L1010 530" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="509" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">007</text>
+<text x="71" y="509" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 3</text>
+<path d="M264 481L264 525" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,519.00 187,518.97 198,516.87 209,512.46 220,507.24 231,503.10 242,501.37 253,501.79 264,502.40 275,500.71 286,496.26 297,491.24 308,488.20 319,487.84 330,490.12 341,494.99 352,501.59" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="519.00" r="3" fill="#536062"/>
+<path d="M470 481L470 525" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,517.99 393,518.16 404,516.09 415,511.61 426,506.29 437,502.20 448,500.55 459,501.02 470,501.51 481,499.67 492,495.19 503,490.26 514,487.33 525,487.00 536,489.24 547,494.06 558,500.59" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="517.99" r="3" fill="#aa4823"/>
+<text x="629" y="509" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">0.986</text>
+<path d="M736 481L736 525" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,517.99 659,518.16 670,516.09 681,511.61 692,506.29 703,502.20 714,500.55 725,501.02 736,501.51 747,499.67 758,495.19 769,490.26 780,487.33 791,487.00 802,489.24 813,494.06 824,500.59" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="517.99" r="3" fill="#076964"/>
+<text x="893" y="509" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.986</text>
+<text x="921" y="509" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Keep</text>
+<path d="M30 584L1010 584" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="563" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">006</text>
+<text x="71" y="563" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 3</text>
+<path d="M264 535L264 579" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,548.68 187,547.58 198,547.46 209,548.02 220,547.68 231,545.66 242,543.07 253,541.74 264,542.73 275,545.88 286,550.22 297,554.92 308,559.74 319,564.61 330,568.98 341,571.94 352,573.00" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="548.68" r="3" fill="#536062"/>
+<path d="M470 535L470 579" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,572.34 393,571.32 404,568.37 415,563.95 426,559.04 437,554.18 448,549.41 459,545.00 470,541.91 481,541.00 492,542.40 503,545.02 514,546.99 525,547.27 536,546.68 547,546.73 558,547.75" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="572.34" r="3" fill="#aa4823"/>
+<text x="629" y="563" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">-0.234</text>
+<path d="M736 535L736 579" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,547.75 659,546.73 670,546.68 681,547.27 692,546.99 703,545.02 714,542.40 725,541.00 736,541.91 747,545.00 758,549.41 769,554.18 780,559.04 791,563.95 802,568.37 813,571.32 824,572.34" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="547.75" r="3" fill="#076964"/>
+<text x="893" y="563" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.987</text>
+<text x="921" y="563" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Reverse</text>
+<rect x="0" y="584" width="1040" height="54" fill="#f5f6f1"/>
+<path d="M30 638L1010 638" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="617" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">004</text>
+<text x="71" y="617" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 4</text>
+<path d="M264 589L264 633" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,610.10 187,606.79 198,603.13 209,599.78 220,597.20 231,595.71 242,595.58 253,597.00 264,600.15 275,605.02 286,611.23 297,617.56 308,622.61 319,625.50 330,626.50 341,626.68 352,627.00" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="610.10" r="3" fill="#536062"/>
+<path d="M470 589L470 633" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,609.46 393,606.12 404,602.36 415,598.99 426,596.42 437,595.03 448,595.00 459,596.51 470,599.76 481,604.75 492,610.96 503,617.28 514,622.26 525,625.08 536,626.01 547,626.14 558,626.44" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="609.46" r="3" fill="#aa4823"/>
+<text x="629" y="617" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">0.989</text>
+<path d="M736 589L736 633" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,609.46 659,606.12 670,602.36 681,598.99 692,596.42 703,595.03 714,595.00 725,596.51 736,599.76 747,604.75 758,610.96 769,617.28 780,622.26 791,625.08 802,626.01 813,626.14 824,626.44" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="609.46" r="3" fill="#076964"/>
+<text x="893" y="617" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.989</text>
+<text x="921" y="617" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Keep</text>
+<rect x="0" y="638" width="1040" height="54" fill="#f5f6f1"/>
+<path d="M30 692L1010 692" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="671" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">011</text>
+<text x="71" y="671" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 4</text>
+<path d="M264 643L264 687" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,671.44 187,665.73 198,659.13 209,653.09 220,650.38 231,652.01 242,655.84 253,659.55 264,662.19 275,664.13 286,666.08 297,668.08 308,670.17 319,672.67 330,676.03 341,679.34 352,681.00" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="671.44" r="3" fill="#536062"/>
+<path d="M470 643L470 687" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,679.71 393,678.00 404,674.69 415,671.37 426,668.86 437,666.84 448,664.90 459,663.03 470,661.07 481,658.32 492,654.51 503,650.58 514,649.00 525,651.81 536,657.96 547,664.56 558,670.24" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="679.71" r="3" fill="#aa4823"/>
+<text x="629" y="671" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">-0.072</text>
+<path d="M736 643L736 687" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,670.24 659,664.56 670,657.96 681,651.81 692,649.00 703,650.58 714,654.51 725,658.32 736,661.07 747,663.03 758,664.90 769,666.84 780,668.86 791,671.37 802,674.69 813,678.00 824,679.71" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="670.24" r="3" fill="#076964"/>
+<text x="893" y="671" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.979</text>
+<text x="921" y="671" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Reverse</text>
+<path d="M30 746L1010 746" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="725" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">003</text>
+<text x="71" y="725" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 5</text>
+<path d="M264 697L264 741" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,735.00 187,734.43 198,733.44 209,732.21 220,731.73 231,732.14 242,732.85 253,733.79 264,734.36 275,732.74 286,727.28 297,718.81 308,711.27 319,707.71 330,706.94 341,706.28 352,704.86" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="735.00" r="3" fill="#536062"/>
+<path d="M470 697L470 741" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,733.12 393,732.61 404,731.60 415,730.32 426,729.83 437,730.24 448,730.95 459,731.88 470,732.51 481,730.95 492,725.41 503,716.92 514,709.38 525,705.93 536,705.23 547,704.49 558,703.00" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="733.12" r="3" fill="#aa4823"/>
+<text x="629" y="725" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">0.969</text>
+<path d="M736 697L736 741" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,733.12 659,732.61 670,731.60 681,730.32 692,729.83 703,730.24 714,730.95 725,731.88 736,732.51 747,730.95 758,725.41 769,716.92 780,709.38 791,705.93 802,705.23 813,704.49 824,703.00" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="733.12" r="3" fill="#076964"/>
+<text x="893" y="725" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.969</text>
+<text x="921" y="725" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Keep</text>
+<path d="M30 800L1010 800" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="779" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">010</text>
+<text x="71" y="779" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 5</text>
+<path d="M264 751L264 795" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,785.40 187,778.21 198,774.12 209,772.15 220,769.46 231,764.64 242,759.51 253,758.53 264,763.65 275,772.30 286,780.55 297,786.35 308,789.00 319,788.91 330,787.19 341,784.08 352,780.61" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="785.40" r="3" fill="#536062"/>
+<path d="M470 751L470 795" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,779.18 393,782.73 404,785.89 415,787.60 426,787.65 437,785.04 448,779.29 459,771.03 470,762.25 481,757.00 492,757.99 503,763.17 514,768.09 525,770.74 536,772.62 547,776.67 558,783.87" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="779.18" r="3" fill="#aa4823"/>
+<text x="629" y="779" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">-0.251</text>
+<path d="M736 751L736 795" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,783.87 659,776.67 670,772.62 681,770.74 692,768.09 703,763.17 714,757.99 725,757.00 736,762.25 747,771.03 758,779.29 769,785.04 780,787.65 791,787.60 802,785.89 813,782.73 824,779.18" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="783.87" r="3" fill="#076964"/>
+<text x="893" y="779" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.989</text>
+<text x="921" y="779" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Reverse</text>
+<rect x="0" y="800" width="1040" height="54" fill="#f5f6f1"/>
+<path d="M30 854L1010 854" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="833" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">008</text>
+<text x="71" y="833" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 6</text>
+<path d="M264 805L264 849" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,811.74 187,811.68 198,815.38 209,821.08 220,826.54 231,830.29 242,832.21 253,833.84 264,836.71 275,840.52 286,843.00 297,842.59 308,839.33 319,834.64 330,829.69 341,824.64 352,819.57" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="811.74" r="3" fill="#536062"/>
+<path d="M470 805L470 849" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,811.00 393,811.06 404,814.86 415,820.62 426,826.02 437,829.65 448,831.48 459,832.95 470,835.74 481,839.51 492,842.15 503,841.92 514,838.77 525,834.01 536,828.99 547,823.85 558,818.74" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="811.00" r="3" fill="#aa4823"/>
+<text x="629" y="833" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">0.986</text>
+<path d="M736 805L736 849" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,811.00 659,811.06 670,814.86 681,820.62 692,826.02 703,829.65 714,831.48 725,832.95 736,835.74 747,839.51 758,842.15 769,841.92 780,838.77 791,834.01 802,828.99 813,823.85 824,818.74" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="811.00" r="3" fill="#076964"/>
+<text x="893" y="833" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.986</text>
+<text x="921" y="833" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Keep</text>
+<rect x="0" y="854" width="1040" height="54" fill="#f5f6f1"/>
+<path d="M30 908L1010 908" stroke="#d7e0d9" stroke-width="1"/>
+<text x="30" y="887" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">009</text>
+<text x="71" y="887" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Pair 6</text>
+<path d="M264 859L264 903" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="176,897.00 187,890.71 198,882.59 209,874.53 220,868.51 231,865.61 242,865.76 253,868.32 264,872.82 275,878.86 286,885.15 297,889.83 308,891.48 319,890.04 330,886.49 341,882.17 352,878.79" fill="none" stroke="#536062" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="176" cy="897.00" r="3" fill="#536062"/>
+<path d="M470 859L470 903" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="382,878.20 393,881.61 404,885.90 415,889.48 426,890.93 437,889.29 448,884.56 459,878.17 470,872.10 481,867.63 492,865.12 503,865.00 514,867.93 525,874.03 536,882.14 547,890.29 558,896.56" fill="none" stroke="#aa4823" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="382" cy="878.20" r="3" fill="#aa4823"/>
+<text x="629" y="887" fill="#aa4823" font-family="Arial,sans-serif" font-size="16" font-weight="500" text-anchor="end">-0.284</text>
+<path d="M736 859L736 903" stroke="#c7d4cb" stroke-width="1"/>
+<polyline points="648,896.56 659,890.29 670,882.14 681,874.03 692,867.93 703,865.00 714,865.12 725,867.63 736,872.10 747,878.17 758,884.56 769,889.29 780,890.93 791,889.48 802,885.90 813,881.61 824,878.20" fill="none" stroke="#076964" stroke-width="2.7" stroke-linejoin="round"/>
+<circle cx="648" cy="896.56" r="3" fill="#076964"/>
+<text x="893" y="887" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="end">0.986</text>
+<text x="921" y="887" fill="#076964" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Reverse</text>
+<rect x="0" y="910" width="1040" height="116" fill="#e8f1eb"/>
+<text x="30" y="941" fill="#163431" font-family="Arial,sans-serif" font-size="16" font-weight="600" text-anchor="start">Pairs were chosen to have similar in-plane column directions. No patch failed registration.</text>
+<text x="30" y="968" fill="#455d59" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Winding numbers would also resolve all 12. Agreement with the archive cannot verify the physical side.</text>
+<text x="30" y="997" fill="#455d59" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Vesuvius Challenge · CT Scans of Herculaneum Papyri · Derived measurements · CC BY-NC 4.0 · See source notes.</text>
+</svg>

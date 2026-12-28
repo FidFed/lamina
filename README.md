@@ -39,7 +39,17 @@ python render_patch.py scan.zarr/0 patch.tifxyz ordered --cells 18 14 5 5 --um 9
 
 The recommended orientation refers to the cross product of the column and row tangents, in XYZ order. Layer 08 follows the fitted surface. Increasing layer index means stepping one voxel along the estimated inward direction. The renderer uses bilinear grid geometry and trilinear intensities. It retains the full unsigned 8-bit or 16-bit pixel precision. The ZIP holds 00.tif to 16.tif and order.json. See the [complete browser input limits](webrender/README.md).
 
-## How well did it work?
+## Can two similar grids need opposite orders?
+
+On PHerc 0172, patches 006 and 007 have the same file type and their in-plane column directions differ by 0.66°. One needs reversing and one does not. Lamina recovered both using only small CT patches and local grids. [Recreate the comparison from public data](studies/pairs/README.md#try-one-real-patch). You can inspect the resulting images locally or pass the five input files to the browser demo.
+
+We deliberately selected six such pairs on one previously examined roll. The edge estimator matched all 12 published orders. The original estimator matched 10 and abstained twice. The best of 18 local axis rules matched nine. **The winding number in the full archive name also resolves all 12.** Use verified metadata where available. This test concerns isolated patches without that context.
+
+![Mean intensity along depth for all six pairs, compared with published stacks.](studies/pairs/profiles.svg)
+
+The two correlations per row use the 17 values of each pixel after subtracting their mean. The curves show spatial averages for each layer, with one common intensity scale per row. See the [source inventory, controls and limits](studies/pairs/README.md).
+
+## How well did it work on four other rolls?
 
 We deliberately looked for grids with both windings on four previously studied rolls. We could register 18 of 24 patches against existing ordered stacks. **Eight keeps and eight reversals agreed with the published order. Two decisions were withheld.** Either constant choice agreed on 9 of 18. An archive-type rule identified after scoring matched all 18. Use known conventions whenever they are reliable.
 
@@ -51,6 +61,7 @@ For a quick numerical verification with no scans, run the following from the pro
 
 ~~~sh
 python -B verify_release.py
+python -I -B studies/pairs/verify.py
 python -B -m unittest test_prepare_web test_mesh test_portable test_patch test_chunk_guard
 python -B webstack/profiles.py
 node webrender/check-inputs.cjs

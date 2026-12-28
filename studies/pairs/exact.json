@@ -1,0 +1,62 @@
+[
+  {
+    "id": "001",
+    "pairs": 100,
+    "products": 1600
+  },
+  {
+    "id": "002",
+    "pairs": 145,
+    "products": 2320
+  },
+  {
+    "id": "003",
+    "pairs": 150,
+    "products": 2400
+  },
+  {
+    "id": "004",
+    "pairs": 110,
+    "products": 1760
+  },
+  {
+    "id": "005",
+    "pairs": 173,
+    "products": 2768
+  },
+  {
+    "id": "006",
+    "pairs": 145,
+    "products": 2320
+  },
+  {
+    "id": "007",
+    "pairs": 150,
+    "products": 2400
+  },
+  {
+    "id": "008",
+    "pairs": 189,
+    "products": 3024
+  },
+  {
+    "id": "009",
+    "pairs": 100,
+    "products": 1600
+  },
+  {
+    "id": "010",
+    "pairs": 208,
+    "products": 3328
+  },
+  {
+    "id": "011",
+    "pairs": 146,
+    "products": 2336
+  },
+  {
+    "id": "012",
+    "pairs": 103,
+    "products": 1648
+  }
+]

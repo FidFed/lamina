@@ -1,0 +1,3 @@
+## Adattamento del campo della spira al formato effettivo
+
+28 dicembre 2026, 15.10 UTC. La prima esecuzione di assess.py si è interrotta alla riga 70 del primo caso. Il nome breve del segmento contiene soltanto un identificatore numerico. La spira è fornita separatamente in w. La versione assess_columns.py legge quel campo e verifica che il numero compaia anche nell'indirizzo della griglia e che il segmento coincida con quello selezionato. Nessun altro cambiamento. La versione registrata di assess.py resta disponibile con l’impronta precedente. Tutte le previsioni, i criteri e i calcoli geometrici sono invariati.
